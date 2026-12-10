@@ -1,0 +1,2 @@
+// Set DEVELOPMENT_TEAM in walavideoSigning.local.xcconfig for all bundled targets.
+#include? "walavideoSigning.local.xcconfig"

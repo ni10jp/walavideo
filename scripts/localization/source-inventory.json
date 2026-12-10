@@ -1,0 +1,6650 @@
+{
+  "occurrences": [
+    {
+      "path": "App/AI/GenAIAvailability.swift",
+      "line": 15,
+      "key": "s001",
+      "catalogKey": "ui.appleIntelligenceIsNotAvailableOnThisMac",
+      "symbol": "appleIntelligenceIsNotAvailableOnThisMac",
+      "ja": "このMacではApple Intelligenceを利用できません。",
+      "characters": 34,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/AI/GenAIAvailability.swift",
+      "line": 17,
+      "key": "s002",
+      "catalogKey": "ui.enableAppleIntelligenceToUseGenai",
+      "symbol": "enableAppleIntelligenceToUseGenai",
+      "ja": "Apple Intelligenceを有効にするとGenAIを利用できます。",
+      "characters": 38,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/AI/GenAIAvailability.swift",
+      "line": 19,
+      "key": "s003",
+      "catalogKey": "ui.appleIntelligenceModelsAreBeingPrepared",
+      "symbol": "appleIntelligenceModelsAreBeingPrepared",
+      "ja": "Apple Intelligenceのモデルを準備中です。",
+      "characters": 29,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/AI/GenAIAvailability.swift",
+      "line": 21,
+      "key": "s004",
+      "catalogKey": "ui.appleIntelligenceIsCurrentlyUnavailable",
+      "symbol": "appleIntelligenceIsCurrentlyUnavailable",
+      "ja": "Apple Intelligenceを現在利用できません。",
+      "characters": 29,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/AI/WalavideoMoribe.swift",
+      "line": 422,
+      "key": "s005",
+      "catalogKey": "ui.walavideoMoribeNeedsYourAttention",
+      "symbol": "walavideoMoribeNeedsYourAttention",
+      "ja": "Walavi Moribe から確認があります",
+      "characters": 23,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/AI/WalavideoMoribe.swift",
+      "line": 425,
+      "key": "s006",
+      "catalogKey": "ui.value",
+      "symbol": "value",
+      "ja": "・%1$@",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/AI/WalavideoMoribe.swift",
+      "line": 426,
+      "key": "s007",
+      "catalogKey": "ui.valueEvidenceValue",
+      "symbol": "valueEvidenceValue",
+      "ja": "・%1$@\n  根拠: %2$@",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/AI/WalavideoMoribe.swift",
+      "line": 429,
+      "key": "s008",
+      "catalogKey": "ui.export",
+      "symbol": "export",
+      "ja": "書き出す",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/AI/WalavideoMoribe.swift",
+      "line": 430,
+      "key": "s009",
+      "catalogKey": "ui.close",
+      "symbol": "close",
+      "ja": "閉じる",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ExportCommands.swift",
+      "line": 12,
+      "key": "s008",
+      "catalogKey": "ui.export",
+      "symbol": "export",
+      "ja": "書き出す",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ExportCommands.swift",
+      "line": 28,
+      "key": "s010",
+      "catalogKey": "ui.exporting",
+      "symbol": "exporting",
+      "ja": "書き出し中",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ExportCommands.swift",
+      "line": 33,
+      "key": "s011",
+      "catalogKey": "ui.cancel",
+      "symbol": "cancel",
+      "ja": "キャンセル",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 21,
+      "key": "s012",
+      "catalogKey": "ui.exportWasCancelled",
+      "symbol": "exportWasCancelled",
+      "ja": "書き出しをキャンセルしました",
+      "characters": 14,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 23,
+      "key": "s013",
+      "catalogKey": "ui.couldNotAllocateAPixelBuffer",
+      "symbol": "couldNotAllocateAPixelBuffer",
+      "ja": "ピクセルバッファを確保できませんでした",
+      "characters": 19,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 25,
+      "key": "s014",
+      "catalogKey": "ui.couldNotCreateADrawingContext",
+      "symbol": "couldNotCreateADrawingContext",
+      "ja": "描画コンテキストを作成できませんでした",
+      "characters": 19,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 27,
+      "key": "s015",
+      "catalogKey": "ui.couldNotCreateAVideoWriter",
+      "symbol": "couldNotCreateAVideoWriter",
+      "ja": "動画ライターを作成できませんでした",
+      "characters": 17,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 29,
+      "key": "s016",
+      "catalogKey": "ui.couldNotAddAVideoTrack",
+      "symbol": "couldNotAddAVideoTrack",
+      "ja": "映像トラックを追加できませんでした",
+      "characters": 17,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 31,
+      "key": "s017",
+      "catalogKey": "ui.couldNotAddAnAudioTrack",
+      "symbol": "couldNotAddAnAudioTrack",
+      "ja": "音声トラックを追加できませんでした",
+      "characters": 17,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 33,
+      "key": "s018",
+      "catalogKey": "ui.exportFailed",
+      "symbol": "exportFailed",
+      "ja": "書き出しに失敗しました",
+      "characters": 11,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 35,
+      "key": "s019",
+      "catalogKey": "ui.importFailed",
+      "symbol": "importFailed",
+      "ja": "読み込みに失敗しました",
+      "characters": 11,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 37,
+      "key": "s020",
+      "catalogKey": "ui.couldNotBuildTheTimelineComposition",
+      "symbol": "couldNotBuildTheTimelineComposition",
+      "ja": "タイムライン合成を構築できませんでした",
+      "characters": 19,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 39,
+      "key": "s021",
+      "catalogKey": "ui.thereAreNoFramesToExport",
+      "symbol": "thereAreNoFramesToExport",
+      "ja": "書き出すフレームがありません",
+      "characters": 14,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 41,
+      "key": "s022",
+      "catalogKey": "ui.couldNotSaveTheOutputFile",
+      "symbol": "couldNotSaveTheOutputFile",
+      "ja": "出力ファイルの保存に失敗しました",
+      "characters": 16,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Export/ProjectExportError.swift",
+      "line": 43,
+      "key": "s023",
+      "catalogKey": "ui.anOutputFileWithThisNameAlreadyExistsItWillNotBeOverwritten",
+      "symbol": "anOutputFileWithThisNameAlreadyExistsItWillNotBeOverwritten",
+      "ja": "同名の出力ファイルが既にあります。上書きはしません。",
+      "characters": 26,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 333,
+      "key": "s024",
+      "catalogKey": "ui.discardChanges",
+      "symbol": "discardChanges",
+      "ja": "変更内容を破棄しますか？",
+      "characters": 12,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 334,
+      "key": "s025",
+      "catalogKey": "ui.unsavedChangesWillBeLost",
+      "symbol": "unsavedChangesWillBeLost",
+      "ja": "保存していない変更は失われます。",
+      "characters": 16,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 335,
+      "key": "s026",
+      "catalogKey": "ui.discard",
+      "symbol": "discard",
+      "ja": "破棄",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 336,
+      "key": "s011",
+      "catalogKey": "ui.cancel",
+      "symbol": "cancel",
+      "ja": "キャンセル",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 357,
+      "key": "s027",
+      "catalogKey": "ui.emptyText",
+      "symbol": "emptyText",
+      "ja": "空のテキスト",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 413,
+      "key": "s028",
+      "catalogKey": "ui.replaceFont",
+      "symbol": "replaceFont",
+      "ja": "フォントを置換",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 603,
+      "key": "s029",
+      "catalogKey": "ui.pasteObjects",
+      "symbol": "pasteItems",
+      "ja": "アイテムをペースト",
+      "characters": 9,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 800,
+      "key": "s030",
+      "catalogKey": "ui.deleteObjects",
+      "symbol": "deleteItems",
+      "ja": "アイテムを削除",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 822,
+      "key": "s030",
+      "catalogKey": "ui.deleteObjects",
+      "symbol": "deleteItems",
+      "ja": "アイテムを削除",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 937,
+      "key": "s031",
+      "catalogKey": "ui.cutEffects",
+      "symbol": "cutEffects",
+      "ja": "エフェクトをカット",
+      "characters": 9,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 944,
+      "key": "s032",
+      "catalogKey": "ui.deleteEffects",
+      "symbol": "deleteEffects",
+      "ja": "エフェクトを削除",
+      "characters": 8,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 1043,
+      "key": "s033",
+      "catalogKey": "ui.pasteEffects",
+      "symbol": "pasteEffects",
+      "ja": "エフェクトを貼り付け",
+      "characters": 10,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 1091,
+      "key": "s033",
+      "catalogKey": "ui.pasteEffects",
+      "symbol": "pasteEffects",
+      "ja": "エフェクトを貼り付け",
+      "characters": 10,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 1319,
+      "key": "s034",
+      "catalogKey": "ui.unifyFonts",
+      "symbol": "unifyFonts",
+      "ja": "フォントを統一",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 1744,
+      "key": "s035",
+      "catalogKey": "ui.changeAiWatermark",
+      "symbol": "changeAiWatermark",
+      "ja": "AI透かしを変更",
+      "characters": 8,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 1753,
+      "key": "s036",
+      "catalogKey": "ui.editInspector",
+      "symbol": "editInspector",
+      "ja": "インスペクタを編集",
+      "characters": 9,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 1934,
+      "key": "s037",
+      "catalogKey": "ui.moveObjects",
+      "symbol": "moveItems",
+      "ja": "アイテムを移動",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 2031,
+      "key": "s038",
+      "catalogKey": "ui.changeLayerNumber",
+      "symbol": "changeLayerNumber",
+      "ja": "レイヤー番号を変更",
+      "characters": 9,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 2248,
+      "key": "s039",
+      "catalogKey": "ui.deleteKeyframes",
+      "symbol": "deleteKeyframes",
+      "ja": "キーフレームを削除",
+      "characters": 9,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 2248,
+      "key": "s040",
+      "catalogKey": "ui.addKeyframes",
+      "symbol": "addKeyframes",
+      "ja": "キーフレームを追加",
+      "characters": 9,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 2298,
+      "key": "s041",
+      "catalogKey": "ui.moveKeyframes",
+      "symbol": "moveKeyframes",
+      "ja": "キーフレームを移動",
+      "characters": 9,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/EditorModel.swift",
+      "line": 2341,
+      "key": "s042",
+      "catalogKey": "ui.resizeObjects",
+      "symbol": "resizeItems",
+      "ja": "アイテムを伸縮",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 41,
+      "key": "s043",
+      "catalogKey": "ui.new",
+      "symbol": "new",
+      "ja": "新規",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 43,
+      "key": "s044",
+      "catalogKey": "ui.open",
+      "symbol": "open",
+      "ja": "開く…",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 48,
+      "key": "s045",
+      "catalogKey": "ui.save",
+      "symbol": "save",
+      "ja": "保存",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 54,
+      "key": "s046",
+      "catalogKey": "ui.saveAs",
+      "symbol": "saveAs",
+      "ja": "別名で保存…",
+      "characters": 6,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 58,
+      "key": "s047",
+      "catalogKey": "ui.project",
+      "symbol": "project",
+      "ja": "プロジェクト",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 59,
+      "key": "s048",
+      "catalogKey": "ui.projectSettings",
+      "symbol": "projectSettings",
+      "ja": "プロジェクト設定…",
+      "characters": 9,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 76,
+      "key": "s049",
+      "catalogKey": "ui.openProject",
+      "symbol": "openProject",
+      "ja": "プロジェクトを開く",
+      "characters": 9,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 77,
+      "key": "s050",
+      "catalogKey": "ui.open2",
+      "symbol": "open2",
+      "ja": "開く",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 91,
+      "key": "s051",
+      "catalogKey": "ui.saveProject",
+      "symbol": "saveProject",
+      "ja": "プロジェクトを保存",
+      "characters": 9,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 92,
+      "key": "s045",
+      "catalogKey": "ui.save",
+      "symbol": "save",
+      "ja": "保存",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 123,
+      "key": "s052",
+      "catalogKey": "ui.object",
+      "symbol": "item",
+      "ja": "アイテム",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 144,
+      "key": "s053",
+      "catalogKey": "ui.addObject",
+      "symbol": "addItem",
+      "ja": "アイテムを追加",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 145,
+      "key": "s054",
+      "catalogKey": "ui.groupControl",
+      "symbol": "groupControl",
+      "ja": "グループ制御",
+      "characters": 6,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 148,
+      "key": "s055",
+      "catalogKey": "ui.text",
+      "symbol": "text",
+      "ja": "テキスト",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 150,
+      "key": "s056",
+      "catalogKey": "ui.shape",
+      "symbol": "shape",
+      "ja": "図形",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 152,
+      "key": "s057",
+      "catalogKey": "ui.image",
+      "symbol": "image",
+      "ja": "画像",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 154,
+      "key": "s058",
+      "catalogKey": "ui.video",
+      "symbol": "video",
+      "ja": "動画",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 161,
+      "key": "s030",
+      "catalogKey": "ui.deleteObjects",
+      "symbol": "deleteItems",
+      "ja": "アイテムを削除",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 197,
+      "key": "s059",
+      "catalogKey": "ui.effects",
+      "symbol": "effects",
+      "ja": "エフェクト",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 198,
+      "key": "s060",
+      "catalogKey": "ui.addVideoEffect",
+      "symbol": "addVideoEffect",
+      "ja": "映像エフェクトを追加",
+      "characters": 10,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 218,
+      "key": "s061",
+      "catalogKey": "ui.addAudioEffect",
+      "symbol": "addAudioEffect",
+      "ja": "音声エフェクトを追加",
+      "characters": 10,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectCommands.swift",
+      "line": 240,
+      "key": "s032",
+      "catalogKey": "ui.deleteEffects",
+      "symbol": "deleteEffects",
+      "ja": "エフェクトを削除",
+      "characters": 8,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectFileStore.swift",
+      "line": 264,
+      "key": "s062",
+      "catalogKey": "ui.selectAWviOrWvixFileReceivedValue",
+      "symbol": "selectAWviOrWvixFileReceivedValue",
+      "ja": "`.wvi` または `.wvix` を選択してください（指定: .%1$@）。",
+      "characters": null,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectFileStore.swift",
+      "line": 266,
+      "key": "s063",
+      "catalogKey": "ui.theWvixPackageStructureIsInvalid",
+      "symbol": "theWvixPackageStructureIsInvalid",
+      "ja": "`.wvix` パッケージの構成が正しくありません。",
+      "characters": 26,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectFileStore.swift",
+      "line": 268,
+      "key": "s064",
+      "catalogKey": "ui.bundledMediaIsMissingValue",
+      "symbol": "bundledMediaIsMissingValue",
+      "ja": "同梱素材が見つかりません: %1$@",
+      "characters": null,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Model/ProjectFileStore.swift",
+      "line": 270,
+      "key": "s065",
+      "catalogKey": "ui.cannotReadMediaToBundleValue",
+      "symbol": "cannotReadMediaToBundleValue",
+      "ja": "同梱する素材を読み出せません: %1$@",
+      "characters": null,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Rendering/EffectFrame.swift",
+      "line": 890,
+      "key": "s066",
+      "catalogKey": "ui.videoEffects",
+      "symbol": "videoEffects",
+      "ja": "映像エフェクト",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Rendering/TextLayoutEngine.swift",
+      "line": 302,
+      "key": "s067",
+      "catalogKey": "ui.systemFont",
+      "symbol": "systemFont",
+      "ja": "システムフォント",
+      "characters": 8,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Support/ApprovedUIStrings.swift",
+      "line": 6,
+      "key": "s068",
+      "catalogKey": "ui.split",
+      "symbol": "split",
+      "ja": "分割",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Support/ApprovedUIStrings.swift",
+      "line": 7,
+      "key": "s069",
+      "catalogKey": "ui.splitAndDelete",
+      "symbol": "splitAndDelete",
+      "ja": "分割して削除",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Support/ApprovedUIStrings.swift",
+      "line": 8,
+      "key": "s070",
+      "catalogKey": "ui.playbackSpeed",
+      "symbol": "playbackSpeed",
+      "ja": "再生速度",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Support/ApprovedUIStrings.swift",
+      "line": 9,
+      "key": "s071",
+      "catalogKey": "ui.layerNumber",
+      "symbol": "layerNumber",
+      "ja": "レイヤー番号",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Support/ApprovedUIStrings.swift",
+      "line": 10,
+      "key": "s072",
+      "catalogKey": "ui.chooseFile",
+      "symbol": "chooseFile",
+      "ja": "ファイルを選択",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Support/ApprovedUIStrings.swift",
+      "line": 11,
+      "key": "s073",
+      "catalogKey": "ui.expandAnimation",
+      "symbol": "expandAnimation",
+      "ja": "アニメーションを展開",
+      "characters": 10,
+      "role": "表示文字列（文脈確認）",
+      "approval": "承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Support/ApprovedUIStrings.swift",
+      "line": 12,
+      "key": "s074",
+      "catalogKey": "ui.collapseAnimation",
+      "symbol": "collapseAnimation",
+      "ja": "アニメーションを折り畳む",
+      "characters": 12,
+      "role": "表示文字列（文脈確認）",
+      "approval": "承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/GroupTimelineWindow.swift",
+      "line": 21,
+      "key": "s075",
+      "catalogKey": "ui.group",
+      "symbol": "group",
+      "ja": "グループ",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/GroupTimelineWindow.swift",
+      "line": 65,
+      "key": "s076",
+      "catalogKey": "ui.groupNotFound",
+      "symbol": "groupNotFound",
+      "ja": "グループが見つかりません",
+      "characters": 12,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/GroupTimelineWindow.swift",
+      "line": 67,
+      "key": "s077",
+      "catalogKey": "ui.checkTheGroupInTheMainWindow",
+      "symbol": "checkTheGroupInTheMainWindow",
+      "ja": "メインウィンドウでグループを確認してください。",
+      "characters": 23,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 179,
+      "key": "s078",
+      "catalogKey": "ui.outline",
+      "symbol": "outline",
+      "ja": "縁取り",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 180,
+      "key": "s079",
+      "catalogKey": "ui.outlineValuePx",
+      "symbol": "outlineValuePx",
+      "ja": "縁取り %1$@px",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 195,
+      "key": "s066",
+      "catalogKey": "ui.videoEffects",
+      "symbol": "videoEffects",
+      "ja": "映像エフェクト",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 227,
+      "key": "s080",
+      "catalogKey": "ui.reorderEffects",
+      "symbol": "reorderEffects",
+      "ja": "エフェクトを並べ替え",
+      "characters": 10,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 251,
+      "key": "s081",
+      "catalogKey": "ui.addEffect",
+      "symbol": "addEffect",
+      "ja": "エフェクトを追加",
+      "characters": 8,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 254,
+      "key": "s032",
+      "catalogKey": "ui.deleteEffects",
+      "symbol": "deleteEffects",
+      "ja": "エフェクトを削除",
+      "characters": 8,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 260,
+      "key": "s082",
+      "catalogKey": "ui.copyEffects",
+      "symbol": "copyEffects",
+      "ja": "エフェクトをコピー",
+      "characters": 9,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 266,
+      "key": "s033",
+      "catalogKey": "ui.pasteEffects",
+      "symbol": "pasteEffects",
+      "ja": "エフェクトを貼り付け",
+      "characters": 10,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 301,
+      "key": "s083",
+      "catalogKey": "ui.hideEffect",
+      "symbol": "hideEffect",
+      "ja": "エフェクトを非表示",
+      "characters": 9,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 301,
+      "key": "s084",
+      "catalogKey": "ui.showEffect",
+      "symbol": "showEffect",
+      "ja": "エフェクトを表示",
+      "characters": 8,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 302,
+      "key": "s085",
+      "catalogKey": "ui.showValue",
+      "symbol": "showValue",
+      "ja": "%1$@を表示",
+      "characters": null,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 342,
+      "key": "s086",
+      "catalogKey": "ui.toggleEffectVisibility",
+      "symbol": "toggleEffectVisibility",
+      "ja": "エフェクトの表示を切り替え",
+      "characters": 13,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 351,
+      "key": "s032",
+      "catalogKey": "ui.deleteEffects",
+      "symbol": "deleteEffects",
+      "ja": "エフェクトを削除",
+      "characters": 8,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 366,
+      "key": "s031",
+      "catalogKey": "ui.cutEffects",
+      "symbol": "cutEffects",
+      "ja": "エフェクトをカット",
+      "characters": 9,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 397,
+      "key": "s031",
+      "catalogKey": "ui.cutEffects",
+      "symbol": "cutEffects",
+      "ja": "エフェクトをカット",
+      "characters": 9,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 425,
+      "key": "s080",
+      "catalogKey": "ui.reorderEffects",
+      "symbol": "reorderEffects",
+      "ja": "エフェクトを並べ替え",
+      "characters": 10,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 467,
+      "key": "s087",
+      "catalogKey": "ui.audioEffects",
+      "symbol": "audioEffects",
+      "ja": "音声エフェクト",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 499,
+      "key": "s080",
+      "catalogKey": "ui.reorderEffects",
+      "symbol": "reorderEffects",
+      "ja": "エフェクトを並べ替え",
+      "characters": 10,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 523,
+      "key": "s081",
+      "catalogKey": "ui.addEffect",
+      "symbol": "addEffect",
+      "ja": "エフェクトを追加",
+      "characters": 8,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 533,
+      "key": "s032",
+      "catalogKey": "ui.deleteEffects",
+      "symbol": "deleteEffects",
+      "ja": "エフェクトを削除",
+      "characters": 8,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 539,
+      "key": "s082",
+      "catalogKey": "ui.copyEffects",
+      "symbol": "copyEffects",
+      "ja": "エフェクトをコピー",
+      "characters": 9,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 545,
+      "key": "s033",
+      "catalogKey": "ui.pasteEffects",
+      "symbol": "pasteEffects",
+      "ja": "エフェクトを貼り付け",
+      "characters": 10,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 580,
+      "key": "s083",
+      "catalogKey": "ui.hideEffect",
+      "symbol": "hideEffect",
+      "ja": "エフェクトを非表示",
+      "characters": 9,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 580,
+      "key": "s084",
+      "catalogKey": "ui.showEffect",
+      "symbol": "showEffect",
+      "ja": "エフェクトを表示",
+      "characters": 8,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 581,
+      "key": "s085",
+      "catalogKey": "ui.showValue",
+      "symbol": "showValue",
+      "ja": "%1$@を表示",
+      "characters": null,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 595,
+      "key": "s086",
+      "catalogKey": "ui.toggleEffectVisibility",
+      "symbol": "toggleEffectVisibility",
+      "ja": "エフェクトの表示を切り替え",
+      "characters": 13,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 604,
+      "key": "s032",
+      "catalogKey": "ui.deleteEffects",
+      "symbol": "deleteEffects",
+      "ja": "エフェクトを削除",
+      "characters": 8,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 640,
+      "key": "s031",
+      "catalogKey": "ui.cutEffects",
+      "symbol": "cutEffects",
+      "ja": "エフェクトをカット",
+      "characters": 9,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 670,
+      "key": "s080",
+      "catalogKey": "ui.reorderEffects",
+      "symbol": "reorderEffects",
+      "ja": "エフェクトを並べ替え",
+      "characters": 10,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 720,
+      "key": "s088",
+      "catalogKey": "ui.includeInBounds",
+      "symbol": "includeInBounds",
+      "ja": "アイテム境界に含める",
+      "characters": 10,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 736,
+      "key": "s089",
+      "catalogKey": "ui.opacity",
+      "symbol": "opacity",
+      "ja": "不透明度",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 748,
+      "key": "s090",
+      "catalogKey": "ui.absoluteValue",
+      "symbol": "absoluteValue",
+      "ja": "絶対値",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 762,
+      "key": "s091",
+      "catalogKey": "ui.rotationRate",
+      "symbol": "rotationRate",
+      "ja": "回転率",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 773,
+      "key": "s092",
+      "catalogKey": "ui.rotationCentre",
+      "symbol": "rotationCentre",
+      "ja": "回転の中心",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 775,
+      "key": "s088",
+      "catalogKey": "ui.includeInBounds",
+      "symbol": "includeInBounds",
+      "ja": "アイテム境界に含める",
+      "characters": 10,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 778,
+      "key": "s093",
+      "catalogKey": "ui.syncObjectBounds",
+      "symbol": "syncItemBounds",
+      "ja": "アイテム境界を同期",
+      "characters": 9,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 791,
+      "key": "s094",
+      "catalogKey": "ui.flipHorizontal",
+      "symbol": "flipHorizontal",
+      "ja": "左右反転",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 792,
+      "key": "s095",
+      "catalogKey": "ui.flipVertical",
+      "symbol": "flipVertical",
+      "ja": "上下反転",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 793,
+      "key": "s096",
+      "catalogKey": "ui.flipCentre",
+      "symbol": "flipCentre",
+      "ja": "反転の中心",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 807,
+      "key": "s097",
+      "catalogKey": "ui.scale",
+      "symbol": "scale",
+      "ja": "拡大率",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 812,
+      "key": "s098",
+      "catalogKey": "ui.scaleX",
+      "symbol": "scaleX",
+      "ja": "拡大率（X）",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 817,
+      "key": "s099",
+      "catalogKey": "ui.scaleY",
+      "symbol": "scaleY",
+      "ja": "拡大率（Y）",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 821,
+      "key": "s100",
+      "catalogKey": "ui.scaleCentre",
+      "symbol": "scaleCentre",
+      "ja": "拡大率の中心",
+      "characters": 6,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 823,
+      "key": "s088",
+      "catalogKey": "ui.includeInBounds",
+      "symbol": "includeInBounds",
+      "ja": "アイテム境界に含める",
+      "characters": 10,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 856,
+      "key": "s101",
+      "catalogKey": "ui.typeLabel",
+      "symbol": "typeLabel",
+      "ja": "種類",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 857,
+      "key": "s102",
+      "catalogKey": "ui.invert",
+      "symbol": "invert",
+      "ja": "反転",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 858,
+      "key": "s103",
+      "catalogKey": "ui.excludeColourEmoji",
+      "symbol": "excludeColourEmoji",
+      "ja": "カラー絵文字を除外",
+      "characters": 9,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 860,
+      "key": "s104",
+      "catalogKey": "ui.effectStrength",
+      "symbol": "effectStrength",
+      "ja": "エフェクトの強度",
+      "characters": 8,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 872,
+      "key": "s105",
+      "catalogKey": "ui.blendMode",
+      "symbol": "blendMode",
+      "ja": "合成モード",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 875,
+      "key": "s106",
+      "catalogKey": "ui.colour",
+      "symbol": "colour",
+      "ja": "色",
+      "characters": 1,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 880,
+      "key": "s089",
+      "catalogKey": "ui.opacity",
+      "symbol": "opacity",
+      "ja": "不透明度",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 903,
+      "key": "s107",
+      "catalogKey": "ui.gradientShape",
+      "symbol": "gradientShape",
+      "ja": "グラデーションの形状",
+      "characters": 10,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 905,
+      "key": "s108",
+      "catalogKey": "ui.centreX",
+      "symbol": "centreX",
+      "ja": "中心（X）",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 917,
+      "key": "s109",
+      "catalogKey": "ui.centreY",
+      "symbol": "centreY",
+      "ja": "中心（Y）",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 929,
+      "key": "s110",
+      "catalogKey": "ui.angle",
+      "symbol": "angle",
+      "ja": "角度",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 942,
+      "key": "s111",
+      "catalogKey": "ui.width",
+      "symbol": "width",
+      "ja": "幅",
+      "characters": 1,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 955,
+      "key": "s112",
+      "catalogKey": "ui.height",
+      "symbol": "height",
+      "ja": "高さ",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 966,
+      "key": "s113",
+      "catalogKey": "ui.unit",
+      "symbol": "unit",
+      "ja": "単位",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 967,
+      "key": "s114",
+      "catalogKey": "ui.stops",
+      "symbol": "stops",
+      "ja": "ストップ",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 973,
+      "key": "s115",
+      "catalogKey": "ui.repeatLabel",
+      "symbol": "repeatLabel",
+      "ja": "繰り返し",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 974,
+      "key": "s116",
+      "catalogKey": "ui.colourInterpolation",
+      "symbol": "colourInterpolation",
+      "ja": "色補間",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 975,
+      "key": "s117",
+      "catalogKey": "ui.colourCurve",
+      "symbol": "colourCurve",
+      "ja": "色補間のカーブ",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1159,
+      "key": "s102",
+      "catalogKey": "ui.invert",
+      "symbol": "invert",
+      "ja": "反転",
+      "characters": 2,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1160,
+      "key": "s102",
+      "catalogKey": "ui.invert",
+      "symbol": "invert",
+      "ja": "反転",
+      "characters": 2,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1167,
+      "key": "s118",
+      "catalogKey": "ui.rotate90",
+      "symbol": "rotate90",
+      "ja": "90°回転",
+      "characters": 5,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1168,
+      "key": "s118",
+      "catalogKey": "ui.rotate90",
+      "symbol": "rotate90",
+      "ja": "90°回転",
+      "characters": 5,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1236,
+      "key": "s119",
+      "catalogKey": "ui.position",
+      "symbol": "position",
+      "ja": "位置",
+      "characters": 2,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1244,
+      "key": "s120",
+      "catalogKey": "ui.delete",
+      "symbol": "delete",
+      "ja": "削除",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1301,
+      "key": "s121",
+      "catalogKey": "ui.colourBar",
+      "symbol": "colourBar",
+      "ja": "カラーバー",
+      "characters": 5,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1325,
+      "key": "s122",
+      "catalogKey": "ui.lineWidth",
+      "symbol": "lineWidth",
+      "ja": "線幅",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1335,
+      "key": "s119",
+      "catalogKey": "ui.position",
+      "symbol": "position",
+      "ja": "位置",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1336,
+      "key": "s123",
+      "catalogKey": "ui.cornerShape",
+      "symbol": "cornerShape",
+      "ja": "角の形状",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1338,
+      "key": "s124",
+      "catalogKey": "ui.miterLimitAngle",
+      "symbol": "miterLimitAngle",
+      "ja": "マイター限界の角度",
+      "characters": 9,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1350,
+      "key": "s106",
+      "catalogKey": "ui.colour",
+      "symbol": "colour",
+      "ja": "色",
+      "characters": 1,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1355,
+      "key": "s089",
+      "catalogKey": "ui.opacity",
+      "symbol": "opacity",
+      "ja": "不透明度",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1361,
+      "key": "s088",
+      "catalogKey": "ui.includeInBounds",
+      "symbol": "includeInBounds",
+      "ja": "アイテム境界に含める",
+      "characters": 10,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1879,
+      "key": "s125",
+      "catalogKey": "ui.all",
+      "symbol": "all",
+      "ja": "すべて",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1880,
+      "key": "s126",
+      "catalogKey": "ui.favourites",
+      "symbol": "favourites",
+      "ja": "お気に入り",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1889,
+      "key": "s127",
+      "catalogKey": "ui.noEffects",
+      "symbol": "noEffects",
+      "ja": "エフェクトがありません",
+      "characters": 11,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1905,
+      "key": "s128",
+      "catalogKey": "ui.removeFromFavourites",
+      "symbol": "removeFromFavourites",
+      "ja": "お気に入りから削除",
+      "characters": 9,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1906,
+      "key": "s129",
+      "catalogKey": "ui.addToFavourites",
+      "symbol": "addToFavourites",
+      "ja": "お気に入りに追加",
+      "characters": 8,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1915,
+      "key": "s128",
+      "catalogKey": "ui.removeFromFavourites",
+      "symbol": "removeFromFavourites",
+      "ja": "お気に入りから削除",
+      "characters": 9,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1915,
+      "key": "s129",
+      "catalogKey": "ui.addToFavourites",
+      "symbol": "addToFavourites",
+      "ja": "お気に入りに追加",
+      "characters": 8,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1924,
+      "key": "s011",
+      "catalogKey": "ui.cancel",
+      "symbol": "cancel",
+      "ja": "キャンセル",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/EffectInspectorSections.swift",
+      "line": 1981,
+      "key": "s081",
+      "catalogKey": "ui.addEffect",
+      "symbol": "addEffect",
+      "ja": "エフェクトを追加",
+      "characters": 8,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 89,
+      "key": "s130",
+      "catalogKey": "ui.mixed",
+      "symbol": "mixed",
+      "ja": "混在",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 103,
+      "key": "s131",
+      "catalogKey": "ui.changeValue",
+      "symbol": "changeValue",
+      "ja": "%1$@を変更",
+      "characters": null,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 147,
+      "key": "s131",
+      "catalogKey": "ui.changeValue",
+      "symbol": "changeValue",
+      "ja": "%1$@を変更",
+      "characters": null,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 181,
+      "key": "s132",
+      "catalogKey": "ui.topLeft",
+      "symbol": "topLeft",
+      "ja": "左上",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 181,
+      "key": "s133",
+      "catalogKey": "ui.top",
+      "symbol": "top",
+      "ja": "上",
+      "characters": 1,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 181,
+      "key": "s134",
+      "catalogKey": "ui.topRight",
+      "symbol": "topRight",
+      "ja": "右上",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 182,
+      "key": "s135",
+      "catalogKey": "ui.left",
+      "symbol": "left",
+      "ja": "左",
+      "characters": 1,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 182,
+      "key": "s136",
+      "catalogKey": "ui.centre",
+      "symbol": "centre",
+      "ja": "中央",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 182,
+      "key": "s137",
+      "catalogKey": "ui.right",
+      "symbol": "right",
+      "ja": "右",
+      "characters": 1,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 183,
+      "key": "s138",
+      "catalogKey": "ui.bottomLeft",
+      "symbol": "bottomLeft",
+      "ja": "左下",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 183,
+      "key": "s139",
+      "catalogKey": "ui.bottom",
+      "symbol": "bottom",
+      "ja": "下",
+      "characters": 1,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 183,
+      "key": "s140",
+      "catalogKey": "ui.bottomRight",
+      "symbol": "bottomRight",
+      "ja": "右下",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 215,
+      "key": "s141",
+      "catalogKey": "ui.custom",
+      "symbol": "custom",
+      "ja": "カスタム",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 231,
+      "key": "s142",
+      "catalogKey": "ui.entireCanvas",
+      "symbol": "entireCanvas",
+      "ja": "画面全体",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 251,
+      "key": "s143",
+      "catalogKey": "ui.reference",
+      "symbol": "reference",
+      "ja": "基準",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 272,
+      "key": "s144",
+      "catalogKey": "ui.origin",
+      "symbol": "origin",
+      "ja": "原点",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 331,
+      "key": "s075",
+      "catalogKey": "ui.group",
+      "symbol": "group",
+      "ja": "グループ",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 332,
+      "key": "s058",
+      "catalogKey": "ui.video",
+      "symbol": "video",
+      "ja": "動画",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 333,
+      "key": "s057",
+      "catalogKey": "ui.image",
+      "symbol": "image",
+      "ja": "画像",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 334,
+      "key": "s056",
+      "catalogKey": "ui.shape",
+      "symbol": "shape",
+      "ja": "図形",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorFields.swift",
+      "line": 353,
+      "key": "s145",
+      "catalogKey": "ui.notSelected",
+      "symbol": "notSelected",
+      "ja": "未選択",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 37,
+      "key": "s146",
+      "catalogKey": "ui.general",
+      "symbol": "general",
+      "ja": "全般",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 38,
+      "key": "s147",
+      "catalogKey": "ui.name",
+      "symbol": "name",
+      "ja": "名前",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 40,
+      "key": "s106",
+      "catalogKey": "ui.colour",
+      "symbol": "colour",
+      "ja": "色",
+      "characters": 1,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 55,
+      "key": "s148",
+      "catalogKey": "ui.start",
+      "symbol": "start",
+      "ja": "開始",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 56,
+      "key": "s149",
+      "catalogKey": "ui.duration",
+      "symbol": "duration",
+      "ja": "長さ",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 57,
+      "key": "s150",
+      "catalogKey": "ui.notes",
+      "symbol": "notes",
+      "ja": "メモ",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 60,
+      "key": "s151",
+      "catalogKey": "ui.origin2",
+      "symbol": "origin2",
+      "ja": "由来",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 67,
+      "key": "s152",
+      "catalogKey": "ui.changeOrigin",
+      "symbol": "changeOrigin",
+      "ja": "由来を変更",
+      "characters": 5,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 71,
+      "key": "s153",
+      "catalogKey": "ui.rights",
+      "symbol": "rights",
+      "ja": "権利",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 78,
+      "key": "s154",
+      "catalogKey": "ui.changeRights",
+      "symbol": "changeRights",
+      "ja": "権利を変更",
+      "characters": 5,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 82,
+      "key": "s155",
+      "catalogKey": "ui.usageTerms",
+      "symbol": "usageTerms",
+      "ja": "利用条件",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 89,
+      "key": "s156",
+      "catalogKey": "ui.changeUsageTerms",
+      "symbol": "changeUsageTerms",
+      "ja": "利用条件を変更",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 93,
+      "key": "s157",
+      "catalogKey": "ui.unverified",
+      "symbol": "unverified",
+      "ja": "未確認",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 94,
+      "key": "s158",
+      "catalogKey": "ui.possibleAIOutput",
+      "symbol": "possibleAIOutput",
+      "ja": "AI出力の可能性がある",
+      "characters": 11,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 168,
+      "key": "s011",
+      "catalogKey": "ui.cancel",
+      "symbol": "cancel",
+      "ja": "キャンセル",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 171,
+      "key": "s163",
+      "catalogKey": "ui.apply",
+      "symbol": "apply",
+      "ja": "適用",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 191,
+      "key": "s164",
+      "catalogKey": "ui.rendering",
+      "symbol": "rendering",
+      "ja": "描画",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 192,
+      "key": "s165",
+      "catalogKey": "ui.placementReference",
+      "symbol": "placementReference",
+      "ja": "配置基準",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "承認記録あり（governance.md 固定仕様・描画モデル）"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 193,
+      "key": "s166",
+      "catalogKey": "ui.anchor",
+      "symbol": "anchor",
+      "ja": "アンカー",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 194,
+      "key": "s105",
+      "catalogKey": "ui.blendMode",
+      "symbol": "blendMode",
+      "ja": "合成モード",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 205,
+      "key": "s056",
+      "catalogKey": "ui.shape",
+      "symbol": "shape",
+      "ja": "図形",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 206,
+      "key": "s101",
+      "catalogKey": "ui.typeLabel",
+      "symbol": "typeLabel",
+      "ja": "種類",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 210,
+      "key": "s167",
+      "catalogKey": "ui.sizeMode",
+      "symbol": "sizeMode",
+      "ja": "サイズ指定",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 213,
+      "key": "s168",
+      "catalogKey": "ui.size",
+      "symbol": "size",
+      "ja": "サイズ",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 214,
+      "key": "s169",
+      "catalogKey": "ui.aspectRatio",
+      "symbol": "aspectRatio",
+      "ja": "アスペクト比",
+      "characters": 6,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 216,
+      "key": "s111",
+      "catalogKey": "ui.width",
+      "symbol": "width",
+      "ja": "幅",
+      "characters": 1,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 217,
+      "key": "s112",
+      "catalogKey": "ui.height",
+      "symbol": "height",
+      "ja": "高さ",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 221,
+      "key": "s170",
+      "catalogKey": "ui.cornerRadius",
+      "symbol": "cornerRadius",
+      "ja": "角丸",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 222,
+      "key": "s171",
+      "catalogKey": "ui.legacyCorners",
+      "symbol": "legacyCorners",
+      "ja": "レガシー角丸",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 244,
+      "key": "s058",
+      "catalogKey": "ui.video",
+      "symbol": "video",
+      "ja": "動画",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 245,
+      "key": "s172",
+      "catalogKey": "ui.file",
+      "symbol": "file",
+      "ja": "ファイル",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 246,
+      "key": "s173",
+      "catalogKey": "ui.volume",
+      "symbol": "volume",
+      "ja": "音量",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 247,
+      "key": "s174",
+      "catalogKey": "ui.pan",
+      "symbol": "pan",
+      "ja": "パン",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 249,
+      "key": "s175",
+      "catalogKey": "ui.preservePitch",
+      "symbol": "preservePitch",
+      "ja": "音程維持",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 250,
+      "key": "s176",
+      "catalogKey": "ui.mediaEnd",
+      "symbol": "mediaEnd",
+      "ja": "素材末尾",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 260,
+      "key": "s177",
+      "catalogKey": "ui.audio",
+      "symbol": "audio",
+      "ja": "音声",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 261,
+      "key": "s172",
+      "catalogKey": "ui.file",
+      "symbol": "file",
+      "ja": "ファイル",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 262,
+      "key": "s173",
+      "catalogKey": "ui.volume",
+      "symbol": "volume",
+      "ja": "音量",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 263,
+      "key": "s174",
+      "catalogKey": "ui.pan",
+      "symbol": "pan",
+      "ja": "パン",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 265,
+      "key": "s175",
+      "catalogKey": "ui.preservePitch",
+      "symbol": "preservePitch",
+      "ja": "音程維持",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 266,
+      "key": "s176",
+      "catalogKey": "ui.mediaEnd",
+      "symbol": "mediaEnd",
+      "ja": "素材末尾",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 276,
+      "key": "s057",
+      "catalogKey": "ui.image",
+      "symbol": "image",
+      "ja": "画像",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 277,
+      "key": "s172",
+      "catalogKey": "ui.file",
+      "symbol": "file",
+      "ja": "ファイル",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 288,
+      "key": "s172",
+      "catalogKey": "ui.file",
+      "symbol": "file",
+      "ja": "ファイル",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 289,
+      "key": "s178",
+      "catalogKey": "ui.lipSyncLayer",
+      "symbol": "lipSyncLayer",
+      "ja": "口パク監視レイヤー",
+      "characters": 9,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 290,
+      "key": "s179",
+      "catalogKey": "ui.none",
+      "symbol": "none",
+      "ja": "なし",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 295,
+      "key": "s180",
+      "catalogKey": "ui.lipSyncSensitivity",
+      "symbol": "lipSyncSensitivity",
+      "ja": "口パク感度",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 296,
+      "key": "s181",
+      "catalogKey": "ui.blinkRate",
+      "symbol": "blinkRate",
+      "ja": "瞬き頻度",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 296,
+      "key": "s182",
+      "catalogKey": "ui.min",
+      "symbol": "min",
+      "ja": "回/分",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/InspectorSections.swift",
+      "line": 303,
+      "key": "s183",
+      "catalogKey": "ui.showValue2",
+      "symbol": "showValue2",
+      "ja": "「%1$@」を表示",
+      "characters": null,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 280,
+      "key": "s130",
+      "catalogKey": "ui.mixed",
+      "symbol": "mixed",
+      "ja": "混在",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 289,
+      "key": "s106",
+      "catalogKey": "ui.colour",
+      "symbol": "colour",
+      "ja": "色",
+      "characters": 1,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 307,
+      "key": "s184",
+      "catalogKey": "ui.changeColour",
+      "symbol": "changeColour",
+      "ja": "色を変更",
+      "characters": 4,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 313,
+      "key": "s184",
+      "catalogKey": "ui.changeColour",
+      "symbol": "changeColour",
+      "ja": "色を変更",
+      "characters": 4,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 328,
+      "key": "s185",
+      "catalogKey": "ui.hdrOpacityComparisonPreview",
+      "symbol": "hdrOpacityComparisonPreview",
+      "ja": "HDR 不透明度比較プレビュー",
+      "characters": 15,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 329,
+      "key": "s186",
+      "catalogKey": "ui.opacityComparisonPreview",
+      "symbol": "opacityComparisonPreview",
+      "ja": "不透明度比較プレビュー",
+      "characters": 11,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 437,
+      "key": "s187",
+      "catalogKey": "ui.sampleColourFromScreen",
+      "symbol": "sampleColourFromScreen",
+      "ja": "画面から色を採取",
+      "characters": 8,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 438,
+      "key": "s188",
+      "catalogKey": "ui.eyedropper",
+      "symbol": "eyedropper",
+      "ja": "スポイト",
+      "characters": 4,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 455,
+      "key": "s189",
+      "catalogKey": "ui.presets",
+      "symbol": "presets",
+      "ja": "プリセット",
+      "characters": 5,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 455,
+      "key": "s189",
+      "catalogKey": "ui.presets",
+      "symbol": "presets",
+      "ja": "プリセット",
+      "characters": 5,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 463,
+      "key": "s190",
+      "catalogKey": "ui.label10BitHdrEdrEditing",
+      "symbol": "label10BitHdrEdrEditing",
+      "ja": "10bit HDR（EDR）編集",
+      "characters": 16,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 463,
+      "key": "s191",
+      "catalogKey": "ui.thisDisplayDoesNotSupportHdr",
+      "symbol": "thisDisplayDoesNotSupportHdr",
+      "ja": "このディスプレイでは HDR 非対応",
+      "characters": 18,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 468,
+      "key": "s192",
+      "catalogKey": "ui.colourModel",
+      "symbol": "colourModel",
+      "ja": "色モデル",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 476,
+      "key": "s192",
+      "catalogKey": "ui.colourModel",
+      "symbol": "colourModel",
+      "ja": "色モデル",
+      "characters": 4,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 501,
+      "key": "s193",
+      "catalogKey": "ui.display",
+      "symbol": "display",
+      "ja": "表示",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 523,
+      "key": "s194",
+      "catalogKey": "ui.lightness",
+      "symbol": "lightness",
+      "ja": "明度",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 537,
+      "key": "s195",
+      "catalogKey": "ui.chroma",
+      "symbol": "chroma",
+      "ja": "彩度",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 550,
+      "key": "s196",
+      "catalogKey": "ui.hue",
+      "symbol": "hue",
+      "ja": "色相",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 523,
+      "key": "s194",
+      "catalogKey": "ui.lightness",
+      "symbol": "lightness",
+      "ja": "明度",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 537,
+      "key": "s195",
+      "catalogKey": "ui.chroma",
+      "symbol": "chroma",
+      "ja": "彩度",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 594,
+      "key": "s196",
+      "catalogKey": "ui.hue",
+      "symbol": "hue",
+      "ja": "色相",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 611,
+      "key": "s197",
+      "catalogKey": "ui.red",
+      "symbol": "red",
+      "ja": "赤",
+      "characters": 1,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 625,
+      "key": "s198",
+      "catalogKey": "ui.green",
+      "symbol": "green",
+      "ja": "緑",
+      "characters": 1,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 639,
+      "key": "s199",
+      "catalogKey": "ui.blue",
+      "symbol": "blue",
+      "ja": "青",
+      "characters": 1,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 659,
+      "key": "s089",
+      "catalogKey": "ui.opacity",
+      "symbol": "opacity",
+      "ja": "不透明度",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 675,
+      "key": "s200",
+      "catalogKey": "ui.colourCode",
+      "symbol": "colourCode",
+      "ja": "カラーコード",
+      "characters": 6,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 855,
+      "key": "s201",
+      "catalogKey": "ui.white",
+      "symbol": "white",
+      "ja": "ホワイト",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 856,
+      "key": "s202",
+      "catalogKey": "ui.black",
+      "symbol": "black",
+      "ja": "ブラック",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 857,
+      "key": "s203",
+      "catalogKey": "ui.grey",
+      "symbol": "grey",
+      "ja": "グレー",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 858,
+      "key": "s204",
+      "catalogKey": "ui.red2",
+      "symbol": "red2",
+      "ja": "レッド",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 859,
+      "key": "s205",
+      "catalogKey": "ui.orange",
+      "symbol": "orange",
+      "ja": "オレンジ",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 860,
+      "key": "s206",
+      "catalogKey": "ui.yellow",
+      "symbol": "yellow",
+      "ja": "イエロー",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 861,
+      "key": "s207",
+      "catalogKey": "ui.green2",
+      "symbol": "green2",
+      "ja": "グリーン",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 862,
+      "key": "s208",
+      "catalogKey": "ui.mint",
+      "symbol": "mint",
+      "ja": "ミント",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 863,
+      "key": "s209",
+      "catalogKey": "ui.cyan",
+      "symbol": "cyan",
+      "ja": "シアン",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 864,
+      "key": "s210",
+      "catalogKey": "ui.blue2",
+      "symbol": "blue2",
+      "ja": "ブルー",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 865,
+      "key": "s211",
+      "catalogKey": "ui.indigo",
+      "symbol": "indigo",
+      "ja": "インディゴ",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 866,
+      "key": "s212",
+      "catalogKey": "ui.purple",
+      "symbol": "purple",
+      "ja": "パープル",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 867,
+      "key": "s213",
+      "catalogKey": "ui.pink",
+      "symbol": "pink",
+      "ja": "ピンク",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 1245,
+      "key": "s196",
+      "catalogKey": "ui.hue",
+      "symbol": "hue",
+      "ja": "色相",
+      "characters": 2,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 1246,
+      "key": "s214",
+      "catalogKey": "ui.valueDegrees",
+      "symbol": "valueDegrees",
+      "ja": "%1$@度",
+      "characters": null,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 1269,
+      "key": "s215",
+      "catalogKey": "ui.perceptualColourPicker",
+      "symbol": "perceptualColourPicker",
+      "ja": "知覚 色選択",
+      "characters": 6,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 1382,
+      "key": "s196",
+      "catalogKey": "ui.hue",
+      "symbol": "hue",
+      "ja": "色相",
+      "characters": 2,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 1383,
+      "key": "s214",
+      "catalogKey": "ui.valueDegrees",
+      "symbol": "valueDegrees",
+      "ja": "%1$@度",
+      "characters": null,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 1409,
+      "key": "s216",
+      "catalogKey": "ui.legacyColourPicker",
+      "symbol": "legacyColourPicker",
+      "ja": "レガシー 色選択",
+      "characters": 8,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 1503,
+      "key": "s217",
+      "catalogKey": "ui.saturationAndBrightness",
+      "symbol": "saturationAndBrightness",
+      "ja": "彩度と明るさ",
+      "characters": 6,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 1505,
+      "key": "s218",
+      "catalogKey": "ui.saturationValuePercentBrightnessValuePercent",
+      "symbol": "saturationValuePercentBrightnessValuePercent",
+      "ja": "彩度 %1$@パーセント、明るさ %2$@パーセント",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 1764,
+      "key": "s219",
+      "catalogKey": "ui.lightnessAndChroma",
+      "symbol": "lightnessAndChroma",
+      "ja": "明度と彩度",
+      "characters": 5,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 1766,
+      "key": "s220",
+      "catalogKey": "ui.lightnessValuePercentChromaValue",
+      "symbol": "lightnessValuePercentChromaValue",
+      "ja": "明度 %1$@パーセント、彩度 %2$@",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 48,
+      "key": "s221",
+      "catalogKey": "ui.wrapHeight",
+      "symbol": "wrapHeight",
+      "ja": "折り返し高さ",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 48,
+      "key": "s222",
+      "catalogKey": "ui.wrapWidth",
+      "symbol": "wrapWidth",
+      "ja": "折り返し幅",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 52,
+      "key": "s223",
+      "catalogKey": "ui.frameWidth",
+      "symbol": "frameWidth",
+      "ja": "枠の幅",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 52,
+      "key": "s224",
+      "catalogKey": "ui.frameHeight",
+      "symbol": "frameHeight",
+      "ja": "枠の高さ",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 262,
+      "key": "s055",
+      "catalogKey": "ui.text",
+      "symbol": "text",
+      "ja": "テキスト",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 263,
+      "key": "s055",
+      "catalogKey": "ui.text",
+      "symbol": "text",
+      "ja": "テキスト",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 269,
+      "key": "s225",
+      "catalogKey": "ui.changeText",
+      "symbol": "changeText",
+      "ja": "テキストを変更",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 275,
+      "key": "s226",
+      "catalogKey": "ui.font",
+      "symbol": "font",
+      "ja": "フォント",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 286,
+      "key": "s227",
+      "catalogKey": "ui.typography",
+      "symbol": "typography",
+      "ja": "タイポグラフィ",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 287,
+      "key": "s130",
+      "catalogKey": "ui.mixed",
+      "symbol": "mixed",
+      "ja": "混在",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 287,
+      "key": "s044",
+      "catalogKey": "ui.open",
+      "symbol": "open",
+      "ja": "開く…",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 291,
+      "key": "s228",
+      "catalogKey": "ui.fontSize",
+      "symbol": "fontSize",
+      "ja": "フォントサイズ",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 302,
+      "key": "s229",
+      "catalogKey": "ui.automaticLineSpacing",
+      "symbol": "automaticLineSpacing",
+      "ja": "行間を自動",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 304,
+      "key": "s230",
+      "catalogKey": "ui.lineSpacing",
+      "symbol": "lineSpacing",
+      "ja": "行間",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 317,
+      "key": "s231",
+      "catalogKey": "ui.characterSpacing",
+      "symbol": "characterSpacing",
+      "ja": "字間",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 329,
+      "key": "s232",
+      "catalogKey": "ui.textAlignment",
+      "symbol": "textAlignment",
+      "ja": "文字揃え",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 334,
+      "key": "s233",
+      "catalogKey": "ui.verticalText",
+      "symbol": "verticalText",
+      "ja": "縦書",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 335,
+      "key": "s234",
+      "catalogKey": "ui.textWrapping",
+      "symbol": "textWrapping",
+      "ja": "折り返し設定",
+      "characters": 6,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 340,
+      "key": "s235",
+      "catalogKey": "ui.contextualWrapping",
+      "symbol": "contextualWrapping",
+      "ja": "文脈に応じて折り返し",
+      "characters": 10,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 368,
+      "key": "s236",
+      "catalogKey": "ui.emojiFont",
+      "symbol": "emojiFont",
+      "ja": "絵文字フォント",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 371,
+      "key": "s130",
+      "catalogKey": "ui.mixed",
+      "symbol": "mixed",
+      "ja": "混在",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 382,
+      "key": "s237",
+      "catalogKey": "ui.objectBounds",
+      "symbol": "itemBounds",
+      "ja": "アイテム境界",
+      "characters": 6,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 405,
+      "key": "s130",
+      "catalogKey": "ui.mixed",
+      "symbol": "mixed",
+      "ja": "混在",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 671,
+      "key": "s238",
+      "catalogKey": "ui.mixedFonts",
+      "symbol": "mixedFonts",
+      "ja": "フォントが混在しています",
+      "characters": 12,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 672,
+      "key": "s239",
+      "catalogKey": "ui.toOpenTypographyUnifyTheSelectedFontsUsingTheFirstFontValue",
+      "symbol": "toOpenTypographyUnifyTheSelectedFontsUsingTheFirstFontValue",
+      "ja": "タイポグラフィを開くには、選択範囲のフォントを先頭の『%1$@』に統一します。",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 673,
+      "key": "s240",
+      "catalogKey": "ui.unifyAndOpen",
+      "symbol": "unifyAndOpen",
+      "ja": "統一して開く",
+      "characters": 6,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 674,
+      "key": "s011",
+      "catalogKey": "ui.cancel",
+      "symbol": "cancel",
+      "ja": "キャンセル",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 676,
+      "key": "s241",
+      "catalogKey": "ui.doNotShowAgain",
+      "symbol": "doNotShowAgain",
+      "ja": "今後表示しない",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 767,
+      "key": "s130",
+      "catalogKey": "ui.mixed",
+      "symbol": "mixed",
+      "ja": "混在",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 769,
+      "key": "s242",
+      "catalogKey": "ui.unifyTheFontsThenReopenThisWindow",
+      "symbol": "unifyTheFontsThenReopenThisWindow",
+      "ja": "フォントを統一してから開き直してください。",
+      "characters": 21,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 775,
+      "key": "s189",
+      "catalogKey": "ui.presets",
+      "symbol": "presets",
+      "ja": "プリセット",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 777,
+      "key": "s141",
+      "catalogKey": "ui.custom",
+      "symbol": "custom",
+      "ja": "カスタム",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 804,
+      "key": "s243",
+      "catalogKey": "ui.bold",
+      "symbol": "bold",
+      "ja": "太字",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 805,
+      "key": "s244",
+      "catalogKey": "ui.italic",
+      "symbol": "italic",
+      "ja": "イタリック",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 806,
+      "key": "s245",
+      "catalogKey": "ui.underline",
+      "symbol": "underline",
+      "ja": "下線",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 807,
+      "key": "s246",
+      "catalogKey": "ui.strikethrough",
+      "symbol": "strikethrough",
+      "ja": "打ち消し線",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 814,
+      "key": "s247",
+      "catalogKey": "ui.textNotFound",
+      "symbol": "textNotFound",
+      "ja": "テキストが見つかりません",
+      "characters": 12,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1024,
+      "key": "s248",
+      "catalogKey": "ui.fontsAreNotInstalled",
+      "symbol": "fontsAreNotInstalled",
+      "ja": "フォントがインストールされていません",
+      "characters": 18,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1032,
+      "key": "s249",
+      "catalogKey": "ui.valueValue",
+      "symbol": "valueValue",
+      "ja": "%1$@・%2$@",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1038,
+      "key": "s250",
+      "catalogKey": "ui.replacementFont",
+      "symbol": "replacementFont",
+      "ja": "置換フォント…",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1055,
+      "key": "s009",
+      "catalogKey": "ui.close",
+      "symbol": "close",
+      "ja": "閉じる",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1171,
+      "key": "s251",
+      "catalogKey": "ui.valueCustom",
+      "symbol": "valueCustom",
+      "ja": "%1$@ カスタム",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1253,
+      "key": "s252",
+      "catalogKey": "ui.regular",
+      "symbol": "regular",
+      "ja": "標準",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1289,
+      "key": "s252",
+      "catalogKey": "ui.regular",
+      "symbol": "regular",
+      "ja": "標準",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1433,
+      "key": "s253",
+      "catalogKey": "ui.chooseFromInstalledEmojiFonts",
+      "symbol": "chooseFromInstalledEmojiFonts",
+      "ja": "インストール済みの絵文字フォントから選択",
+      "characters": 20,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1433,
+      "key": "s254",
+      "catalogKey": "ui.chooseFromInstalledFonts",
+      "symbol": "chooseFromInstalledFonts",
+      "ja": "インストール済みフォントから選択",
+      "characters": 16,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1439,
+      "key": "s236",
+      "catalogKey": "ui.emojiFont",
+      "symbol": "emojiFont",
+      "ja": "絵文字フォント",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1439,
+      "key": "s226",
+      "catalogKey": "ui.font",
+      "symbol": "font",
+      "ja": "フォント",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1476,
+      "key": "s255",
+      "catalogKey": "ui.noMatchingFonts",
+      "symbol": "noMatchingFonts",
+      "ja": "該当するフォントがありません",
+      "characters": 14,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WColorChannelRow.swift",
+      "line": 104,
+      "key": "s131",
+      "catalogKey": "ui.changeValue",
+      "symbol": "changeValue",
+      "ja": "%1$@を変更",
+      "characters": null,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WColorChannelRow.swift",
+      "line": 126,
+      "key": "s131",
+      "catalogKey": "ui.changeValue",
+      "symbol": "changeValue",
+      "ja": "%1$@を変更",
+      "characters": null,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WColorChannelRow.swift",
+      "line": 410,
+      "key": "s197",
+      "catalogKey": "ui.red",
+      "symbol": "red",
+      "ja": "赤",
+      "characters": 1,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WColorChannelRow.swift",
+      "line": 411,
+      "key": "s198",
+      "catalogKey": "ui.green",
+      "symbol": "green",
+      "ja": "緑",
+      "characters": 1,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WColorChannelRow.swift",
+      "line": 412,
+      "key": "s199",
+      "catalogKey": "ui.blue",
+      "symbol": "blue",
+      "ja": "青",
+      "characters": 1,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WColorChannelRow.swift",
+      "line": 662,
+      "key": "s256",
+      "catalogKey": "ui.valuePercent",
+      "symbol": "valuePercent",
+      "ja": "%1$@パーセント",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WColorChannelRow.swift",
+      "line": 663,
+      "key": "s214",
+      "catalogKey": "ui.valueDegrees",
+      "symbol": "valueDegrees",
+      "ja": "%1$@度",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WColorChannelRow.swift",
+      "line": 764,
+      "key": "s256",
+      "catalogKey": "ui.valuePercent",
+      "symbol": "valuePercent",
+      "ja": "%1$@パーセント",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WColorChannelRow.swift",
+      "line": 765,
+      "key": "s214",
+      "catalogKey": "ui.valueDegrees",
+      "symbol": "valueDegrees",
+      "ja": "%1$@度",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 267,
+      "key": "s131",
+      "catalogKey": "ui.changeValue",
+      "symbol": "changeValue",
+      "ja": "%1$@を変更",
+      "characters": null,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 279,
+      "key": "s131",
+      "catalogKey": "ui.changeValue",
+      "symbol": "changeValue",
+      "ja": "%1$@を変更",
+      "characters": null,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 308,
+      "key": "s257",
+      "catalogKey": "ui.cannotExpandBecauseTheSelectedKeyframePositionsDoNotMatch",
+      "symbol": "cannotExpandBecauseTheSelectedKeyframePositionsDoNotMatch",
+      "ja": "複数選択のキーフレーム位置が一致しないため展開できません",
+      "characters": 28,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 310,
+      "key": "s258",
+      "catalogKey": "ui.animationForValue",
+      "symbol": "animationForValue",
+      "ja": "%1$@のアニメーション",
+      "characters": null,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 311,
+      "key": "s259",
+      "catalogKey": "ui.expanded",
+      "symbol": "expanded",
+      "ja": "展開中",
+      "characters": 3,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 311,
+      "key": "s260",
+      "catalogKey": "ui.collapsed",
+      "symbol": "collapsed",
+      "ja": "折り畳み",
+      "characters": 4,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 651,
+      "key": "s261",
+      "catalogKey": "ui.useManualValue",
+      "symbol": "useManualValue",
+      "ja": "手動値にする",
+      "characters": 6,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 651,
+      "key": "s262",
+      "catalogKey": "ui.calculateFromAdjacentManualValues",
+      "symbol": "calculateFromAdjacentManualValues",
+      "ja": "前後の手動値から自動算出",
+      "characters": 12,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 748,
+      "key": "s263",
+      "catalogKey": "ui.toggleAutomaticValue",
+      "symbol": "toggleAutomaticValue",
+      "ja": "自動値を切り替え",
+      "characters": 8,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 757,
+      "key": "s130",
+      "catalogKey": "ui.mixed",
+      "symbol": "mixed",
+      "ja": "混在",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 760,
+      "key": "s179",
+      "catalogKey": "ui.none",
+      "symbol": "none",
+      "ja": "なし",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 761,
+      "key": "s264",
+      "catalogKey": "ui.linear",
+      "symbol": "linear",
+      "ja": "直線",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 762,
+      "key": "s265",
+      "catalogKey": "ui.decelerate",
+      "symbol": "decelerate",
+      "ja": "減速",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 769,
+      "key": "s266",
+      "catalogKey": "ui.accelerate",
+      "symbol": "accelerate",
+      "ja": "加速",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 776,
+      "key": "s141",
+      "catalogKey": "ui.custom",
+      "symbol": "custom",
+      "ja": "カスタム",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 849,
+      "key": "s267",
+      "catalogKey": "ui.changeSegmentCurve",
+      "symbol": "changeSegmentCurve",
+      "ja": "区間カーブを変更",
+      "characters": 8,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 958,
+      "key": "s130",
+      "catalogKey": "ui.mixed",
+      "symbol": "mixed",
+      "ja": "混在",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 967,
+      "key": "s130",
+      "catalogKey": "ui.mixed",
+      "symbol": "mixed",
+      "ja": "混在",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 982,
+      "key": "s130",
+      "catalogKey": "ui.mixed",
+      "symbol": "mixed",
+      "ja": "混在",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Inspector/WNumericRow.swift",
+      "line": 986,
+      "key": "s130",
+      "catalogKey": "ui.mixed",
+      "symbol": "mixed",
+      "ja": "混在",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/InspectorPane.swift",
+      "line": 76,
+      "key": "s047",
+      "catalogKey": "ui.project",
+      "symbol": "project",
+      "ja": "プロジェクト",
+      "characters": 6,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/InspectorPane.swift",
+      "line": 77,
+      "key": "s147",
+      "catalogKey": "ui.name",
+      "symbol": "name",
+      "ja": "名前",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/InspectorPane.swift",
+      "line": 78,
+      "key": "s106",
+      "catalogKey": "ui.colour",
+      "symbol": "colour",
+      "ja": "色",
+      "characters": 1,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/InspectorPane.swift",
+      "line": 79,
+      "key": "s150",
+      "catalogKey": "ui.notes",
+      "symbol": "notes",
+      "ja": "メモ",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/MotionEditorWindow.swift",
+      "line": 60,
+      "key": "s268",
+      "catalogKey": "ui.motionCurve",
+      "symbol": "motionCurve",
+      "ja": "モーションカーブ",
+      "characters": 8,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/MotionEditorWindow.swift",
+      "line": 84,
+      "key": "s269",
+      "catalogKey": "ui.independent",
+      "symbol": "independent",
+      "ja": "独立",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/MotionEditorWindow.swift",
+      "line": 85,
+      "key": "s270",
+      "catalogKey": "ui.smooth",
+      "symbol": "smooth",
+      "ja": "スムーズ",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/MotionEditorWindow.swift",
+      "line": 86,
+      "key": "s271",
+      "catalogKey": "ui.symmetric",
+      "symbol": "symmetric",
+      "ja": "対称",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/MotionEditorWindow.swift",
+      "line": 194,
+      "key": "s272",
+      "catalogKey": "ui.editMotionCurve",
+      "symbol": "editMotionCurve",
+      "ja": "モーションカーブを編集",
+      "characters": 11,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/MotionEditorWindow.swift",
+      "line": 228,
+      "key": "s273",
+      "catalogKey": "ui.addAnchor",
+      "symbol": "addAnchor",
+      "ja": "アンカーを追加",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/MotionEditorWindow.swift",
+      "line": 240,
+      "key": "s274",
+      "catalogKey": "ui.deleteAnchor",
+      "symbol": "deleteAnchor",
+      "ja": "アンカーを削除",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/MotionEditorWindow.swift",
+      "line": 267,
+      "key": "s275",
+      "catalogKey": "ui.changeHandleMode",
+      "symbol": "changeHandleMode",
+      "ja": "ハンドルモードを変更",
+      "characters": 10,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 18,
+      "key": "s276",
+      "catalogKey": "ui.video2",
+      "symbol": "video2",
+      "ja": "映像",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 19,
+      "key": "s277",
+      "catalogKey": "ui.resolution",
+      "symbol": "resolution",
+      "ja": "解像度",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 23,
+      "key": "s141",
+      "catalogKey": "ui.custom",
+      "symbol": "custom",
+      "ja": "カスタム",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 26,
+      "key": "s111",
+      "catalogKey": "ui.width",
+      "symbol": "width",
+      "ja": "幅",
+      "characters": 1,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 27,
+      "key": "s111",
+      "catalogKey": "ui.width",
+      "symbol": "width",
+      "ja": "幅",
+      "characters": 1,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 30,
+      "key": "s112",
+      "catalogKey": "ui.height",
+      "symbol": "height",
+      "ja": "高さ",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 31,
+      "key": "s112",
+      "catalogKey": "ui.height",
+      "symbol": "height",
+      "ja": "高さ",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 34,
+      "key": "s278",
+      "catalogKey": "ui.frameRate",
+      "symbol": "frameRate",
+      "ja": "フレームレート",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 40,
+      "key": "s279",
+      "catalogKey": "ui.dynamicRange",
+      "symbol": "dynamicRange",
+      "ja": "ダイナミックレンジ",
+      "characters": 9,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 45,
+      "key": "s280",
+      "catalogKey": "ui.defaultObjectDuration",
+      "symbol": "defaultItemDuration",
+      "ja": "既定アイテム長",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 47,
+      "key": "s281",
+      "catalogKey": "ui.sec",
+      "symbol": "sec",
+      "ja": "秒",
+      "characters": 1,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 49,
+      "key": "s281",
+      "catalogKey": "ui.sec",
+      "symbol": "sec",
+      "ja": "秒",
+      "characters": 1,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 54,
+      "key": "s282",
+      "catalogKey": "ui.export2",
+      "symbol": "export2",
+      "ja": "書き出し",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 55,
+      "key": "s283",
+      "catalogKey": "ui.destination",
+      "symbol": "destination",
+      "ja": "保存先",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 57,
+      "key": "s284",
+      "catalogKey": "ui.desktop",
+      "symbol": "desktop",
+      "ja": "デスクトップ",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 60,
+      "key": "s285",
+      "catalogKey": "ui.choose",
+      "symbol": "choose",
+      "ja": "選択…",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 63,
+      "key": "s286",
+      "catalogKey": "ui.existingFilesWithTheSameNameWillNotBeOverwritten",
+      "symbol": "existingFilesWithTheSameNameWillNotBeOverwritten",
+      "ja": "同名ファイルがある場合は上書きしません。",
+      "characters": 20,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 73,
+      "key": "s011",
+      "catalogKey": "ui.cancel",
+      "symbol": "cancel",
+      "ja": "キャンセル",
+      "characters": 5,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/ProjectSettingsView.swift",
+      "line": 75,
+      "key": "s163",
+      "catalogKey": "ui.apply",
+      "symbol": "apply",
+      "ja": "適用",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 426,
+      "key": "s287",
+      "catalogKey": "ui.openGroup",
+      "symbol": "openGroup",
+      "ja": "グループを開く",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 426,
+      "key": "s288",
+      "catalogKey": "ui.bringGroupWindowToFront",
+      "symbol": "bringGroupWindowToFront",
+      "ja": "グループウィンドウを前面へ",
+      "characters": 13,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 433,
+      "key": "s289",
+      "catalogKey": "ui.usingProxyForPlayback",
+      "symbol": "usingProxyForPlayback",
+      "ja": "プロキシを再生に使用中",
+      "characters": 11,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 433,
+      "key": "s290",
+      "catalogKey": "ui.createProxy",
+      "symbol": "createProxy",
+      "ja": "プロキシを作成",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 439,
+      "key": "s120",
+      "catalogKey": "ui.delete",
+      "symbol": "delete",
+      "ja": "削除",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 456,
+      "key": "s291",
+      "catalogKey": "ui.openGroupInSeparateWindow",
+      "symbol": "openGroupInSeparateWindow",
+      "ja": "グループを別ウィンドウで開く",
+      "characters": 14,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 456,
+      "key": "s292",
+      "catalogKey": "ui.groupEditorWindow",
+      "symbol": "groupEditorWindow",
+      "ja": "グループ編集ウィンドウ",
+      "characters": 11,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 506,
+      "key": "s293",
+      "catalogKey": "ui.keyframes",
+      "symbol": "keyframes",
+      "ja": "キーフレーム",
+      "characters": 6,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 619,
+      "key": "s037",
+      "catalogKey": "ui.moveObjects",
+      "symbol": "moveItems",
+      "ja": "アイテムを移動",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 619,
+      "key": "s042",
+      "catalogKey": "ui.resizeObjects",
+      "symbol": "resizeItems",
+      "ja": "アイテムを伸縮",
+      "characters": 7,
+      "role": "取り消し履歴",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 923,
+      "key": "s075",
+      "catalogKey": "ui.group",
+      "symbol": "group",
+      "ja": "グループ",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 924,
+      "key": "s056",
+      "catalogKey": "ui.shape",
+      "symbol": "shape",
+      "ja": "図形",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 925,
+      "key": "s058",
+      "catalogKey": "ui.video",
+      "symbol": "video",
+      "ja": "動画",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineClipView.swift",
+      "line": 926,
+      "key": "s057",
+      "catalogKey": "ui.image",
+      "symbol": "image",
+      "ja": "画像",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineTrackScrollView.swift",
+      "line": 242,
+      "key": "s053",
+      "catalogKey": "ui.addObject",
+      "symbol": "addItem",
+      "ja": "アイテムを追加",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineTrackScrollView.swift",
+      "line": 265,
+      "key": "s054",
+      "catalogKey": "ui.groupControl",
+      "symbol": "groupControl",
+      "ja": "グループ制御",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineTrackScrollView.swift",
+      "line": 267,
+      "key": "s055",
+      "catalogKey": "ui.text",
+      "symbol": "text",
+      "ja": "テキスト",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineTrackScrollView.swift",
+      "line": 268,
+      "key": "s056",
+      "catalogKey": "ui.shape",
+      "symbol": "shape",
+      "ja": "図形",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineTrackScrollView.swift",
+      "line": 269,
+      "key": "s057",
+      "catalogKey": "ui.image",
+      "symbol": "image",
+      "ja": "画像",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/Timeline/TimelineTrackScrollView.swift",
+      "line": 270,
+      "key": "s058",
+      "catalogKey": "ui.video",
+      "symbol": "video",
+      "ja": "動画",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 162,
+      "key": "s294",
+      "catalogKey": "ui.zoomOut",
+      "symbol": "zoomOut",
+      "ja": "縮小",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 164,
+      "key": "s294",
+      "catalogKey": "ui.zoomOut",
+      "symbol": "zoomOut",
+      "ja": "縮小",
+      "characters": 2,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 172,
+      "key": "s295",
+      "catalogKey": "ui.resetZoom",
+      "symbol": "resetZoom",
+      "ja": "表示倍率をリセット",
+      "characters": 9,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 173,
+      "key": "s296",
+      "catalogKey": "ui.zoom",
+      "symbol": "zoom",
+      "ja": "表示倍率",
+      "characters": 4,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 174,
+      "key": "s297",
+      "catalogKey": "ui.valueTimes",
+      "symbol": "valueTimes",
+      "ja": "%.1f倍",
+      "characters": 5,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 179,
+      "key": "s298",
+      "catalogKey": "ui.zoomIn",
+      "symbol": "zoomIn",
+      "ja": "拡大",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 181,
+      "key": "s298",
+      "catalogKey": "ui.zoomIn",
+      "symbol": "zoomIn",
+      "ja": "拡大",
+      "characters": 2,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 185,
+      "key": "s299",
+      "catalogKey": "ui.timelineView",
+      "symbol": "timelineView",
+      "ja": "タイムライン表示",
+      "characters": 8,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 330,
+      "key": "s193",
+      "catalogKey": "ui.display",
+      "symbol": "display",
+      "ja": "表示",
+      "characters": 2,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 330,
+      "key": "s300",
+      "catalogKey": "ui.hidden",
+      "symbol": "hidden",
+      "ja": "非表示",
+      "characters": 3,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 345,
+      "key": "s301",
+      "catalogKey": "ui.layerName",
+      "symbol": "layerName",
+      "ja": "レイヤー名",
+      "characters": 5,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 356,
+      "key": "s302",
+      "catalogKey": "ui.layerSettings",
+      "symbol": "layerSettings",
+      "ja": "レイヤー設定",
+      "characters": 6,
+      "role": "ヘルプ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 357,
+      "key": "s302",
+      "catalogKey": "ui.layerSettings",
+      "symbol": "layerSettings",
+      "ja": "レイヤー設定",
+      "characters": 6,
+      "role": "アクセシビリティ",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 374,
+      "key": "s303",
+      "catalogKey": "ui.layerSettings2",
+      "symbol": "layerSettings2",
+      "ja": "レイヤー設定…",
+      "characters": 7,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 378,
+      "key": "s193",
+      "catalogKey": "ui.display",
+      "symbol": "display",
+      "ja": "表示",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 378,
+      "key": "s300",
+      "catalogKey": "ui.hidden",
+      "symbol": "hidden",
+      "ja": "非表示",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 381,
+      "key": "s304",
+      "catalogKey": "ui.unmute",
+      "symbol": "unmute",
+      "ja": "ミュート解除",
+      "characters": 6,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 381,
+      "key": "s305",
+      "catalogKey": "ui.mute",
+      "symbol": "mute",
+      "ja": "ミュート",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 457,
+      "key": "s147",
+      "catalogKey": "ui.name",
+      "symbol": "name",
+      "ja": "名前",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 461,
+      "key": "s089",
+      "catalogKey": "ui.opacity",
+      "symbol": "opacity",
+      "ja": "不透明度",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 465,
+      "key": "s173",
+      "catalogKey": "ui.volume",
+      "symbol": "volume",
+      "ja": "音量",
+      "characters": 2,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 470,
+      "key": "s300",
+      "catalogKey": "ui.hidden",
+      "symbol": "hidden",
+      "ja": "非表示",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/TimelinePane.swift",
+      "line": 471,
+      "key": "s305",
+      "catalogKey": "ui.mute",
+      "symbol": "mute",
+      "ja": "ミュート",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/WalavideoSettingsView.swift",
+      "line": 47,
+      "key": "s306",
+      "catalogKey": "ui.timeline",
+      "symbol": "timeline",
+      "ja": "タイムライン",
+      "characters": 6,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/WalavideoSettingsView.swift",
+      "line": 48,
+      "key": "s307",
+      "catalogKey": "ui.resizeMultipleObjects",
+      "symbol": "resizeMultipleItems",
+      "ja": "複数伸縮",
+      "characters": 4,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/WalavideoSettingsView.swift",
+      "line": 53,
+      "key": "s308",
+      "catalogKey": "ui.selectionAfterSplit",
+      "symbol": "selectionAfterSplit",
+      "ja": "分割後の選択",
+      "characters": 6,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/Views/WalavideoSettingsView.swift",
+      "line": 60,
+      "key": "s309",
+      "catalogKey": "ui.useGenai",
+      "symbol": "useGenai",
+      "ja": "GenAIを使う",
+      "characters": 8,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/WalavideoApp.swift",
+      "line": 9,
+      "key": "s310",
+      "catalogKey": "ui.error",
+      "symbol": "error",
+      "ja": "エラー",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/WalavideoApp.swift",
+      "line": 22,
+      "key": "s311",
+      "catalogKey": "ui.copy",
+      "symbol": "copy",
+      "ja": "コピー",
+      "characters": 3,
+      "role": "ラベル・見出し",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/WalavideoApp.swift",
+      "line": 93,
+      "key": "s312",
+      "catalogKey": "ui.motion",
+      "symbol": "motion",
+      "ja": "モーション",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/WalavideoApp.swift",
+      "line": 104,
+      "key": "s114",
+      "catalogKey": "ui.stops",
+      "symbol": "stops",
+      "ja": "ストップ",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/WalavideoApp.swift",
+      "line": 115,
+      "key": "s117",
+      "catalogKey": "ui.colourCurve",
+      "symbol": "colourCurve",
+      "ja": "色補間のカーブ",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "App/WalavideoApp.swift",
+      "line": 129,
+      "key": "s227",
+      "catalogKey": "ui.typography",
+      "symbol": "typography",
+      "ja": "タイポグラフィ",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/AIWatermarkPlacement.swift",
+      "line": 22,
+      "key": "s313",
+      "catalogKey": "ui.topLeft2",
+      "symbol": "topLeft2",
+      "ja": "上 [左]",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/AIWatermarkPlacement.swift",
+      "line": 23,
+      "key": "s314",
+      "catalogKey": "ui.topCentre",
+      "symbol": "topCentre",
+      "ja": "上 [中央]",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/AIWatermarkPlacement.swift",
+      "line": 24,
+      "key": "s315",
+      "catalogKey": "ui.topRight2",
+      "symbol": "topRight2",
+      "ja": "上 [右]",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/AIWatermarkPlacement.swift",
+      "line": 25,
+      "key": "s316",
+      "catalogKey": "ui.middleLeft",
+      "symbol": "middleLeft",
+      "ja": "中 [左]",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/AIWatermarkPlacement.swift",
+      "line": 26,
+      "key": "s317",
+      "catalogKey": "ui.middleCentre",
+      "symbol": "middleCentre",
+      "ja": "中 [中央]",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/AIWatermarkPlacement.swift",
+      "line": 27,
+      "key": "s318",
+      "catalogKey": "ui.middleRight",
+      "symbol": "middleRight",
+      "ja": "中 [右]",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/AIWatermarkPlacement.swift",
+      "line": 28,
+      "key": "s319",
+      "catalogKey": "ui.bottomLeft2",
+      "symbol": "bottomLeft2",
+      "ja": "下 [左]",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/AIWatermarkPlacement.swift",
+      "line": 29,
+      "key": "s320",
+      "catalogKey": "ui.bottomCentre",
+      "symbol": "bottomCentre",
+      "ja": "下 [中央]",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/AIWatermarkPlacement.swift",
+      "line": 30,
+      "key": "s321",
+      "catalogKey": "ui.bottomRight2",
+      "symbol": "bottomRight2",
+      "ja": "下 [右]",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Animation.swift",
+      "line": 262,
+      "key": "s179",
+      "catalogKey": "ui.none",
+      "symbol": "none",
+      "ja": "なし",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Animation.swift",
+      "line": 263,
+      "key": "s264",
+      "catalogKey": "ui.linear",
+      "symbol": "linear",
+      "ja": "直線",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Animation.swift",
+      "line": 264,
+      "key": "s322",
+      "catalogKey": "ui.decelerateValue",
+      "symbol": "decelerateValue",
+      "ja": "減速%1$@",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Animation.swift",
+      "line": 265,
+      "key": "s323",
+      "catalogKey": "ui.accelerateValue",
+      "symbol": "accelerateValue",
+      "ja": "加速%1$@",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Animation.swift",
+      "line": 266,
+      "key": "s141",
+      "catalogKey": "ui.custom",
+      "symbol": "custom",
+      "ja": "カスタム",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 26,
+      "key": "s324",
+      "catalogKey": "ui.normal",
+      "symbol": "normal",
+      "ja": "通常",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 27,
+      "key": "s325",
+      "catalogKey": "ui.multiply",
+      "symbol": "multiply",
+      "ja": "乗算",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 28,
+      "key": "s326",
+      "catalogKey": "ui.screen",
+      "symbol": "screen",
+      "ja": "スクリーン",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 29,
+      "key": "s327",
+      "catalogKey": "ui.overlay",
+      "symbol": "overlay",
+      "ja": "オーバーレイ",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 30,
+      "key": "s328",
+      "catalogKey": "ui.darken",
+      "symbol": "darken",
+      "ja": "比較(暗)",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 31,
+      "key": "s329",
+      "catalogKey": "ui.lighten",
+      "symbol": "lighten",
+      "ja": "比較(明)",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 32,
+      "key": "s330",
+      "catalogKey": "ui.colourDodge",
+      "symbol": "colourDodge",
+      "ja": "覆い焼き",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 33,
+      "key": "s331",
+      "catalogKey": "ui.colourBurn",
+      "symbol": "colourBurn",
+      "ja": "焼き込み",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 34,
+      "key": "s332",
+      "catalogKey": "ui.softLight",
+      "symbol": "softLight",
+      "ja": "ソフトライト",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 35,
+      "key": "s333",
+      "catalogKey": "ui.hardLight",
+      "symbol": "hardLight",
+      "ja": "ハードライト",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 36,
+      "key": "s334",
+      "catalogKey": "ui.difference",
+      "symbol": "difference",
+      "ja": "差の絶対値",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 37,
+      "key": "s335",
+      "catalogKey": "ui.exclusion",
+      "symbol": "exclusion",
+      "ja": "除外",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 38,
+      "key": "s196",
+      "catalogKey": "ui.hue",
+      "symbol": "hue",
+      "ja": "色相",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 39,
+      "key": "s195",
+      "catalogKey": "ui.chroma",
+      "symbol": "chroma",
+      "ja": "彩度",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 40,
+      "key": "s336",
+      "catalogKey": "ui.colour2",
+      "symbol": "colour2",
+      "ja": "カラー",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 41,
+      "key": "s337",
+      "catalogKey": "ui.luminosity",
+      "symbol": "luminosity",
+      "ja": "輝度",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+      "line": 42,
+      "key": "s338",
+      "catalogKey": "ui.add",
+      "symbol": "add",
+      "ja": "加算",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "名称群の承認記録あり（governance.md 2026-08-11）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 11,
+      "key": "s066",
+      "catalogKey": "ui.videoEffects",
+      "symbol": "videoEffects",
+      "ja": "映像エフェクト",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 12,
+      "key": "s087",
+      "catalogKey": "ui.audioEffects",
+      "symbol": "audioEffects",
+      "ja": "音声エフェクト",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 72,
+      "key": "s339",
+      "catalogKey": "ui.decoration",
+      "symbol": "decoration",
+      "ja": "装飾",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 73,
+      "key": "s340",
+      "catalogKey": "ui.fill",
+      "symbol": "fill",
+      "ja": "塗り",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 80,
+      "key": "s339",
+      "catalogKey": "ui.decoration",
+      "symbol": "decoration",
+      "ja": "装飾",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 81,
+      "key": "s078",
+      "catalogKey": "ui.outline",
+      "symbol": "outline",
+      "ja": "縁取り",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 88,
+      "key": "s164",
+      "catalogKey": "ui.rendering",
+      "symbol": "rendering",
+      "ja": "描画",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 89,
+      "key": "s119",
+      "catalogKey": "ui.position",
+      "symbol": "position",
+      "ja": "位置",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 96,
+      "key": "s164",
+      "catalogKey": "ui.rendering",
+      "symbol": "rendering",
+      "ja": "描画",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 97,
+      "key": "s089",
+      "catalogKey": "ui.opacity",
+      "symbol": "opacity",
+      "ja": "不透明度",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 104,
+      "key": "s164",
+      "catalogKey": "ui.rendering",
+      "symbol": "rendering",
+      "ja": "描画",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 105,
+      "key": "s341",
+      "catalogKey": "ui.rotate",
+      "symbol": "rotate",
+      "ja": "回転",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 112,
+      "key": "s164",
+      "catalogKey": "ui.rendering",
+      "symbol": "rendering",
+      "ja": "描画",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 113,
+      "key": "s102",
+      "catalogKey": "ui.invert",
+      "symbol": "invert",
+      "ja": "反転",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 120,
+      "key": "s164",
+      "catalogKey": "ui.rendering",
+      "symbol": "rendering",
+      "ja": "描画",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 121,
+      "key": "s097",
+      "catalogKey": "ui.scale",
+      "symbol": "scale",
+      "ja": "拡大率",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 156,
+      "key": "s342",
+      "catalogKey": "ui.solidColour",
+      "symbol": "solidColour",
+      "ja": "単色",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 157,
+      "key": "s343",
+      "catalogKey": "ui.gradient",
+      "symbol": "gradient",
+      "ja": "グラデーション",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 171,
+      "key": "s344",
+      "catalogKey": "ui.linear2",
+      "symbol": "linear2",
+      "ja": "線形",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 172,
+      "key": "s345",
+      "catalogKey": "ui.radial",
+      "symbol": "radial",
+      "ja": "放射状",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 173,
+      "key": "s346",
+      "catalogKey": "ui.conic",
+      "symbol": "conic",
+      "ja": "円錐",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 174,
+      "key": "s347",
+      "catalogKey": "ui.diamond",
+      "symbol": "diamond",
+      "ja": "ひし形",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 175,
+      "key": "s271",
+      "catalogKey": "ui.symmetric",
+      "symbol": "symmetric",
+      "ja": "対称",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 186,
+      "key": "s348",
+      "catalogKey": "ui.percentage",
+      "symbol": "percentage",
+      "ja": "割合",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 199,
+      "key": "s179",
+      "catalogKey": "ui.none",
+      "symbol": "none",
+      "ja": "なし",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 200,
+      "key": "s349",
+      "catalogKey": "ui.enabled",
+      "symbol": "enabled",
+      "ja": "あり",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 201,
+      "key": "s102",
+      "catalogKey": "ui.invert",
+      "symbol": "invert",
+      "ja": "反転",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 221,
+      "key": "s350",
+      "catalogKey": "ui.linearSrgb",
+      "symbol": "linearSrgb",
+      "ja": "リニアsRGB",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 223,
+      "key": "s351",
+      "catalogKey": "ui.linearDisplayP3",
+      "symbol": "linearDisplayP3",
+      "ja": "リニアDisplay P3",
+      "characters": 13,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 225,
+      "key": "s352",
+      "catalogKey": "ui.linearBt2020",
+      "symbol": "linearBt2020",
+      "ja": "リニアBT.2020",
+      "characters": 10,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 238,
+      "key": "s179",
+      "catalogKey": "ui.none",
+      "symbol": "none",
+      "ja": "なし",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 239,
+      "key": "s344",
+      "catalogKey": "ui.linear2",
+      "symbol": "linear2",
+      "ja": "線形",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 240,
+      "key": "s270",
+      "catalogKey": "ui.smooth",
+      "symbol": "smooth",
+      "ja": "スムーズ",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 241,
+      "key": "s141",
+      "catalogKey": "ui.custom",
+      "symbol": "custom",
+      "ja": "カスタム",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Object.swift",
+      "line": 254,
+      "key": "s056",
+      "catalogKey": "ui.shape",
+      "symbol": "shape",
+      "ja": "図形",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Object.swift",
+      "line": 272,
+      "key": "s056",
+      "catalogKey": "ui.shape",
+      "symbol": "shape",
+      "ja": "図形",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Object.swift",
+      "line": 281,
+      "key": "s075",
+      "catalogKey": "ui.group",
+      "symbol": "group",
+      "ja": "グループ",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Object.swift",
+      "line": 295,
+      "key": "s057",
+      "catalogKey": "ui.image",
+      "symbol": "image",
+      "ja": "画像",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Object.swift",
+      "line": 302,
+      "key": "s058",
+      "catalogKey": "ui.video",
+      "symbol": "video",
+      "ja": "動画",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Object.swift",
+      "line": 310,
+      "key": "s055",
+      "catalogKey": "ui.text",
+      "symbol": "text",
+      "ja": "テキスト",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Layer.swift",
+      "line": 43,
+      "key": "s353",
+      "catalogKey": "ui.layerValue",
+      "symbol": "layerValue",
+      "ja": "レイヤー%1$@",
+      "characters": null,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Media.swift",
+      "line": 75,
+      "key": "s354",
+      "catalogKey": "ui.loop",
+      "symbol": "loop",
+      "ja": "ループ",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Media.swift",
+      "line": 76,
+      "key": "s355",
+      "catalogKey": "ui.lastFrame",
+      "symbol": "lastFrame",
+      "ja": "最終フレーム",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/PSDLayerImageDecoder.swift",
+      "line": 31,
+      "key": "s356",
+      "catalogKey": "ui.layerImagesDoNotCurrentlySupportValueBitPsdPsb",
+      "symbol": "layerImagesDoNotCurrentlySupportValueBitPsdPsb",
+      "ja": "レイヤー画像は現在 %1$@ bit PSD/PSB に対応していません",
+      "characters": null,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/PSDLayerImageDecoder.swift",
+      "line": 32,
+      "key": "s357",
+      "catalogKey": "ui.psdPsbColourModeValueIsNotSupported",
+      "symbol": "psdPsbColourModeValueIsNotSupported",
+      "ja": "PSD/PSB のカラーモード %1$@ には対応していません",
+      "characters": null,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/PSDLayerImageDecoder.swift",
+      "line": 33,
+      "key": "s358",
+      "catalogKey": "ui.psdPsbCompressionValueIsNotSupported",
+      "symbol": "psdPsbCompressionValueIsNotSupported",
+      "ja": "PSD/PSB の圧縮方式 %1$@ には対応していません",
+      "characters": null,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/PSDLayerImageDecoder.swift",
+      "line": 34,
+      "key": "s359",
+      "catalogKey": "ui.psdPsbLayerImageDataIsInvalid",
+      "symbol": "psdPsbLayerImageDataIsInvalid",
+      "ja": "PSD/PSB のレイヤー画像データが正しくありません",
+      "characters": 27,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/PSDParser.swift",
+      "line": 10,
+      "key": "s360",
+      "catalogKey": "ui.thePsdPsbHeaderIsInvalid",
+      "symbol": "thePsdPsbHeaderIsInvalid",
+      "ja": "PSD/PSBヘッダーが正しくありません",
+      "characters": 20,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/PSDParser.swift",
+      "line": 11,
+      "key": "s361",
+      "catalogKey": "ui.thisPsdPsbVersionIsNotSupported",
+      "symbol": "thisPsdPsbVersionIsNotSupported",
+      "ja": "対応していないPSD/PSBバージョンです",
+      "characters": 21,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/PSDParser.swift",
+      "line": 12,
+      "key": "s362",
+      "catalogKey": "ui.thePsdPsbFileIsTruncated",
+      "symbol": "thePsdPsbFileIsTruncated",
+      "ja": "PSD/PSBファイルが途中で切れています",
+      "characters": 21,
+      "role": "説明・エラー",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Project.swift",
+      "line": 138,
+      "key": "s363",
+      "catalogKey": "ui.backgroundRectangle",
+      "symbol": "backgroundRectangle",
+      "ja": "背景の四角",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Project.swift",
+      "line": 147,
+      "key": "s364",
+      "catalogKey": "ui.sample",
+      "symbol": "sample",
+      "ja": "サンプル",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Shape.swift",
+      "line": 10,
+      "key": "s365",
+      "catalogKey": "ui.background",
+      "symbol": "background",
+      "ja": "背景",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "承認記録あり（governance.md 固定仕様・描画モデル）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Shape.swift",
+      "line": 11,
+      "key": "s366",
+      "catalogKey": "ui.rectangle",
+      "symbol": "rectangle",
+      "ja": "四角形",
+      "characters": 3,
+      "role": "表示文字列（文脈確認）",
+      "approval": "承認記録あり（governance.md 固定仕様・描画モデル）"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Shape.swift",
+      "line": 28,
+      "key": "s367",
+      "catalogKey": "ui.widthAndHeight",
+      "symbol": "widthAndHeight",
+      "ja": "幅と高さ",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Shape.swift",
+      "line": 29,
+      "key": "s368",
+      "catalogKey": "ui.ratio",
+      "symbol": "ratio",
+      "ja": "比率",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Stroke.swift",
+      "line": 10,
+      "key": "s369",
+      "catalogKey": "ui.outside",
+      "symbol": "outside",
+      "ja": "外側",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Stroke.swift",
+      "line": 11,
+      "key": "s136",
+      "catalogKey": "ui.centre",
+      "symbol": "centre",
+      "ja": "中央",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Stroke.swift",
+      "line": 12,
+      "key": "s370",
+      "catalogKey": "ui.inside",
+      "symbol": "inside",
+      "ja": "内側",
+      "characters": 2,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Stroke.swift",
+      "line": 24,
+      "key": "s371",
+      "catalogKey": "ui.miterJoin",
+      "symbol": "miterJoin",
+      "ja": "マイター結合",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Stroke.swift",
+      "line": 25,
+      "key": "s372",
+      "catalogKey": "ui.roundJoin",
+      "symbol": "roundJoin",
+      "ja": "ラウンド結合",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Stroke.swift",
+      "line": 26,
+      "key": "s373",
+      "catalogKey": "ui.bevelJoin",
+      "symbol": "bevelJoin",
+      "ja": "ベベル結合",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 46,
+      "key": "s374",
+      "catalogKey": "ui.leftTop",
+      "symbol": "leftTop",
+      "ja": "左揃え [上]",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 47,
+      "key": "s375",
+      "catalogKey": "ui.centreTop",
+      "symbol": "centreTop",
+      "ja": "中央揃え [上]",
+      "characters": 8,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 48,
+      "key": "s376",
+      "catalogKey": "ui.rightTop",
+      "symbol": "rightTop",
+      "ja": "右揃え [上]",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 49,
+      "key": "s377",
+      "catalogKey": "ui.leftMiddle",
+      "symbol": "leftMiddle",
+      "ja": "左揃え [中]",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 50,
+      "key": "s378",
+      "catalogKey": "ui.centreMiddle",
+      "symbol": "centreMiddle",
+      "ja": "中央揃え [中]",
+      "characters": 8,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 51,
+      "key": "s379",
+      "catalogKey": "ui.rightMiddle",
+      "symbol": "rightMiddle",
+      "ja": "右揃え [中]",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 52,
+      "key": "s380",
+      "catalogKey": "ui.leftBottom",
+      "symbol": "leftBottom",
+      "ja": "左揃え [下]",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 53,
+      "key": "s381",
+      "catalogKey": "ui.centreBottom",
+      "symbol": "centreBottom",
+      "ja": "中央揃え [下]",
+      "characters": 8,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 54,
+      "key": "s382",
+      "catalogKey": "ui.rightBottom",
+      "symbol": "rightBottom",
+      "ja": "右揃え [下]",
+      "characters": 7,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 86,
+      "key": "s383",
+      "catalogKey": "ui.noWrapping",
+      "symbol": "noWrapping",
+      "ja": "折り返さない",
+      "characters": 6,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 87,
+      "key": "s384",
+      "catalogKey": "ui.fixedHeight",
+      "symbol": "fixedHeight",
+      "ja": "高さを固定",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 87,
+      "key": "s385",
+      "catalogKey": "ui.fixedWidth",
+      "symbol": "fixedWidth",
+      "ja": "幅を固定",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 88,
+      "key": "s386",
+      "catalogKey": "ui.fixedSize",
+      "symbol": "fixedSize",
+      "ja": "固定サイズ",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 99,
+      "key": "s387",
+      "catalogKey": "ui.typographicBounds",
+      "symbol": "typographicBounds",
+      "ja": "タイポグラフィ領域",
+      "characters": 9,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 100,
+      "key": "s388",
+      "catalogKey": "ui.inkBounds",
+      "symbol": "inkBounds",
+      "ja": "インク領域",
+      "characters": 5,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Text.swift",
+      "line": 250,
+      "key": "s055",
+      "catalogKey": "ui.text",
+      "symbol": "text",
+      "ja": "テキスト",
+      "characters": 4,
+      "role": "表示文字列（文脈確認）",
+      "approval": "要確認：この監査で明示的な承認記録を特定できず"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "App/AI/WalavideoMoribe.swift",
+      "line": 197,
+      "source": "\"由来\"",
+      "reason": "AI evidence schema"
+    },
+    {
+      "path": "App/AI/WalavideoMoribe.swift",
+      "line": 198,
+      "source": "\"権利\"",
+      "reason": "AI evidence schema"
+    },
+    {
+      "path": "App/AI/WalavideoMoribe.swift",
+      "line": 199,
+      "source": "\"利用条件\"",
+      "reason": "AI evidence schema"
+    },
+    {
+      "path": "App/AI/WalavideoMoribe.swift",
+      "line": 214,
+      "source": "\"AI: AI出力の可能性がある\"",
+      "reason": "AI evidence schema"
+    },
+    {
+      "path": "App/AI/WalavideoMoribe.swift",
+      "line": 215,
+      "source": "\"AI: 未確認\"",
+      "reason": "AI evidence schema"
+    },
+    {
+      "path": "App/Rendering/EffectRuntimeRegistry.swift",
+      "line": 113,
+      "source": "\"映像エフェクトのCore定義が不完全です: \\(typeID.rawValue)\"",
+      "reason": "developer diagnostic"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 335,
+      "source": "\"知覚\"",
+      "reason": "persisted enum raw value"
+    },
+    {
+      "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+      "line": 336,
+      "source": "\"レガシー\"",
+      "reason": "persisted enum raw value"
+    },
+    {
+      "path": "App/Views/Inspector/TextInspectorSection.swift",
+      "line": 1330,
+      "source": "\"標準\"",
+      "reason": "font matching token"
+    },
+    {
+      "path": "App/Views/WalavideoSettingsView.swift",
+      "line": 4,
+      "source": "\"フレーム\"",
+      "reason": "persisted enum raw value"
+    },
+    {
+      "path": "App/Views/WalavideoSettingsView.swift",
+      "line": 5,
+      "source": "\"比率\"",
+      "reason": "persisted enum raw value"
+    },
+    {
+      "path": "App/Views/WalavideoSettingsView.swift",
+      "line": 10,
+      "source": "\"左側\"",
+      "reason": "persisted enum raw value"
+    },
+    {
+      "path": "App/Views/WalavideoSettingsView.swift",
+      "line": 11,
+      "source": "\"右側\"",
+      "reason": "persisted enum raw value"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Effects.swift",
+      "line": 911,
+      "source": "\"音声エフェクトの処理定義がありません。\"",
+      "reason": "developer diagnostic"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Object.swift",
+      "line": 181,
+      "source": "\"この種類のアイテムは映像エフェクトに対応していません。\"",
+      "reason": "developer diagnostic"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Object.swift",
+      "line": 188,
+      "source": "\"この種類のアイテムは音声エフェクトに対応していません。\"",
+      "reason": "developer diagnostic"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Object.swift",
+      "line": 196,
+      "source": "\"アイテム内のエフェクトUUIDが重複しています。\"",
+      "reason": "developer diagnostic"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/Object.swift",
+      "line": 213,
+      "source": "\"アニメーションが存在しないエフェクトを参照しています。\"",
+      "reason": "developer diagnostic"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/ProjectAssertionGraph.swift",
+      "line": 284,
+      "source": "\"AI出力の可能性がある\"",
+      "reason": "persisted provenance assertion"
+    },
+    {
+      "path": "Packages/WalavideoCore/Sources/WalavideoCore/ProjectAssertionGraph.swift",
+      "line": 327,
+      "source": "\"C2PAで検証済みのAI出力\"",
+      "reason": "persisted provenance assertion"
+    }
+  ],
+  "supplementalStrings": [
+    {
+      "catalogKey": "ui.frames",
+      "ja": "フレーム",
+      "characters": 4,
+      "locations": [
+        {
+          "path": "App/Views/WalavideoSettingsView.swift",
+          "line": 9
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.leftSide",
+      "ja": "左側",
+      "characters": 2,
+      "locations": [
+        {
+          "path": "App/Views/WalavideoSettingsView.swift",
+          "line": 21
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.rightSide",
+      "ja": "右側",
+      "characters": 2,
+      "locations": [
+        {
+          "path": "App/Views/WalavideoSettingsView.swift",
+          "line": 22
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.perceptual",
+      "ja": "知覚",
+      "characters": 2,
+      "locations": [
+        {
+          "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+          "line": 337
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.legacy",
+      "ja": "レガシー",
+      "characters": 4,
+      "locations": [
+        {
+          "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+          "line": 337
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.unnamedMedia",
+      "ja": "名称未設定の素材",
+      "characters": 8,
+      "locations": [
+        {
+          "path": "App/Model/ProjectFileStore.swift",
+          "line": 270
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.ok",
+      "ja": "OK",
+      "characters": 2,
+      "locations": [
+        {
+          "path": "App/WalavideoApp.swift",
+          "line": 21
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.label24Fps",
+      "ja": "24 fps",
+      "characters": 6,
+      "locations": [
+        {
+          "path": "App/Views/ProjectSettingsView.swift",
+          "line": 35
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.label30Fps",
+      "ja": "30 fps",
+      "characters": 6,
+      "locations": [
+        {
+          "path": "App/Views/ProjectSettingsView.swift",
+          "line": 36
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.label60Fps",
+      "ja": "60 fps",
+      "characters": 6,
+      "locations": [
+        {
+          "path": "App/Views/ProjectSettingsView.swift",
+          "line": 37
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.label120Fps",
+      "ja": "120 fps",
+      "characters": 7,
+      "locations": [
+        {
+          "path": "App/Views/ProjectSettingsView.swift",
+          "line": 38
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.saturation",
+      "ja": "彩度",
+      "characters": 2,
+      "locations": [
+        {
+          "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+          "line": 581
+        },
+        {
+          "path": "Packages/WalavideoCore/Sources/WalavideoCore/BlendMode.swift",
+          "line": 39
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.brightness",
+      "ja": "明度",
+      "characters": 2,
+      "locations": [
+        {
+          "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+          "line": 567
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.untitled",
+      "ja": "Untitled",
+      "characters": 8,
+      "locations": [
+        {
+          "path": "App/Model/EditorModel.swift",
+          "line": 231
+        },
+        {
+          "path": "App/Model/EditorModel.swift",
+          "line": 2884
+        },
+        {
+          "path": "Packages/WalavideoCore/Sources/WalavideoCore/Project.swift",
+          "line": 76
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.genAI",
+      "ja": "GenAI",
+      "characters": 5,
+      "locations": [
+        {
+          "path": "App/Views/WalavideoSettingsView.swift",
+          "line": 59
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "不変の技術名称"
+    },
+    {
+      "catalogKey": "ui.ai",
+      "ja": "AI",
+      "characters": 2,
+      "locations": [
+        {
+          "path": "App/Views/Inspector/InspectorSections.swift",
+          "line": 92
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "不変の技術名称"
+    },
+    {
+      "catalogKey": "ui.hdr",
+      "ja": "HDR",
+      "characters": 3,
+      "locations": [
+        {
+          "path": "App/Views/Inspector/OKLCHColorPicker.swift",
+          "line": 464
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "不変の技術名称"
+    },
+    {
+      "catalogKey": "ui.psd",
+      "ja": "PSD",
+      "characters": 3,
+      "locations": [
+        {
+          "path": "App/Views/Inspector/InspectorSections.swift",
+          "line": 287
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "不変の技術名称"
+    },
+    {
+      "catalogKey": "ui.unnamedAudio",
+      "ja": "audio",
+      "characters": 5,
+      "locations": [
+        {
+          "path": "App/Views/Inspector/InspectorFields.swift",
+          "line": 335
+        },
+        {
+          "path": "App/Views/Timeline/TimelineClipView.swift",
+          "line": 932
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.unnamedText",
+      "ja": "text",
+      "characters": 4,
+      "locations": [
+        {
+          "path": "App/Views/Inspector/InspectorFields.swift",
+          "line": 336
+        },
+        {
+          "path": "App/Views/Timeline/TimelineClipView.swift",
+          "line": 933
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.unnamedCharacter",
+      "ja": "character",
+      "characters": 9,
+      "locations": [
+        {
+          "path": "App/Views/Inspector/InspectorFields.swift",
+          "line": 338
+        },
+        {
+          "path": "App/Views/Timeline/TimelineClipView.swift",
+          "line": 935
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "ui.unnamedTachie",
+      "ja": "tachie",
+      "characters": 6,
+      "locations": [
+        {
+          "path": "App/Views/Inspector/InspectorFields.swift",
+          "line": 337
+        },
+        {
+          "path": "App/Views/Timeline/TimelineClipView.swift",
+          "line": 934
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "表示名・初期値"
+    },
+    {
+      "catalogKey": "Walavi External Project",
+      "ja": "Walaviプロジェクトファイル",
+      "characters": 16,
+      "locations": [
+        {
+          "path": "App/Resources/InfoPlist.xcstrings"
+        }
+      ],
+      "approval": "本人が2026-11-04に指定",
+      "role": "Finder形式名・保存の形式の一覧"
+    },
+    {
+      "catalogKey": "Walavi Bundled Project",
+      "ja": "Walavi一体型プロジェクトファイル",
+      "characters": 19,
+      "locations": [
+        {
+          "path": "App/Resources/InfoPlist.xcstrings"
+        }
+      ],
+      "approval": "本人が2026-11-04に指定",
+      "role": "Finder形式名・保存の形式の一覧"
+    },
+    {
+      "catalogKey": "Walavi 映像エフェクト",
+      "ja": "Walavi 映像エフェクト",
+      "characters": 14,
+      "locations": [
+        {
+          "path": "App/Resources/InfoPlist.xcstrings"
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "Finder形式名"
+    },
+    {
+      "catalogKey": "Walavi 音声エフェクト",
+      "ja": "Walavi 音声エフェクト",
+      "characters": 14,
+      "locations": [
+        {
+          "path": "App/Resources/InfoPlist.xcstrings"
+        }
+      ],
+      "approval": "要確認：名称の承認記録未特定（既存表示を維持）",
+      "role": "Finder形式名"
+    }
+  ]
+}

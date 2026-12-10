@@ -1,0 +1,22 @@
+# Xcode / XcodeGen (project.yml が正典。xcodeproj は生成物)
+*.xcodeproj/
+DerivedData/
+build/
+*.xcresult/
+*.xcuserstate
+xcuserdata/
+/walavideoSigning.local.xcconfig
+
+# SwiftPM
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# 本人提供のサンプル音声・検証用ZIP（2026-10-11、git から外す）
+mitene./

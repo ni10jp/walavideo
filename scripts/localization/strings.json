@@ -1,0 +1,6178 @@
+[
+  {
+    "key": "ui.fieldLinks",
+    "symbol": "fieldLinks",
+    "arguments": 0
+  },
+  {
+    "key": "ui.bookFold",
+    "symbol": "bookFold",
+    "arguments": 0
+  },
+  {
+    "key": "ui.adhesion",
+    "symbol": "adhesion",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPattern",
+    "symbol": "colorPattern",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternSize",
+    "symbol": "colorPatternSize",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternPositionX",
+    "symbol": "colorPatternPositionX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternPositionY",
+    "symbol": "colorPatternPositionY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternColor",
+    "symbol": "colorPatternColor",
+    "arguments": 1
+  },
+  {
+    "key": "ui.colorPatternCheckerboard",
+    "symbol": "colorPatternCheckerboard",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternDots",
+    "symbol": "colorPatternDots",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternStripes",
+    "symbol": "colorPatternStripes",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternGrid",
+    "symbol": "colorPatternGrid",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternHempLeaf",
+    "symbol": "colorPatternHempLeaf",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternArrowFeathers",
+    "symbol": "colorPatternArrowFeathers",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternSevenTreasures",
+    "symbol": "colorPatternSevenTreasures",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternBasketLattice",
+    "symbol": "colorPatternBasketLattice",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternOceanWaves",
+    "symbol": "colorPatternOceanWaves",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternTriangles",
+    "symbol": "colorPatternTriangles",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternDiamonds",
+    "symbol": "colorPatternDiamonds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternGingham",
+    "symbol": "colorPatternGingham",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternHoundstooth",
+    "symbol": "colorPatternHoundstooth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternHerringbone",
+    "symbol": "colorPatternHerringbone",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternScales",
+    "symbol": "colorPatternScales",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternRisingSteam",
+    "symbol": "colorPatternRisingSteam",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternSayagata",
+    "symbol": "colorPatternSayagata",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternArabesqueVines",
+    "symbol": "colorPatternArabesqueVines",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternZigzag",
+    "symbol": "colorPatternZigzag",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternWavyLines",
+    "symbol": "colorPatternWavyLines",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternConcentricCircles",
+    "symbol": "colorPatternConcentricCircles",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternSpiral",
+    "symbol": "colorPatternSpiral",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternRays",
+    "symbol": "colorPatternRays",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternBrickwork",
+    "symbol": "colorPatternBrickwork",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternNet",
+    "symbol": "colorPatternNet",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternCross",
+    "symbol": "colorPatternCross",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternPlusMinus",
+    "symbol": "colorPatternPlusMinus",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternStars",
+    "symbol": "colorPatternStars",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternQuatrefoil",
+    "symbol": "colorPatternQuatrefoil",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternOctagonsAndSquares",
+    "symbol": "colorPatternOctagonsAndSquares",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternTartan",
+    "symbol": "colorPatternTartan",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternArgyle",
+    "symbol": "colorPatternArgyle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternGlenCheck",
+    "symbol": "colorPatternGlenCheck",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternWindowpane",
+    "symbol": "colorPatternWindowpane",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternBasketWeave",
+    "symbol": "colorPatternBasketWeave",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternPaisley",
+    "symbol": "colorPatternPaisley",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternDamask",
+    "symbol": "colorPatternDamask",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternArabesque",
+    "symbol": "colorPatternArabesque",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternFlowers",
+    "symbol": "colorPatternFlowers",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternSmallFlowers",
+    "symbol": "colorPatternSmallFlowers",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternLace",
+    "symbol": "colorPatternLace",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternStitching",
+    "symbol": "colorPatternStitching",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternLinkedWeights",
+    "symbol": "colorPatternLinkedWeights",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternLinkedI",
+    "symbol": "colorPatternLinkedI",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternThreeBars",
+    "symbol": "colorPatternThreeBars",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternCypressFence",
+    "symbol": "colorPatternCypressFence",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternThunder",
+    "symbol": "colorPatternThunder",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternSteppedDiamonds",
+    "symbol": "colorPatternSteppedDiamonds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternLinkedRings",
+    "symbol": "colorPatternLinkedRings",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternHaze",
+    "symbol": "colorPatternHaze",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternClouds",
+    "symbol": "colorPatternClouds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternFlowingWater",
+    "symbol": "colorPatternFlowingWater",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternFans",
+    "symbol": "colorPatternFans",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternFlowerDiamonds",
+    "symbol": "colorPatternFlowerDiamonds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternCamouflage",
+    "symbol": "colorPatternCamouflage",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternTortoiseshell",
+    "symbol": "colorPatternTortoiseshell",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternMarble",
+    "symbol": "colorPatternMarble",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternWoodGrain",
+    "symbol": "colorPatternWoodGrain",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternStone",
+    "symbol": "colorPatternStone",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternWaterSurface",
+    "symbol": "colorPatternWaterSurface",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternBubbles",
+    "symbol": "colorPatternBubbles",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternSnow",
+    "symbol": "colorPatternSnow",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternLeaves",
+    "symbol": "colorPatternLeaves",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternFeathers",
+    "symbol": "colorPatternFeathers",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternLeopard",
+    "symbol": "colorPatternLeopard",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorPatternZebra",
+    "symbol": "colorPatternZebra",
+    "arguments": 0
+  },
+  {
+    "key": "ui.material",
+    "symbol": "material",
+    "arguments": 0
+  },
+  {
+    "key": "ui.frostedGlass",
+    "symbol": "frostedGlass",
+    "arguments": 0
+  },
+  {
+    "key": "ui.plastic",
+    "symbol": "plastic",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mica",
+    "symbol": "mica",
+    "arguments": 0
+  },
+  {
+    "key": "ui.acrylic",
+    "symbol": "acrylic",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialEmphasizesTint",
+    "symbol": "materialEmphasizesTint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialDarkTheme",
+    "symbol": "materialDarkTheme",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialBackdropAppearance",
+    "symbol": "materialBackdropAppearance",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialBackdrop",
+    "symbol": "materialBackdrop",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialImageVideo",
+    "symbol": "materialImageVideo",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialBackdropLayer",
+    "symbol": "materialBackdropLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.clearPlastic",
+    "symbol": "clearPlastic",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialDiamondCut",
+    "symbol": "materialDiamondCut",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialTransparency",
+    "symbol": "materialTransparency",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialGrain",
+    "symbol": "materialGrain",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialGloss",
+    "symbol": "materialGloss",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialAdjustContrast",
+    "symbol": "materialAdjustContrast",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialContentLayer",
+    "symbol": "materialContentLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialBevel",
+    "symbol": "materialBevel",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialBevelProfile",
+    "symbol": "materialBevelProfile",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialReflection",
+    "symbol": "materialReflection",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialBevelXPositive",
+    "symbol": "materialBevelXPositive",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialBevelXNegative",
+    "symbol": "materialBevelXNegative",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialBevelYPositive",
+    "symbol": "materialBevelYPositive",
+    "arguments": 0
+  },
+  {
+    "key": "ui.materialBevelYNegative",
+    "symbol": "materialBevelYNegative",
+    "arguments": 0
+  },
+  {
+    "key": "ui.moveLayer",
+    "symbol": "moveLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.keyframeNumber",
+    "symbol": "keyframeNumber",
+    "arguments": 1
+  },
+  {
+    "key": "ui.controlPointNumber",
+    "symbol": "controlPointNumber",
+    "arguments": 1
+  },
+  {
+    "key": "ui.curveIncomingHandle",
+    "symbol": "curveIncomingHandle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.curveOutgoingHandle",
+    "symbol": "curveOutgoingHandle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.curvePositionX",
+    "symbol": "curvePositionX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.curvePositionY",
+    "symbol": "curvePositionY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.appleIntelligenceIsNotAvailableOnThisMac",
+    "symbol": "appleIntelligenceIsNotAvailableOnThisMac",
+    "arguments": 0
+  },
+  {
+    "key": "ui.walavideoMoribeNeedsYourAttention",
+    "symbol": "walavideoMoribeNeedsYourAttention",
+    "arguments": 0
+  },
+  {
+    "key": "ui.export",
+    "symbol": "export",
+    "arguments": 0
+  },
+  {
+    "key": "ui.close",
+    "symbol": "close",
+    "arguments": 0
+  },
+  {
+    "key": "ui.exporting",
+    "symbol": "exporting",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cancel",
+    "symbol": "cancel",
+    "arguments": 0
+  },
+  {
+    "key": "ui.emptyText",
+    "symbol": "emptyText",
+    "arguments": 0
+  },
+  {
+    "key": "ui.replaceFont",
+    "symbol": "replaceFont",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pasteObjects",
+    "symbol": "pasteObjects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deleteObjects",
+    "symbol": "deleteObjects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.selectAllInSelectedLayers",
+    "symbol": "selectAllInSelectedLayers",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cutEffects",
+    "symbol": "cutEffects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deleteEffects",
+    "symbol": "deleteEffects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pasteEffects",
+    "symbol": "pasteEffects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeAiWatermark",
+    "symbol": "changeAiWatermark",
+    "arguments": 0
+  },
+  {
+    "key": "ui.moveObjects",
+    "symbol": "moveObjects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeLayerNumber",
+    "symbol": "changeLayerNumber",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deleteKeyframes",
+    "symbol": "deleteKeyframes",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addKeyframes",
+    "symbol": "addKeyframes",
+    "arguments": 0
+  },
+  {
+    "key": "ui.moveKeyframes",
+    "symbol": "moveKeyframes",
+    "arguments": 0
+  },
+  {
+    "key": "ui.resizeObjects",
+    "symbol": "resizeObjects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.open",
+    "symbol": "open",
+    "arguments": 0
+  },
+  {
+    "key": "ui.project",
+    "symbol": "project",
+    "arguments": 0
+  },
+  {
+    "key": "ui.projectSettings",
+    "symbol": "projectSettings",
+    "arguments": 0
+  },
+  {
+    "key": "ui.object",
+    "symbol": "object",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addObject",
+    "symbol": "addObject",
+    "arguments": 0
+  },
+  {
+    "key": "ui.text",
+    "symbol": "text",
+    "arguments": 0
+  },
+  {
+    "key": "ui.shape",
+    "symbol": "shape",
+    "arguments": 0
+  },
+  {
+    "key": "ui.image",
+    "symbol": "image",
+    "arguments": 0
+  },
+  {
+    "key": "ui.vectorImage",
+    "symbol": "vectorImage",
+    "arguments": 0
+  },
+  {
+    "key": "ui.video",
+    "symbol": "video",
+    "arguments": 0
+  },
+  {
+    "key": "ui.effects",
+    "symbol": "effects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.systemFont",
+    "symbol": "systemFont",
+    "arguments": 0
+  },
+  {
+    "key": "ui.split",
+    "symbol": "split",
+    "arguments": 0
+  },
+  {
+    "key": "ui.splitAndDelete",
+    "symbol": "splitAndDelete",
+    "arguments": 0
+  },
+  {
+    "key": "ui.playbackSpeed",
+    "symbol": "playbackSpeed",
+    "arguments": 0
+  },
+  {
+    "key": "ui.layerNumber",
+    "symbol": "layerNumber",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chooseFile",
+    "symbol": "chooseFile",
+    "arguments": 0
+  },
+  {
+    "key": "ui.outline",
+    "symbol": "outline",
+    "arguments": 0
+  },
+  {
+    "key": "ui.outlineValuePx",
+    "symbol": "outlineValuePx",
+    "arguments": 1
+  },
+  {
+    "key": "ui.reorderEffects",
+    "symbol": "reorderEffects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addEffect",
+    "symbol": "addEffect",
+    "arguments": 0
+  },
+  {
+    "key": "ui.copyEffects",
+    "symbol": "copyEffects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.hideEffect",
+    "symbol": "hideEffect",
+    "arguments": 0
+  },
+  {
+    "key": "ui.showEffect",
+    "symbol": "showEffect",
+    "arguments": 0
+  },
+  {
+    "key": "ui.showValue",
+    "symbol": "showValue",
+    "arguments": 1
+  },
+  {
+    "key": "ui.includeInBounds",
+    "symbol": "includeInBounds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.opacity",
+    "symbol": "opacity",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rotationRate",
+    "symbol": "rotationRate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rotationCentre",
+    "symbol": "rotationCentre",
+    "arguments": 0
+  },
+  {
+    "key": "ui.flipHorizontal",
+    "symbol": "flipHorizontal",
+    "arguments": 0
+  },
+  {
+    "key": "ui.flipVertical",
+    "symbol": "flipVertical",
+    "arguments": 0
+  },
+  {
+    "key": "ui.flipCentre",
+    "symbol": "flipCentre",
+    "arguments": 0
+  },
+  {
+    "key": "ui.scale",
+    "symbol": "scale",
+    "arguments": 0
+  },
+  {
+    "key": "ui.scaleX",
+    "symbol": "scaleX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.scaleY",
+    "symbol": "scaleY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.typeLabel",
+    "symbol": "typeLabel",
+    "arguments": 0
+  },
+  {
+    "key": "ui.invert",
+    "symbol": "invert",
+    "arguments": 0
+  },
+  {
+    "key": "ui.effectStrength",
+    "symbol": "effectStrength",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blendMode",
+    "symbol": "blendMode",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colour",
+    "symbol": "colour",
+    "arguments": 0
+  },
+  {
+    "key": "ui.gradientShape",
+    "symbol": "gradientShape",
+    "arguments": 0
+  },
+  {
+    "key": "ui.centreX",
+    "symbol": "centreX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.centreY",
+    "symbol": "centreY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.angle",
+    "symbol": "angle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.width",
+    "symbol": "width",
+    "arguments": 0
+  },
+  {
+    "key": "ui.height",
+    "symbol": "height",
+    "arguments": 0
+  },
+  {
+    "key": "ui.unit",
+    "symbol": "unit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.stops",
+    "symbol": "stops",
+    "arguments": 0
+  },
+  {
+    "key": "ui.repeatLabel",
+    "symbol": "repeatLabel",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colourInterpolation",
+    "symbol": "colourInterpolation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colourCurve",
+    "symbol": "colourCurve",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rotate90",
+    "symbol": "rotate90",
+    "arguments": 0
+  },
+  {
+    "key": "ui.position",
+    "symbol": "position",
+    "arguments": 0
+  },
+  {
+    "key": "ui.moveScaleRotate",
+    "symbol": "moveScaleRotate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.delete",
+    "symbol": "delete",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colourBar",
+    "symbol": "colourBar",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lineWidth",
+    "symbol": "lineWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cornerShape",
+    "symbol": "cornerShape",
+    "arguments": 0
+  },
+  {
+    "key": "ui.miterLimitAngle",
+    "symbol": "miterLimitAngle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.all",
+    "symbol": "all",
+    "arguments": 0
+  },
+  {
+    "key": "ui.favourites",
+    "symbol": "favourites",
+    "arguments": 0
+  },
+  {
+    "key": "ui.removeFromFavourites",
+    "symbol": "removeFromFavourites",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addToFavourites",
+    "symbol": "addToFavourites",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeValue",
+    "symbol": "changeValue",
+    "arguments": 1
+  },
+  {
+    "key": "ui.topLeft",
+    "symbol": "topLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.top",
+    "symbol": "top",
+    "arguments": 0
+  },
+  {
+    "key": "ui.topRight",
+    "symbol": "topRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.left",
+    "symbol": "left",
+    "arguments": 0
+  },
+  {
+    "key": "ui.centre",
+    "symbol": "centre",
+    "arguments": 0
+  },
+  {
+    "key": "ui.right",
+    "symbol": "right",
+    "arguments": 0
+  },
+  {
+    "key": "ui.bottomLeft",
+    "symbol": "bottomLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.bottom",
+    "symbol": "bottom",
+    "arguments": 0
+  },
+  {
+    "key": "ui.bottomRight",
+    "symbol": "bottomRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.custom",
+    "symbol": "custom",
+    "arguments": 0
+  },
+  {
+    "key": "ui.entireCanvas",
+    "symbol": "entireCanvas",
+    "arguments": 0
+  },
+  {
+    "key": "ui.reference",
+    "symbol": "reference",
+    "arguments": 0
+  },
+  {
+    "key": "ui.origin",
+    "symbol": "origin",
+    "arguments": 0
+  },
+  {
+    "key": "ui.notSelected",
+    "symbol": "notSelected",
+    "arguments": 0
+  },
+  {
+    "key": "ui.general",
+    "symbol": "general",
+    "arguments": 0
+  },
+  {
+    "key": "ui.name",
+    "symbol": "name",
+    "arguments": 0
+  },
+  {
+    "key": "ui.start",
+    "symbol": "start",
+    "arguments": 0
+  },
+  {
+    "key": "ui.duration",
+    "symbol": "duration",
+    "arguments": 0
+  },
+  {
+    "key": "ui.notes",
+    "symbol": "notes",
+    "arguments": 0
+  },
+  {
+    "key": "ui.origin2",
+    "symbol": "origin2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeOrigin",
+    "symbol": "changeOrigin",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rights",
+    "symbol": "rights",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeRights",
+    "symbol": "changeRights",
+    "arguments": 0
+  },
+  {
+    "key": "ui.usageTerms",
+    "symbol": "usageTerms",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeUsageTerms",
+    "symbol": "changeUsageTerms",
+    "arguments": 0
+  },
+  {
+    "key": "ui.unverified",
+    "symbol": "unverified",
+    "arguments": 0
+  },
+  {
+    "key": "ui.possibleAIOutput",
+    "symbol": "possibleAIOutput",
+    "arguments": 0
+  },
+  {
+    "key": "ui.apply",
+    "symbol": "apply",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rendering",
+    "symbol": "rendering",
+    "arguments": 0
+  },
+  {
+    "key": "ui.placementReference",
+    "symbol": "placementReference",
+    "arguments": 0
+  },
+  {
+    "key": "ui.anchor",
+    "symbol": "anchor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.sizeMode",
+    "symbol": "sizeMode",
+    "arguments": 0
+  },
+  {
+    "key": "ui.size",
+    "symbol": "size",
+    "arguments": 0
+  },
+  {
+    "key": "ui.aspectRatio",
+    "symbol": "aspectRatio",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cornerRadius",
+    "symbol": "cornerRadius",
+    "arguments": 0
+  },
+  {
+    "key": "ui.legacyCorners",
+    "symbol": "legacyCorners",
+    "arguments": 0
+  },
+  {
+    "key": "ui.file",
+    "symbol": "file",
+    "arguments": 0
+  },
+  {
+    "key": "ui.volume",
+    "symbol": "volume",
+    "arguments": 0
+  },
+  {
+    "key": "ui.preservePitch",
+    "symbol": "preservePitch",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mediaEnd",
+    "symbol": "mediaEnd",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audio",
+    "symbol": "audio",
+    "arguments": 0
+  },
+  {
+    "key": "ui.none",
+    "symbol": "none",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeColour",
+    "symbol": "changeColour",
+    "arguments": 0
+  },
+  {
+    "key": "ui.hdrOpacityComparisonPreview",
+    "symbol": "hdrOpacityComparisonPreview",
+    "arguments": 0
+  },
+  {
+    "key": "ui.sampleColourFromScreen",
+    "symbol": "sampleColourFromScreen",
+    "arguments": 0
+  },
+  {
+    "key": "ui.eyedropper",
+    "symbol": "eyedropper",
+    "arguments": 0
+  },
+  {
+    "key": "ui.presets",
+    "symbol": "presets",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colourModel",
+    "symbol": "colourModel",
+    "arguments": 0
+  },
+  {
+    "key": "ui.display",
+    "symbol": "display",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lightness",
+    "symbol": "lightness",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chroma",
+    "symbol": "chroma",
+    "arguments": 0
+  },
+  {
+    "key": "ui.hue",
+    "symbol": "hue",
+    "arguments": 0
+  },
+  {
+    "key": "ui.red",
+    "symbol": "red",
+    "arguments": 0
+  },
+  {
+    "key": "ui.green",
+    "symbol": "green",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blue",
+    "symbol": "blue",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colourCode",
+    "symbol": "colourCode",
+    "arguments": 0
+  },
+  {
+    "key": "ui.white",
+    "symbol": "white",
+    "arguments": 0
+  },
+  {
+    "key": "ui.black",
+    "symbol": "black",
+    "arguments": 0
+  },
+  {
+    "key": "ui.grey",
+    "symbol": "grey",
+    "arguments": 0
+  },
+  {
+    "key": "ui.red2",
+    "symbol": "red2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.orange",
+    "symbol": "orange",
+    "arguments": 0
+  },
+  {
+    "key": "ui.yellow",
+    "symbol": "yellow",
+    "arguments": 0
+  },
+  {
+    "key": "ui.green2",
+    "symbol": "green2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mint",
+    "symbol": "mint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cyan",
+    "symbol": "cyan",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blue2",
+    "symbol": "blue2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.indigo",
+    "symbol": "indigo",
+    "arguments": 0
+  },
+  {
+    "key": "ui.purple",
+    "symbol": "purple",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pink",
+    "symbol": "pink",
+    "arguments": 0
+  },
+  {
+    "key": "ui.valueDegrees",
+    "symbol": "valueDegrees",
+    "arguments": 1
+  },
+  {
+    "key": "ui.perceptualColourPicker",
+    "symbol": "perceptualColourPicker",
+    "arguments": 0
+  },
+  {
+    "key": "ui.legacyColourPicker",
+    "symbol": "legacyColourPicker",
+    "arguments": 0
+  },
+  {
+    "key": "ui.saturationAndBrightness",
+    "symbol": "saturationAndBrightness",
+    "arguments": 0
+  },
+  {
+    "key": "ui.saturationValuePercentBrightnessValuePercent",
+    "symbol": "saturationValuePercentBrightnessValuePercent",
+    "arguments": 2
+  },
+  {
+    "key": "ui.lightnessAndChroma",
+    "symbol": "lightnessAndChroma",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lightnessValuePercentChromaValue",
+    "symbol": "lightnessValuePercentChromaValue",
+    "arguments": 2
+  },
+  {
+    "key": "ui.wrapHeight",
+    "symbol": "wrapHeight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.wrapWidth",
+    "symbol": "wrapWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.frameWidth",
+    "symbol": "frameWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.frameHeight",
+    "symbol": "frameHeight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeText",
+    "symbol": "changeText",
+    "arguments": 0
+  },
+  {
+    "key": "ui.font",
+    "symbol": "font",
+    "arguments": 0
+  },
+  {
+    "key": "ui.typography",
+    "symbol": "typography",
+    "arguments": 0
+  },
+  {
+    "key": "ui.fontSize",
+    "symbol": "fontSize",
+    "arguments": 0
+  },
+  {
+    "key": "ui.automaticLineSpacing",
+    "symbol": "automaticLineSpacing",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lineSpacing",
+    "symbol": "lineSpacing",
+    "arguments": 0
+  },
+  {
+    "key": "ui.characterSpacing",
+    "symbol": "characterSpacing",
+    "arguments": 0
+  },
+  {
+    "key": "ui.textAlignment",
+    "symbol": "textAlignment",
+    "arguments": 0
+  },
+  {
+    "key": "ui.verticalText",
+    "symbol": "verticalText",
+    "arguments": 0
+  },
+  {
+    "key": "ui.textWrapping",
+    "symbol": "textWrapping",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contextualWrapping",
+    "symbol": "contextualWrapping",
+    "arguments": 0
+  },
+  {
+    "key": "ui.objectBounds",
+    "symbol": "objectBounds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.bold",
+    "symbol": "bold",
+    "arguments": 0
+  },
+  {
+    "key": "ui.italic",
+    "symbol": "italic",
+    "arguments": 0
+  },
+  {
+    "key": "ui.underline",
+    "symbol": "underline",
+    "arguments": 0
+  },
+  {
+    "key": "ui.strikethrough",
+    "symbol": "strikethrough",
+    "arguments": 0
+  },
+  {
+    "key": "ui.fontsAreNotInstalled",
+    "symbol": "fontsAreNotInstalled",
+    "arguments": 0
+  },
+  {
+    "key": "ui.valueValue",
+    "symbol": "valueValue",
+    "arguments": 2
+  },
+  {
+    "key": "ui.replacementFont",
+    "symbol": "replacementFont",
+    "arguments": 0
+  },
+  {
+    "key": "ui.valueCustom",
+    "symbol": "valueCustom",
+    "arguments": 1
+  },
+  {
+    "key": "ui.regular",
+    "symbol": "regular",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chooseFromInstalledFonts",
+    "symbol": "chooseFromInstalledFonts",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationForValue",
+    "symbol": "animationForValue",
+    "arguments": 1
+  },
+  {
+    "key": "ui.expanded",
+    "symbol": "expanded",
+    "arguments": 0
+  },
+  {
+    "key": "ui.collapsed",
+    "symbol": "collapsed",
+    "arguments": 0
+  },
+  {
+    "key": "ui.linear",
+    "symbol": "linear",
+    "arguments": 0
+  },
+  {
+    "key": "ui.decelerate",
+    "symbol": "decelerate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.accelerate",
+    "symbol": "accelerate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeSegmentCurve",
+    "symbol": "changeSegmentCurve",
+    "arguments": 0
+  },
+  {
+    "key": "ui.motionCurve",
+    "symbol": "motionCurve",
+    "arguments": 0
+  },
+  {
+    "key": "ui.independent",
+    "symbol": "independent",
+    "arguments": 0
+  },
+  {
+    "key": "ui.smooth",
+    "symbol": "smooth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.symmetric",
+    "symbol": "symmetric",
+    "arguments": 0
+  },
+  {
+    "key": "ui.editMotionCurve",
+    "symbol": "editMotionCurve",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addAnchor",
+    "symbol": "addAnchor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deleteAnchor",
+    "symbol": "deleteAnchor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeHandleMode",
+    "symbol": "changeHandleMode",
+    "arguments": 0
+  },
+  {
+    "key": "ui.video2",
+    "symbol": "video2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.resolution",
+    "symbol": "resolution",
+    "arguments": 0
+  },
+  {
+    "key": "ui.frameRate",
+    "symbol": "frameRate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.dynamicRange",
+    "symbol": "dynamicRange",
+    "arguments": 0
+  },
+  {
+    "key": "ui.defaultObjectDuration",
+    "symbol": "defaultObjectDuration",
+    "arguments": 0
+  },
+  {
+    "key": "ui.sec",
+    "symbol": "sec",
+    "arguments": 0
+  },
+  {
+    "key": "ui.export2",
+    "symbol": "export2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.destination",
+    "symbol": "destination",
+    "arguments": 0
+  },
+  {
+    "key": "ui.desktop",
+    "symbol": "desktop",
+    "arguments": 0
+  },
+  {
+    "key": "ui.createProxy",
+    "symbol": "createProxy",
+    "arguments": 0
+  },
+  {
+    "key": "ui.keyframes",
+    "symbol": "keyframes",
+    "arguments": 0
+  },
+  {
+    "key": "ui.zoomOut",
+    "symbol": "zoomOut",
+    "arguments": 0
+  },
+  {
+    "key": "ui.resetZoom",
+    "symbol": "resetZoom",
+    "arguments": 0
+  },
+  {
+    "key": "ui.zoom",
+    "symbol": "zoom",
+    "arguments": 0
+  },
+  {
+    "key": "ui.valueTimes",
+    "symbol": "valueTimes",
+    "arguments": 1
+  },
+  {
+    "key": "ui.zoomIn",
+    "symbol": "zoomIn",
+    "arguments": 0
+  },
+  {
+    "key": "ui.timelineView",
+    "symbol": "timelineView",
+    "arguments": 0
+  },
+  {
+    "key": "ui.hidden",
+    "symbol": "hidden",
+    "arguments": 0
+  },
+  {
+    "key": "ui.layerName",
+    "symbol": "layerName",
+    "arguments": 0
+  },
+  {
+    "key": "ui.layerSettings",
+    "symbol": "layerSettings",
+    "arguments": 0
+  },
+  {
+    "key": "ui.layerSettings2",
+    "symbol": "layerSettings2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.unmute",
+    "symbol": "unmute",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mute",
+    "symbol": "mute",
+    "arguments": 0
+  },
+  {
+    "key": "ui.timeline",
+    "symbol": "timeline",
+    "arguments": 0
+  },
+  {
+    "key": "ui.resizeMultipleObjects",
+    "symbol": "resizeMultipleObjects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.selectionAfterSplit",
+    "symbol": "selectionAfterSplit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.useGenai",
+    "symbol": "useGenai",
+    "arguments": 0
+  },
+  {
+    "key": "ui.motion",
+    "symbol": "motion",
+    "arguments": 0
+  },
+  {
+    "key": "ui.topLeft2",
+    "symbol": "topLeft2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.topCentre",
+    "symbol": "topCentre",
+    "arguments": 0
+  },
+  {
+    "key": "ui.topRight2",
+    "symbol": "topRight2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.middleLeft",
+    "symbol": "middleLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.middleCentre",
+    "symbol": "middleCentre",
+    "arguments": 0
+  },
+  {
+    "key": "ui.middleRight",
+    "symbol": "middleRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.bottomLeft2",
+    "symbol": "bottomLeft2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.bottomCentre",
+    "symbol": "bottomCentre",
+    "arguments": 0
+  },
+  {
+    "key": "ui.bottomRight2",
+    "symbol": "bottomRight2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.decelerateValue",
+    "symbol": "decelerateValue",
+    "arguments": 1
+  },
+  {
+    "key": "ui.accelerateValue",
+    "symbol": "accelerateValue",
+    "arguments": 1
+  },
+  {
+    "key": "ui.normal",
+    "symbol": "normal",
+    "arguments": 0
+  },
+  {
+    "key": "ui.multiply",
+    "symbol": "multiply",
+    "arguments": 0
+  },
+  {
+    "key": "ui.screen",
+    "symbol": "screen",
+    "arguments": 0
+  },
+  {
+    "key": "ui.overlay",
+    "symbol": "overlay",
+    "arguments": 0
+  },
+  {
+    "key": "ui.darken",
+    "symbol": "darken",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lighten",
+    "symbol": "lighten",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colourDodge",
+    "symbol": "colourDodge",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colourBurn",
+    "symbol": "colourBurn",
+    "arguments": 0
+  },
+  {
+    "key": "ui.softLight",
+    "symbol": "softLight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.hardLight",
+    "symbol": "hardLight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.difference",
+    "symbol": "difference",
+    "arguments": 0
+  },
+  {
+    "key": "ui.exclusion",
+    "symbol": "exclusion",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colour2",
+    "symbol": "colour2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.luminosity",
+    "symbol": "luminosity",
+    "arguments": 0
+  },
+  {
+    "key": "ui.add",
+    "symbol": "add",
+    "arguments": 0
+  },
+  {
+    "key": "ui.decoration",
+    "symbol": "decoration",
+    "arguments": 0
+  },
+  {
+    "key": "ui.fill",
+    "symbol": "fill",
+    "arguments": 0
+  },
+  {
+    "key": "ui.solidColour",
+    "symbol": "solidColour",
+    "arguments": 0
+  },
+  {
+    "key": "ui.gradient",
+    "symbol": "gradient",
+    "arguments": 0
+  },
+  {
+    "key": "ui.linear2",
+    "symbol": "linear2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.radial",
+    "symbol": "radial",
+    "arguments": 0
+  },
+  {
+    "key": "ui.conic",
+    "symbol": "conic",
+    "arguments": 0
+  },
+  {
+    "key": "ui.diamond",
+    "symbol": "diamond",
+    "arguments": 0
+  },
+  {
+    "key": "ui.percentage",
+    "symbol": "percentage",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enabled",
+    "symbol": "enabled",
+    "arguments": 0
+  },
+  {
+    "key": "ui.linearSrgb",
+    "symbol": "linearSrgb",
+    "arguments": 0
+  },
+  {
+    "key": "ui.linearDisplayP3",
+    "symbol": "linearDisplayP3",
+    "arguments": 0
+  },
+  {
+    "key": "ui.linearBt2020",
+    "symbol": "linearBt2020",
+    "arguments": 0
+  },
+  {
+    "key": "ui.layerValue",
+    "symbol": "layerValue",
+    "arguments": 1
+  },
+  {
+    "key": "ui.loop",
+    "symbol": "loop",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lastFrame",
+    "symbol": "lastFrame",
+    "arguments": 0
+  },
+  {
+    "key": "ui.backgroundRectangle",
+    "symbol": "backgroundRectangle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.sample",
+    "symbol": "sample",
+    "arguments": 0
+  },
+  {
+    "key": "ui.background",
+    "symbol": "background",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rectangle",
+    "symbol": "rectangle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.widthAndHeight",
+    "symbol": "widthAndHeight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.ratio",
+    "symbol": "ratio",
+    "arguments": 0
+  },
+  {
+    "key": "ui.outside",
+    "symbol": "outside",
+    "arguments": 0
+  },
+  {
+    "key": "ui.inside",
+    "symbol": "inside",
+    "arguments": 0
+  },
+  {
+    "key": "ui.miterJoin",
+    "symbol": "miterJoin",
+    "arguments": 0
+  },
+  {
+    "key": "ui.roundJoin",
+    "symbol": "roundJoin",
+    "arguments": 0
+  },
+  {
+    "key": "ui.bevelJoin",
+    "symbol": "bevelJoin",
+    "arguments": 0
+  },
+  {
+    "key": "ui.leftTop",
+    "symbol": "leftTop",
+    "arguments": 0
+  },
+  {
+    "key": "ui.centreTop",
+    "symbol": "centreTop",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rightTop",
+    "symbol": "rightTop",
+    "arguments": 0
+  },
+  {
+    "key": "ui.leftMiddle",
+    "symbol": "leftMiddle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.centreMiddle",
+    "symbol": "centreMiddle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rightMiddle",
+    "symbol": "rightMiddle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.leftBottom",
+    "symbol": "leftBottom",
+    "arguments": 0
+  },
+  {
+    "key": "ui.centreBottom",
+    "symbol": "centreBottom",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rightBottom",
+    "symbol": "rightBottom",
+    "arguments": 0
+  },
+  {
+    "key": "ui.noWrapping",
+    "symbol": "noWrapping",
+    "arguments": 0
+  },
+  {
+    "key": "ui.fixedHeight",
+    "symbol": "fixedHeight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.fixedWidth",
+    "symbol": "fixedWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.fixedSize",
+    "symbol": "fixedSize",
+    "arguments": 0
+  },
+  {
+    "key": "ui.typographicBounds",
+    "symbol": "typographicBounds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.inkBounds",
+    "symbol": "inkBounds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.frames",
+    "symbol": "frames",
+    "arguments": 0
+  },
+  {
+    "key": "ui.leftSide",
+    "symbol": "leftSide",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rightSide",
+    "symbol": "rightSide",
+    "arguments": 0
+  },
+  {
+    "key": "ui.perceptual",
+    "symbol": "perceptual",
+    "arguments": 0
+  },
+  {
+    "key": "ui.legacy",
+    "symbol": "legacy",
+    "arguments": 0
+  },
+  {
+    "key": "ui.label24Fps",
+    "symbol": "label24Fps",
+    "arguments": 0
+  },
+  {
+    "key": "ui.label30Fps",
+    "symbol": "label30Fps",
+    "arguments": 0
+  },
+  {
+    "key": "ui.label60Fps",
+    "symbol": "label60Fps",
+    "arguments": 0
+  },
+  {
+    "key": "ui.label120Fps",
+    "symbol": "label120Fps",
+    "arguments": 0
+  },
+  {
+    "key": "ui.saturation",
+    "symbol": "saturation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.brightness",
+    "symbol": "brightness",
+    "arguments": 0
+  },
+  {
+    "key": "ui.untitled",
+    "symbol": "untitled",
+    "arguments": 0
+  },
+  {
+    "key": "ui.genAI",
+    "symbol": "genAI",
+    "arguments": 0
+  },
+  {
+    "key": "ui.ai",
+    "symbol": "ai",
+    "arguments": 0
+  },
+  {
+    "key": "ui.hdr",
+    "symbol": "hdr",
+    "arguments": 0
+  },
+  {
+    "key": "ui.unnamedAudio",
+    "symbol": "unnamedAudio",
+    "arguments": 0
+  },
+  {
+    "key": "ui.unnamedText",
+    "symbol": "unnamedText",
+    "arguments": 0
+  },
+  {
+    "key": "ui.unnamedCharacter",
+    "symbol": "unnamedCharacter",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enableEffect",
+    "symbol": "enableEffect",
+    "arguments": 0
+  },
+  {
+    "key": "ui.disableEffect",
+    "symbol": "disableEffect",
+    "arguments": 0
+  },
+  {
+    "key": "ui.checkingRights",
+    "symbol": "checkingRights",
+    "arguments": 0
+  },
+  {
+    "key": "ui.exportCompleted",
+    "symbol": "exportCompleted",
+    "arguments": 0
+  },
+  {
+    "key": "ui.tachieSettings",
+    "symbol": "tachieSettings",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displayMethod",
+    "symbol": "displayMethod",
+    "arguments": 0
+  },
+  {
+    "key": "ui.selectionDisplay",
+    "symbol": "selectionDisplay",
+    "arguments": 0
+  },
+  {
+    "key": "ui.exclusiveDisplay",
+    "symbol": "exclusiveDisplay",
+    "arguments": 0
+  },
+  {
+    "key": "ui.forcedDisplay",
+    "symbol": "forcedDisplay",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cooperationDisplay",
+    "symbol": "cooperationDisplay",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addGroup",
+    "symbol": "addGroup",
+    "arguments": 0
+  },
+  {
+    "key": "ui.newGroupName",
+    "symbol": "newGroupName",
+    "arguments": 0
+  },
+  {
+    "key": "ui.createGroup",
+    "symbol": "createGroup",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animation",
+    "symbol": "animation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lipSync",
+    "symbol": "lipSync",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blink",
+    "symbol": "blink",
+    "arguments": 0
+  },
+  {
+    "key": "ui.horizontalFlip",
+    "symbol": "horizontalFlip",
+    "arguments": 0
+  },
+  {
+    "key": "ui.verticalFlip",
+    "symbol": "verticalFlip",
+    "arguments": 0
+  },
+  {
+    "key": "ui.bothFlip",
+    "symbol": "bothFlip",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addBlankLayer",
+    "symbol": "addBlankLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.moveUp",
+    "symbol": "moveUp",
+    "arguments": 0
+  },
+  {
+    "key": "ui.moveDown",
+    "symbol": "moveDown",
+    "arguments": 0
+  },
+  {
+    "key": "ui.moveLeft",
+    "symbol": "moveLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.moveRight",
+    "symbol": "moveRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.previewFlipHorizontal",
+    "symbol": "previewFlipHorizontal",
+    "arguments": 0
+  },
+  {
+    "key": "ui.previewFlipVertical",
+    "symbol": "previewFlipVertical",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addFolder",
+    "symbol": "addFolder",
+    "arguments": 0
+  },
+  {
+    "key": "ui.moveIntoNewFolder",
+    "symbol": "moveIntoNewFolder",
+    "arguments": 0
+  },
+  {
+    "key": "ui.folder",
+    "symbol": "folder",
+    "arguments": 0
+  },
+  {
+    "key": "ui.tachieMaterial",
+    "symbol": "tachieMaterial",
+    "arguments": 0
+  },
+  {
+    "key": "ui.tachieSensitivity",
+    "symbol": "tachieSensitivity",
+    "arguments": 0
+  },
+  {
+    "key": "ui.tachieMonitorLayer",
+    "symbol": "tachieMonitorLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.tachieBlinkInterval",
+    "symbol": "tachieBlinkInterval",
+    "arguments": 0
+  },
+  {
+    "key": "ui.tachieRandomBlink",
+    "symbol": "tachieRandomBlink",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blankLayerName",
+    "symbol": "blankLayerName",
+    "arguments": 0
+  },
+  {
+    "key": "ui.tachieAutomatic",
+    "symbol": "tachieAutomatic",
+    "arguments": 0
+  },
+  {
+    "key": "ui.hideValue",
+    "symbol": "hideValue",
+    "arguments": 1
+  },
+  {
+    "key": "ui.tachieLayers",
+    "symbol": "tachieLayers",
+    "arguments": 0
+  },
+  {
+    "key": "ui.exportTachie",
+    "symbol": "exportTachie",
+    "arguments": 0
+  },
+  {
+    "key": "ui.partialEffect",
+    "symbol": "partialEffect",
+    "arguments": 0
+  },
+  {
+    "key": "ui.screenCopy",
+    "symbol": "screenCopy",
+    "arguments": 0
+  },
+  {
+    "key": "ui.axisX",
+    "symbol": "axisX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.axisY",
+    "symbol": "axisY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.preservesAlpha",
+    "symbol": "preservesAlpha",
+    "arguments": 0
+  },
+  {
+    "key": "ui.hidesUnprocessedDrawing",
+    "symbol": "hidesUnprocessedDrawing",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blur",
+    "symbol": "blur",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blurRadius",
+    "symbol": "blurRadius",
+    "arguments": 0
+  },
+  {
+    "key": "ui.extendEdges",
+    "symbol": "extendEdges",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorAdjustment",
+    "symbol": "colorAdjustment",
+    "arguments": 0
+  },
+  {
+    "key": "ui.exposure",
+    "symbol": "exposure",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contrast",
+    "symbol": "contrast",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorTemperature",
+    "symbol": "colorTemperature",
+    "arguments": 0
+  },
+  {
+    "key": "ui.shadow",
+    "symbol": "shadow",
+    "arguments": 0
+  },
+  {
+    "key": "ui.dropShadow",
+    "symbol": "dropShadow",
+    "arguments": 0
+  },
+  {
+    "key": "ui.innerShadow",
+    "symbol": "innerShadow",
+    "arguments": 0
+  },
+  {
+    "key": "ui.shadowSpread",
+    "symbol": "shadowSpread",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lockAlpha",
+    "symbol": "lockAlpha",
+    "arguments": 0
+  },
+  {
+    "key": "ui.createSpace",
+    "symbol": "createSpace",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spaceReference",
+    "symbol": "spaceReference",
+    "arguments": 0
+  },
+  {
+    "key": "ui.space",
+    "symbol": "space",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rootSpace",
+    "symbol": "rootSpace",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spaceValue",
+    "symbol": "spaceValue",
+    "arguments": 1
+  },
+  {
+    "key": "ui.startPosition",
+    "symbol": "startPosition",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deleteSpace",
+    "symbol": "deleteSpace",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementMap",
+    "symbol": "displacementMap",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementMethod",
+    "symbol": "displacementMethod",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementTranslation",
+    "symbol": "displacementTranslation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementScale",
+    "symbol": "displacementScale",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementRotation",
+    "symbol": "displacementRotation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementX",
+    "symbol": "displacementX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementY",
+    "symbol": "displacementY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementPattern",
+    "symbol": "displacementPattern",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementFitsBounds",
+    "symbol": "displacementFitsBounds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementChooseFile",
+    "symbol": "displacementChooseFile",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementSpaceList",
+    "symbol": "displacementSpaceList",
+    "arguments": 0
+  },
+  {
+    "key": "ui.filter",
+    "symbol": "filter",
+    "arguments": 0
+  },
+  {
+    "key": "ui.effectRegion",
+    "symbol": "effectRegion",
+    "arguments": 0
+  },
+  {
+    "key": "ui.shapeCutout",
+    "symbol": "shapeCutout",
+    "arguments": 0
+  },
+  {
+    "key": "ui.clipping",
+    "symbol": "clipping",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationSwitch",
+    "symbol": "animationSwitch",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cockpitMode",
+    "symbol": "cockpitMode",
+    "arguments": 0
+  },
+  {
+    "key": "ui.showAllKeyframes",
+    "symbol": "showAllKeyframes",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addIntermediatePoint",
+    "symbol": "addIntermediatePoint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deleteIntermediatePoint",
+    "symbol": "deleteIntermediatePoint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeKeyframeSpacing",
+    "symbol": "changeKeyframeSpacing",
+    "arguments": 0
+  },
+  {
+    "key": "ui.alignEarlierPoint",
+    "symbol": "alignEarlierPoint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.alignLaterPoint",
+    "symbol": "alignLaterPoint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.alignIntervalCenter",
+    "symbol": "alignIntervalCenter",
+    "arguments": 0
+  },
+  {
+    "key": "ui.alignClickedPosition",
+    "symbol": "alignClickedPosition",
+    "arguments": 0
+  },
+  {
+    "key": "ui.seconds",
+    "symbol": "seconds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationTrackBar",
+    "symbol": "animationTrackBar",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addControlPoint",
+    "symbol": "addControlPoint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deleteControlPoint",
+    "symbol": "deleteControlPoint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.accelerateDecelerate",
+    "symbol": "accelerateDecelerate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.accelerateDecelerateValue",
+    "symbol": "accelerateDecelerateValue",
+    "arguments": 1
+  },
+  {
+    "key": "ui.decelerateAccelerate",
+    "symbol": "decelerateAccelerate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.decelerateAccelerateValue",
+    "symbol": "decelerateAccelerateValue",
+    "arguments": 1
+  },
+  {
+    "key": "ui.manipulationView",
+    "symbol": "manipulationView",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationStartPoint",
+    "symbol": "animationStartPoint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationEndPoint",
+    "symbol": "animationEndPoint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationIntermediatePoint",
+    "symbol": "animationIntermediatePoint",
+    "arguments": 1
+  },
+  {
+    "key": "ui.debug",
+    "symbol": "debug",
+    "arguments": 0
+  },
+  {
+    "key": "ui.curveButtonLiquidGlassDesign",
+    "symbol": "curveButtonLiquidGlassDesign",
+    "arguments": 0
+  },
+  {
+    "key": "ui.setAnimation",
+    "symbol": "setAnimation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.stopAnimation",
+    "symbol": "stopAnimation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.language",
+    "symbol": "language",
+    "arguments": 0
+  },
+  {
+    "key": "ui.checkingExportMedia",
+    "symbol": "checkingExportMedia",
+    "arguments": 0
+  },
+  {
+    "key": "ui.preparingExportAudio",
+    "symbol": "preparingExportAudio",
+    "arguments": 0
+  },
+  {
+    "key": "ui.outputtingExportVideo",
+    "symbol": "outputtingExportVideo",
+    "arguments": 0
+  },
+  {
+    "key": "ui.outputtingExportAudio",
+    "symbol": "outputtingExportAudio",
+    "arguments": 0
+  },
+  {
+    "key": "ui.savingExportFile",
+    "symbol": "savingExportFile",
+    "arguments": 0
+  },
+  {
+    "key": "ui.exportCodecH264",
+    "symbol": "exportCodecH264",
+    "arguments": 0
+  },
+  {
+    "key": "ui.exportCodecHEVC",
+    "symbol": "exportCodecHEVC",
+    "arguments": 0
+  },
+  {
+    "key": "ui.exportProgressRatio",
+    "symbol": "exportProgressRatio",
+    "arguments": 2
+  },
+  {
+    "key": "ui.exportResolutionValue",
+    "symbol": "exportResolutionValue",
+    "arguments": 2
+  },
+  {
+    "key": "ui.removeTimelineGap",
+    "symbol": "removeTimelineGap",
+    "arguments": 0
+  },
+  {
+    "key": "ui.fileLoadingTitle",
+    "symbol": "fileLoadingTitle",
+    "arguments": 1
+  },
+  {
+    "key": "ui.mergeParts",
+    "symbol": "mergeParts",
+    "arguments": 0
+  },
+  {
+    "key": "ui.newLayerName",
+    "symbol": "newLayerName",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mixed",
+    "symbol": "mixed",
+    "arguments": 0
+  },
+  {
+    "key": "ui.clearCooperationGroup",
+    "symbol": "clearCooperationGroup",
+    "arguments": 0
+  },
+  {
+    "key": "ui.removeFromCategory",
+    "symbol": "removeFromCategory",
+    "arguments": 0
+  },
+  {
+    "key": "ui.newCategory",
+    "symbol": "newCategory",
+    "arguments": 0
+  },
+  {
+    "key": "ui.setCooperationGroup",
+    "symbol": "setCooperationGroup",
+    "arguments": 0
+  },
+  {
+    "key": "ui.setAsFlipVariant",
+    "symbol": "setAsFlipVariant",
+    "arguments": 0
+  },
+  {
+    "key": "ui.openValue",
+    "symbol": "openValue",
+    "arguments": 1
+  },
+  {
+    "key": "ui.clearFlipLink",
+    "symbol": "clearFlipLink",
+    "arguments": 0
+  },
+  {
+    "key": "ui.flipCondition",
+    "symbol": "flipCondition",
+    "arguments": 0
+  },
+  {
+    "key": "ui.flipMethod",
+    "symbol": "flipMethod",
+    "arguments": 0
+  },
+  {
+    "key": "ui.replaceLinkTarget",
+    "symbol": "replaceLinkTarget",
+    "arguments": 0
+  },
+  {
+    "key": "ui.overlayLinkTarget",
+    "symbol": "overlayLinkTarget",
+    "arguments": 0
+  },
+  {
+    "key": "ui.checkParts",
+    "symbol": "checkParts",
+    "arguments": 0
+  },
+  {
+    "key": "ui.variable",
+    "symbol": "variable",
+    "arguments": 0
+  },
+  {
+    "key": "ui.connectGraphLink",
+    "symbol": "connectGraphLink",
+    "arguments": 2
+  },
+  {
+    "key": "ui.disconnectGraphLink",
+    "symbol": "disconnectGraphLink",
+    "arguments": 2
+  },
+  {
+    "key": "ui.disconnectGraph",
+    "symbol": "disconnectGraph",
+    "arguments": 0
+  },
+  {
+    "key": "ui.paintMethod",
+    "symbol": "paintMethod",
+    "arguments": 0
+  },
+  {
+    "key": "ui.style",
+    "symbol": "style",
+    "arguments": 0
+  },
+  {
+    "key": "ui.computation",
+    "symbol": "computation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.conditionalBranch",
+    "symbol": "conditionalBranch",
+    "arguments": 0
+  },
+  {
+    "key": "ui.extractTableCell",
+    "symbol": "extractTableCell",
+    "arguments": 0
+  },
+  {
+    "key": "ui.speakingCharacters",
+    "symbol": "speakingCharacters",
+    "arguments": 0
+  },
+  {
+    "key": "ui.tableCellTable",
+    "symbol": "tableCellTable",
+    "arguments": 0
+  },
+  {
+    "key": "ui.tableCellRow",
+    "symbol": "tableCellRow",
+    "arguments": 0
+  },
+  {
+    "key": "ui.tableCellColumn",
+    "symbol": "tableCellColumn",
+    "arguments": 0
+  },
+  {
+    "key": "ui.comparisonEqual",
+    "symbol": "comparisonEqual",
+    "arguments": 0
+  },
+  {
+    "key": "ui.comparisonContains",
+    "symbol": "comparisonContains",
+    "arguments": 0
+  },
+  {
+    "key": "ui.branchWhenMatched",
+    "symbol": "branchWhenMatched",
+    "arguments": 0
+  },
+  {
+    "key": "ui.branchOtherwise",
+    "symbol": "branchOtherwise",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationAdd",
+    "symbol": "operationAdd",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationSubtract",
+    "symbol": "operationSubtract",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationMultiply",
+    "symbol": "operationMultiply",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationDivide",
+    "symbol": "operationDivide",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationRemainder",
+    "symbol": "operationRemainder",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationPower",
+    "symbol": "operationPower",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationMinimum",
+    "symbol": "operationMinimum",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationMaximum",
+    "symbol": "operationMaximum",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationSquareRoot",
+    "symbol": "operationSquareRoot",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationAbsolute",
+    "symbol": "operationAbsolute",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationRound",
+    "symbol": "operationRound",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationRoundDown",
+    "symbol": "operationRoundDown",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationRoundUp",
+    "symbol": "operationRoundUp",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationSine",
+    "symbol": "operationSine",
+    "arguments": 0
+  },
+  {
+    "key": "ui.operationCosine",
+    "symbol": "operationCosine",
+    "arguments": 0
+  },
+  {
+    "key": "ui.editGraphCalculation",
+    "symbol": "editGraphCalculation",
+    "arguments": 1
+  },
+  {
+    "key": "ui.random",
+    "symbol": "random",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomCenter",
+    "symbol": "randomCenter",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomAmplitude",
+    "symbol": "randomAmplitude",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMaximum",
+    "symbol": "randomMaximum",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMinimum",
+    "symbol": "randomMinimum",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomInterval",
+    "symbol": "randomInterval",
+    "arguments": 0
+  },
+  {
+    "key": "ui.imageVideo",
+    "symbol": "imageVideo",
+    "arguments": 0
+  },
+  {
+    "key": "ui.objectLength",
+    "symbol": "objectLength",
+    "arguments": 0
+  },
+  {
+    "key": "ui.reversePlayback",
+    "symbol": "reversePlayback",
+    "arguments": 0
+  },
+  {
+    "key": "ui.timelineRepetition",
+    "symbol": "timelineRepetition",
+    "arguments": 0
+  },
+  {
+    "key": "ui.trimming",
+    "symbol": "trimming",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rotation",
+    "symbol": "rotation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rotateLeft90",
+    "symbol": "rotateLeft90",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rotateRight90",
+    "symbol": "rotateRight90",
+    "arguments": 0
+  },
+  {
+    "key": "ui.voiceMonitorLayer",
+    "symbol": "voiceMonitorLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.subtitle",
+    "symbol": "subtitle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.magicLayer",
+    "symbol": "magicLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.voiceLayer",
+    "symbol": "voiceLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.assignedFolder",
+    "symbol": "assignedFolder",
+    "arguments": 0
+  },
+  {
+    "key": "ui.sortOrder",
+    "symbol": "sortOrder",
+    "arguments": 0
+  },
+  {
+    "key": "ui.voiceLayers",
+    "symbol": "voiceLayers",
+    "arguments": 0
+  },
+  {
+    "key": "ui.voiceLayerName",
+    "symbol": "voiceLayerName",
+    "arguments": 0
+  },
+  {
+    "key": "ui.filenameIdentifier",
+    "symbol": "filenameIdentifier",
+    "arguments": 0
+  },
+  {
+    "key": "ui.matchVoiceLayerName",
+    "symbol": "matchVoiceLayerName",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addedDate",
+    "symbol": "addedDate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.modifiedDate",
+    "symbol": "modifiedDate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.createdDate",
+    "symbol": "createdDate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.replaceFile",
+    "symbol": "replaceFile",
+    "arguments": 0
+  },
+  {
+    "key": "ui.replaceExistingFile",
+    "symbol": "replaceExistingFile",
+    "arguments": 1
+  },
+  {
+    "key": "ui.cannotAddFiles",
+    "symbol": "cannotAddFiles",
+    "arguments": 1
+  },
+  {
+    "key": "ui.magicGap",
+    "symbol": "magicGap",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deleteLayer",
+    "symbol": "deleteLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.fillGaps",
+    "symbol": "fillGaps",
+    "arguments": 0
+  },
+  {
+    "key": "ui.maximumGapFill",
+    "symbol": "maximumGapFill",
+    "arguments": 0
+  },
+  {
+    "key": "ui.partsCount",
+    "symbol": "partsCount",
+    "arguments": 1,
+    "count": true
+  },
+  {
+    "key": "ui.aiSoundEffect",
+    "symbol": "aiSoundEffect",
+    "arguments": 0
+  },
+  {
+    "key": "ui.editSoundEffectPrompt",
+    "symbol": "editSoundEffectPrompt",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeSoundEffectTake",
+    "symbol": "changeSoundEffectTake",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deleteSoundEffectTake",
+    "symbol": "deleteSoundEffectTake",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chooseFolder",
+    "symbol": "chooseFolder",
+    "arguments": 0
+  },
+  {
+    "key": "ui.downloadSoundEffectModel",
+    "symbol": "downloadSoundEffectModel",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deleteSoundEffectModel",
+    "symbol": "deleteSoundEffectModel",
+    "arguments": 1
+  },
+  {
+    "key": "ui.soundEffectModelSmall",
+    "symbol": "soundEffectModelSmall",
+    "arguments": 0
+  },
+  {
+    "key": "ui.soundEffectModelMedium",
+    "symbol": "soundEffectModelMedium",
+    "arguments": 0
+  },
+  {
+    "key": "ui.soundEffectPrompt",
+    "symbol": "soundEffectPrompt",
+    "arguments": 0
+  },
+  {
+    "key": "ui.soundEffectOutput",
+    "symbol": "soundEffectOutput",
+    "arguments": 0
+  },
+  {
+    "key": "ui.soundEffectHistory",
+    "symbol": "soundEffectHistory",
+    "arguments": 0
+  },
+  {
+    "key": "ui.fitSoundEffectLengthButton",
+    "symbol": "fitSoundEffectLengthButton",
+    "arguments": 0
+  },
+  {
+    "key": "ui.soundEffectInitialNoiseLevel",
+    "symbol": "soundEffectInitialNoiseLevel",
+    "arguments": 0
+  },
+  {
+    "key": "ui.poweredByStabilityAI",
+    "symbol": "poweredByStabilityAI",
+    "arguments": 0
+  },
+  {
+    "key": "ui.soundEffectUnavailable",
+    "symbol": "soundEffectUnavailable",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enableGenAI",
+    "symbol": "enableGenAI",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enableSoundEffects",
+    "symbol": "enableSoundEffects",
+    "arguments": 0
+  },
+  {
+    "key": "ui.previewSoundEffectTake",
+    "symbol": "previewSoundEffectTake",
+    "arguments": 1
+  },
+  {
+    "key": "ui.stopPreviewingSoundEffectTake",
+    "symbol": "stopPreviewingSoundEffectTake",
+    "arguments": 1
+  },
+  {
+    "key": "ui.excludeAIOutputFromExport",
+    "symbol": "excludeAIOutputFromExport",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deleteSoundEffectTakeNamed",
+    "symbol": "deleteSoundEffectTakeNamed",
+    "arguments": 1
+  },
+  {
+    "key": "ui.detachPreview",
+    "symbol": "detachPreview",
+    "arguments": 0
+  },
+  {
+    "key": "ui.integratePreview",
+    "symbol": "integratePreview",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaKey",
+    "symbol": "chromaKey",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaKeyColor",
+    "symbol": "chromaKeyColor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaKeyHueTolerance",
+    "symbol": "chromaKeyHueTolerance",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaKeySaturationTolerance",
+    "symbol": "chromaKeySaturationTolerance",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaKeySoftness",
+    "symbol": "chromaKeySoftness",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spillSuppression",
+    "symbol": "spillSuppression",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spillColor",
+    "symbol": "spillColor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spillSuppressionAmount",
+    "symbol": "spillSuppressionAmount",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMove",
+    "symbol": "randomMove",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMoveAmplitudeX",
+    "symbol": "randomMoveAmplitudeX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMoveAmplitudeY",
+    "symbol": "randomMoveAmplitudeY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMovePeriod",
+    "symbol": "randomMovePeriod",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMoveAmplitudeToleranceX",
+    "symbol": "randomMoveAmplitudeToleranceX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMoveAmplitudeToleranceY",
+    "symbol": "randomMoveAmplitudeToleranceY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMoveFollowsObjectBounds",
+    "symbol": "randomMoveFollowsObjectBounds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMoveComplex",
+    "symbol": "randomMoveComplex",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetConcertHall",
+    "symbol": "irPresetConcertHall",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetLiveHouse",
+    "symbol": "irPresetLiveHouse",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetTheater",
+    "symbol": "irPresetTheater",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetChurch",
+    "symbol": "irPresetChurch",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetRecordingStudio",
+    "symbol": "irPresetRecordingStudio",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetMeetingRoom",
+    "symbol": "irPresetMeetingRoom",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetCorridor",
+    "symbol": "irPresetCorridor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetTunnel",
+    "symbol": "irPresetTunnel",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetOutdoors",
+    "symbol": "irPresetOutdoors",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetCityStreet",
+    "symbol": "irPresetCityStreet",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spatialAudio",
+    "symbol": "spatialAudio",
+    "arguments": 0
+  },
+  {
+    "key": "ui.responseDelay",
+    "symbol": "responseDelay",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioOutput",
+    "symbol": "audioOutput",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioOutputMode",
+    "symbol": "audioOutputMode",
+    "arguments": 0
+  },
+  {
+    "key": "ui.stereoOutput",
+    "symbol": "stereoOutput",
+    "arguments": 0
+  },
+  {
+    "key": "ui.binauralOutput",
+    "symbol": "binauralOutput",
+    "arguments": 0
+  },
+  {
+    "key": "ui.ambisonicOutput",
+    "symbol": "ambisonicOutput",
+    "arguments": 0
+  },
+  {
+    "key": "ui.soundEffectTermsTitle",
+    "symbol": "soundEffectTermsTitle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.agreeAndDownloadSoundEffectModel",
+    "symbol": "agreeAndDownloadSoundEffectModel",
+    "arguments": 0
+  },
+  {
+    "key": "ui.soundEffectTermsExplanation",
+    "symbol": "soundEffectTermsExplanation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.impulseResponseAsset",
+    "symbol": "impulseResponseAsset",
+    "arguments": 0
+  },
+  {
+    "key": "ui.responseAmount",
+    "symbol": "responseAmount",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spatialAzimuth",
+    "symbol": "spatialAzimuth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spatialElevation",
+    "symbol": "spatialElevation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spatialRoll",
+    "symbol": "spatialRoll",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spatialSpread",
+    "symbol": "spatialSpread",
+    "arguments": 0
+  },
+  {
+    "key": "ui.newImpulseResponseTitle",
+    "symbol": "newImpulseResponseTitle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.usesAI",
+    "symbol": "usesAI",
+    "arguments": 0
+  },
+  {
+    "key": "ui.impulseResponsePrompt",
+    "symbol": "impulseResponsePrompt",
+    "arguments": 0
+  },
+  {
+    "key": "ui.creatingImpulseResponse",
+    "symbol": "creatingImpulseResponse",
+    "arguments": 0
+  },
+  {
+    "key": "ui.createImpulseResponse",
+    "symbol": "createImpulseResponse",
+    "arguments": 0
+  },
+  {
+    "key": "ui.newImpulseResponseEllipsis",
+    "symbol": "newImpulseResponseEllipsis",
+    "arguments": 0
+  },
+  {
+    "key": "ui.impulseResponseFormatTitle",
+    "symbol": "impulseResponseFormatTitle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.impulseResponseFormat",
+    "symbol": "impulseResponseFormat",
+    "arguments": 0
+  },
+  {
+    "key": "ui.applyImpulseResponseFormat",
+    "symbol": "applyImpulseResponseFormat",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irLayoutMonoToStereo",
+    "symbol": "irLayoutMonoToStereo",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irLayoutStereo",
+    "symbol": "irLayoutStereo",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irLayoutTrueStereo",
+    "symbol": "irLayoutTrueStereo",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irLayoutFirstOrder",
+    "symbol": "irLayoutFirstOrder",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetNearEar",
+    "symbol": "irPresetNearEar",
+    "arguments": 0
+  },
+  {
+    "key": "ui.irPresetStation",
+    "symbol": "irPresetStation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.externalSendingTitle",
+    "symbol": "externalSendingTitle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.externalSendingMessage",
+    "symbol": "externalSendingMessage",
+    "arguments": 1
+  },
+  {
+    "key": "ui.doNotShowAgain",
+    "symbol": "doNotShowAgain",
+    "arguments": 0
+  },
+  {
+    "key": "ui.continueAction",
+    "symbol": "continueAction",
+    "arguments": 0
+  },
+  {
+    "key": "ui.aiModels",
+    "symbol": "aiModels",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addAPIKey",
+    "symbol": "addAPIKey",
+    "arguments": 0
+  },
+  {
+    "key": "ui.signInWithChatGPT",
+    "symbol": "signInWithChatGPT",
+    "arguments": 0
+  },
+  {
+    "key": "ui.aiModelAPI",
+    "symbol": "aiModelAPI",
+    "arguments": 0
+  },
+  {
+    "key": "ui.aiModelAccount",
+    "symbol": "aiModelAccount",
+    "arguments": 0
+  },
+  {
+    "key": "ui.analyzeAIModels",
+    "symbol": "analyzeAIModels",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chatGPTLogIn",
+    "symbol": "chatGPTLogIn",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chatGPTLogOut",
+    "symbol": "chatGPTLogOut",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chatGPTUsage",
+    "symbol": "chatGPTUsage",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chatGPTPlanModelName",
+    "symbol": "chatGPTPlanModelName",
+    "arguments": 1
+  },
+  {
+    "key": "ui.chatGPTConnectionMessage",
+    "symbol": "chatGPTConnectionMessage",
+    "arguments": 0
+  },
+  {
+    "key": "ui.openAIPrivacyPolicy",
+    "symbol": "openAIPrivacyPolicy",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chatGPTConnectionComplete",
+    "symbol": "chatGPTConnectionComplete",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chatGPTConnectionCompleteMessage",
+    "symbol": "chatGPTConnectionCompleteMessage",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chatGPTConnectionDone",
+    "symbol": "chatGPTConnectionDone",
+    "arguments": 0
+  },
+  {
+    "key": "ui.nextStep",
+    "symbol": "nextStep",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enterAPIKey",
+    "symbol": "enterAPIKey",
+    "arguments": 0
+  },
+  {
+    "key": "ui.apiKeyField",
+    "symbol": "apiKeyField",
+    "arguments": 0
+  },
+  {
+    "key": "ui.providerClaude",
+    "symbol": "providerClaude",
+    "arguments": 0
+  },
+  {
+    "key": "ui.providerOpenAI",
+    "symbol": "providerOpenAI",
+    "arguments": 0
+  },
+  {
+    "key": "ui.registerModelTitle",
+    "symbol": "registerModelTitle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.modelName",
+    "symbol": "modelName",
+    "arguments": 0
+  },
+  {
+    "key": "ui.connectionTarget",
+    "symbol": "connectionTarget",
+    "arguments": 0
+  },
+  {
+    "key": "ui.registerAction",
+    "symbol": "registerAction",
+    "arguments": 0
+  },
+  {
+    "key": "ui.newRegistration",
+    "symbol": "newRegistration",
+    "arguments": 0
+  },
+  {
+    "key": "ui.modelToUse",
+    "symbol": "modelToUse",
+    "arguments": 0
+  },
+  {
+    "key": "ui.settingsPaneAIPermissions",
+    "symbol": "settingsPaneAIPermissions",
+    "arguments": 0
+  },
+  {
+    "key": "ui.settingsPaneDetails",
+    "symbol": "settingsPaneDetails",
+    "arguments": 0
+  },
+  {
+    "key": "ui.settingsPaneDebug",
+    "symbol": "settingsPaneDebug",
+    "arguments": 0
+  },
+  {
+    "key": "ui.walavideoInsight",
+    "symbol": "walavideoInsight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.providerGemini",
+    "symbol": "providerGemini",
+    "arguments": 0
+  },
+  {
+    "key": "ui.expandEdges",
+    "symbol": "expandEdges",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaticAberration",
+    "symbol": "chromaticAberration",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaticOffsetX",
+    "symbol": "chromaticOffsetX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaticOffsetY",
+    "symbol": "chromaticOffsetY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaticScaleOffset",
+    "symbol": "chromaticScaleOffset",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaticOffsetCenter",
+    "symbol": "chromaticOffsetCenter",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaticCenterX",
+    "symbol": "chromaticCenterX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaticCenterY",
+    "symbol": "chromaticCenterY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaticPercentUnit",
+    "symbol": "chromaticPercentUnit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.chromaticPixelUnit",
+    "symbol": "chromaticPixelUnit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pixelScale",
+    "symbol": "pixelScale",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pixelScaleWidth",
+    "symbol": "pixelScaleWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pixelScaleHeight",
+    "symbol": "pixelScaleHeight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pixelScaleFit",
+    "symbol": "pixelScaleFit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pixelScaleFill",
+    "symbol": "pixelScaleFill",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pixelScaleContain",
+    "symbol": "pixelScaleContain",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pixelScaleMatchWidth",
+    "symbol": "pixelScaleMatchWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pixelScaleMatchHeight",
+    "symbol": "pixelScaleMatchHeight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pixelScaleStretch",
+    "symbol": "pixelScaleStretch",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pixelScaleAnchor",
+    "symbol": "pixelScaleAnchor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pixelScaleCrop",
+    "symbol": "pixelScaleCrop",
+    "arguments": 0
+  },
+  {
+    "key": "ui.glow",
+    "symbol": "glow",
+    "arguments": 0
+  },
+  {
+    "key": "ui.glowIntensity",
+    "symbol": "glowIntensity",
+    "arguments": 0
+  },
+  {
+    "key": "ui.glowRadius",
+    "symbol": "glowRadius",
+    "arguments": 0
+  },
+  {
+    "key": "ui.glowThreshold",
+    "symbol": "glowThreshold",
+    "arguments": 0
+  },
+  {
+    "key": "ui.glowColor",
+    "symbol": "glowColor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.luminanceKey",
+    "symbol": "luminanceKey",
+    "arguments": 0
+  },
+  {
+    "key": "ui.luminanceKeyReference",
+    "symbol": "luminanceKeyReference",
+    "arguments": 0
+  },
+  {
+    "key": "ui.luminanceKeyRange",
+    "symbol": "luminanceKeyRange",
+    "arguments": 0
+  },
+  {
+    "key": "ui.luminanceKeyMode",
+    "symbol": "luminanceKeyMode",
+    "arguments": 0
+  },
+  {
+    "key": "ui.luminanceKeyDark",
+    "symbol": "luminanceKeyDark",
+    "arguments": 0
+  },
+  {
+    "key": "ui.luminanceKeyBright",
+    "symbol": "luminanceKeyBright",
+    "arguments": 0
+  },
+  {
+    "key": "ui.luminanceKeyExtremes",
+    "symbol": "luminanceKeyExtremes",
+    "arguments": 0
+  },
+  {
+    "key": "ui.luminanceKeyExtremesHard",
+    "symbol": "luminanceKeyExtremesHard",
+    "arguments": 0
+  },
+  {
+    "key": "ui.luminanceKeyReferenceMode",
+    "symbol": "luminanceKeyReferenceMode",
+    "arguments": 0
+  },
+  {
+    "key": "ui.luminanceKeyReferenceHard",
+    "symbol": "luminanceKeyReferenceHard",
+    "arguments": 0
+  },
+  {
+    "key": "ui.echo",
+    "symbol": "echo",
+    "arguments": 0
+  },
+  {
+    "key": "ui.echoInterval",
+    "symbol": "echoInterval",
+    "arguments": 0
+  },
+  {
+    "key": "ui.echoFeedback",
+    "symbol": "echoFeedback",
+    "arguments": 0
+  },
+  {
+    "key": "ui.echoVolume",
+    "symbol": "echoVolume",
+    "arguments": 0
+  },
+  {
+    "key": "ui.directionalBlur",
+    "symbol": "directionalBlur",
+    "arguments": 0
+  },
+  {
+    "key": "ui.radialBlur",
+    "symbol": "radialBlur",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blurIntensity",
+    "symbol": "blurIntensity",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blurDirection",
+    "symbol": "blurDirection",
+    "arguments": 0
+  },
+  {
+    "key": "ui.radialBlurCenterX",
+    "symbol": "radialBlurCenterX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.radialBlurCenterY",
+    "symbol": "radialBlurCenterY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blurFixDrawingBounds",
+    "symbol": "blurFixDrawingBounds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.radialBlurPercentUnit",
+    "symbol": "radialBlurPercentUnit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.radialBlurPixelUnit",
+    "symbol": "radialBlurPixelUnit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioNotch",
+    "symbol": "audioNotch",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioHighShelf",
+    "symbol": "audioHighShelf",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioHighPass",
+    "symbol": "audioHighPass",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioBandPass",
+    "symbol": "audioBandPass",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioPeak",
+    "symbol": "audioPeak",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioLowShelf",
+    "symbol": "audioLowShelf",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioLowPass",
+    "symbol": "audioLowPass",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioFrequency",
+    "symbol": "audioFrequency",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioFilterQ",
+    "symbol": "audioFilterQ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioFilterGain",
+    "symbol": "audioFilterGain",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioEqualizer",
+    "symbol": "audioEqualizer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioBandBoundaries",
+    "symbol": "audioBandBoundaries",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioBandLowest",
+    "symbol": "audioBandLowest",
+    "arguments": 1
+  },
+  {
+    "key": "ui.audioBandHighest",
+    "symbol": "audioBandHighest",
+    "arguments": 1
+  },
+  {
+    "key": "ui.audioBandRange",
+    "symbol": "audioBandRange",
+    "arguments": 2
+  },
+  {
+    "key": "ui.audioAddBandBoundary",
+    "symbol": "audioAddBandBoundary",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pitchShift",
+    "symbol": "pitchShift",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pitchShiftAmount",
+    "symbol": "pitchShiftAmount",
+    "arguments": 0
+  },
+  {
+    "key": "ui.vibrato",
+    "symbol": "vibrato",
+    "arguments": 0
+  },
+  {
+    "key": "ui.vibratoIntensity",
+    "symbol": "vibratoIntensity",
+    "arguments": 0
+  },
+  {
+    "key": "ui.vibratoWidth",
+    "symbol": "vibratoWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.vibratoRate",
+    "symbol": "vibratoRate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaic",
+    "symbol": "mosaic",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicSize",
+    "symbol": "mosaicSize",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicRatio",
+    "symbol": "mosaicRatio",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicBasisWidth",
+    "symbol": "mosaicBasisWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicBasisHeight",
+    "symbol": "mosaicBasisHeight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicBasisShortSide",
+    "symbol": "mosaicBasisShortSide",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicBasisLongSide",
+    "symbol": "mosaicBasisLongSide",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicBasisBothSides",
+    "symbol": "mosaicBasisBothSides",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicCenterX",
+    "symbol": "mosaicCenterX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicCenterY",
+    "symbol": "mosaicCenterY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicPercentUnit",
+    "symbol": "mosaicPercentUnit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicPixelUnit",
+    "symbol": "mosaicPixelUnit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicShape",
+    "symbol": "mosaicShape",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicShapeSquare",
+    "symbol": "mosaicShapeSquare",
+    "arguments": 0
+  },
+  {
+    "key": "ui.mosaicShapeHexagon",
+    "symbol": "mosaicShapeHexagon",
+    "arguments": 0
+  },
+  {
+    "key": "ui.noise",
+    "symbol": "noise",
+    "arguments": 0
+  },
+  {
+    "key": "ui.noiseGrainSize",
+    "symbol": "noiseGrainSize",
+    "arguments": 0
+  },
+  {
+    "key": "ui.noiseCenterX",
+    "symbol": "noiseCenterX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.noiseCenterY",
+    "symbol": "noiseCenterY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.noisePercentUnit",
+    "symbol": "noisePercentUnit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.noisePixelUnit",
+    "symbol": "noisePixelUnit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.noiseSwitchInterval",
+    "symbol": "noiseSwitchInterval",
+    "arguments": 0
+  },
+  {
+    "key": "ui.japaneseLatinSpacing",
+    "symbol": "japaneseLatinSpacing",
+    "arguments": 0
+  },
+  {
+    "key": "ui.fileFormat",
+    "symbol": "fileFormat",
+    "arguments": 0
+  },
+  {
+    "key": "ui.compressionMethod",
+    "symbol": "compressionMethod",
+    "arguments": 0
+  },
+  {
+    "key": "ui.compressionQuality",
+    "symbol": "compressionQuality",
+    "arguments": 0
+  },
+  {
+    "key": "ui.colorGamut",
+    "symbol": "colorGamut",
+    "arguments": 0
+  },
+  {
+    "key": "ui.preserveTransparency",
+    "symbol": "preserveTransparency",
+    "arguments": 0
+  },
+  {
+    "key": "ui.samplingFrequency",
+    "symbol": "samplingFrequency",
+    "arguments": 0
+  },
+  {
+    "key": "ui.automatic",
+    "symbol": "automatic",
+    "arguments": 0
+  },
+  {
+    "key": "ui.partialExport",
+    "symbol": "partialExport",
+    "arguments": 0
+  },
+  {
+    "key": "ui.stillImageExport",
+    "symbol": "stillImageExport",
+    "arguments": 0
+  },
+  {
+    "key": "ui.startFrame",
+    "symbol": "startFrame",
+    "arguments": 0
+  },
+  {
+    "key": "ui.endFrame",
+    "symbol": "endFrame",
+    "arguments": 0
+  },
+  {
+    "key": "ui.exportFrame",
+    "symbol": "exportFrame",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rightsNotice",
+    "symbol": "rightsNotice",
+    "arguments": 0
+  },
+  {
+    "key": "ui.watermarkKind",
+    "symbol": "watermarkKind",
+    "arguments": 0
+  },
+  {
+    "key": "ui.watermarkLogo",
+    "symbol": "watermarkLogo",
+    "arguments": 0
+  },
+  {
+    "key": "ui.watermarkTextAccessibility",
+    "symbol": "watermarkTextAccessibility",
+    "arguments": 0
+  },
+  {
+    "key": "ui.binarize",
+    "symbol": "binarize",
+    "arguments": 0
+  },
+  {
+    "key": "ui.binarizeThreshold",
+    "symbol": "binarizeThreshold",
+    "arguments": 0
+  },
+  {
+    "key": "ui.binarizeBasis",
+    "symbol": "binarizeBasis",
+    "arguments": 0
+  },
+  {
+    "key": "ui.binarizeBasisLuminance",
+    "symbol": "binarizeBasisLuminance",
+    "arguments": 0
+  },
+  {
+    "key": "ui.binarizeBasisRed",
+    "symbol": "binarizeBasisRed",
+    "arguments": 0
+  },
+  {
+    "key": "ui.binarizeBasisGreen",
+    "symbol": "binarizeBasisGreen",
+    "arguments": 0
+  },
+  {
+    "key": "ui.binarizeBasisBlue",
+    "symbol": "binarizeBasisBlue",
+    "arguments": 0
+  },
+  {
+    "key": "ui.binarizeBrightColor",
+    "symbol": "binarizeBrightColor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.binarizeDarkColor",
+    "symbol": "binarizeDarkColor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.capRound",
+    "symbol": "capRound",
+    "arguments": 0
+  },
+  {
+    "key": "ui.capSquare",
+    "symbol": "capSquare",
+    "arguments": 0
+  },
+  {
+    "key": "ui.coordinateX",
+    "symbol": "coordinateX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.coordinateY",
+    "symbol": "coordinateY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.dashGap",
+    "symbol": "dashGap",
+    "arguments": 0
+  },
+  {
+    "key": "ui.dashLength",
+    "symbol": "dashLength",
+    "arguments": 0
+  },
+  {
+    "key": "ui.deletePath",
+    "symbol": "deletePath",
+    "arguments": 0
+  },
+  {
+    "key": "ui.leftWidth",
+    "symbol": "leftWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lineCap",
+    "symbol": "lineCap",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pathData",
+    "symbol": "pathData",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pathView",
+    "symbol": "pathView",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pointType",
+    "symbol": "pointType",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rightWidth",
+    "symbol": "rightWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.shapePath",
+    "symbol": "shapePath",
+    "arguments": 0
+  },
+  {
+    "key": "ui.shapeSVG",
+    "symbol": "shapeSVG",
+    "arguments": 0
+  },
+  {
+    "key": "ui.strokeBody",
+    "symbol": "strokeBody",
+    "arguments": 0
+  },
+  {
+    "key": "ui.strokeDashed",
+    "symbol": "strokeDashed",
+    "arguments": 0
+  },
+  {
+    "key": "ui.strokeStyle",
+    "symbol": "strokeStyle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.strokeWidth",
+    "symbol": "strokeWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.trimEnd",
+    "symbol": "trimEnd",
+    "arguments": 0
+  },
+  {
+    "key": "ui.trimOffset",
+    "symbol": "trimOffset",
+    "arguments": 0
+  },
+  {
+    "key": "ui.trimStart",
+    "symbol": "trimStart",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addPath",
+    "symbol": "addPath",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pointKindNone",
+    "symbol": "pointKindNone",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pointKindMirrored",
+    "symbol": "pointKindMirrored",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pointKindAligned",
+    "symbol": "pointKindAligned",
+    "arguments": 0
+  },
+  {
+    "key": "ui.pointKindIndependent",
+    "symbol": "pointKindIndependent",
+    "arguments": 0
+  },
+  {
+    "key": "ui.controlPointFrontX",
+    "symbol": "controlPointFrontX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.controlPointFrontY",
+    "symbol": "controlPointFrontY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.controlPointBackX",
+    "symbol": "controlPointBackX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.controlPointBackY",
+    "symbol": "controlPointBackY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addEffectMenuItem",
+    "symbol": "addEffectMenuItem",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeKeyframeSpacingMenuItem",
+    "symbol": "changeKeyframeSpacingMenuItem",
+    "arguments": 0
+  },
+  {
+    "key": "ui.magicLayerMenuItem",
+    "symbol": "magicLayerMenuItem",
+    "arguments": 0
+  },
+  {
+    "key": "ui.playhead",
+    "symbol": "playhead",
+    "arguments": 0
+  },
+  {
+    "key": "ui.previewWindowKind",
+    "symbol": "previewWindowKind",
+    "arguments": 0
+  },
+  {
+    "key": "ui.windowTitleWithKind",
+    "symbol": "windowTitleWithKind",
+    "arguments": 2
+  },
+  {
+    "key": "ui.showForcedLayer",
+    "symbol": "showForcedLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.hideForcedLayer",
+    "symbol": "hideForcedLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.showForcedFolder",
+    "symbol": "showForcedFolder",
+    "arguments": 0
+  },
+  {
+    "key": "ui.hideForcedFolder",
+    "symbol": "hideForcedFolder",
+    "arguments": 0
+  },
+  {
+    "key": "ui.toggleInspector",
+    "symbol": "toggleInspector",
+    "arguments": 0
+  },
+  {
+    "key": "ui.tools",
+    "symbol": "tools",
+    "arguments": 0
+  },
+  {
+    "key": "ui.subtitleEditor",
+    "symbol": "subtitleEditor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.editSubtitle",
+    "symbol": "editSubtitle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.subtitleBoundary",
+    "symbol": "subtitleBoundary",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioBoundary",
+    "symbol": "audioBoundary",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addSubtitleBoundary",
+    "symbol": "addSubtitleBoundary",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addAudioBoundary",
+    "symbol": "addAudioBoundary",
+    "arguments": 0
+  },
+  {
+    "key": "ui.removeSubtitleBoundary",
+    "symbol": "removeSubtitleBoundary",
+    "arguments": 0
+  },
+  {
+    "key": "ui.removeAudioBoundary",
+    "symbol": "removeAudioBoundary",
+    "arguments": 0
+  },
+  {
+    "key": "ui.subtitleTextRange",
+    "symbol": "subtitleTextRange",
+    "arguments": 2
+  },
+  {
+    "key": "ui.moveSubtitleBoundary",
+    "symbol": "moveSubtitleBoundary",
+    "arguments": 0
+  },
+  {
+    "key": "ui.ellipse",
+    "symbol": "ellipse",
+    "arguments": 0
+  },
+  {
+    "key": "ui.polygon",
+    "symbol": "polygon",
+    "arguments": 0
+  },
+  {
+    "key": "ui.polygonSides",
+    "symbol": "polygonSides",
+    "arguments": 0
+  },
+  {
+    "key": "ui.individualCornerRadii",
+    "symbol": "individualCornerRadii",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cornerRadiusTopLeft",
+    "symbol": "cornerRadiusTopLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cornerRadiusTopRight",
+    "symbol": "cornerRadiusTopRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cornerRadiusBottomLeft",
+    "symbol": "cornerRadiusBottomLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cornerRadiusBottomRight",
+    "symbol": "cornerRadiusBottomRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourMorph",
+    "symbol": "contourMorph",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourLayer",
+    "symbol": "contourLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourTargetGroup",
+    "symbol": "contourTargetGroup",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourTargetKind",
+    "symbol": "contourTargetKind",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourAmount",
+    "symbol": "contourAmount",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourPlacementTime",
+    "symbol": "contourPlacementTime",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourFollowsTime",
+    "symbol": "contourFollowsTime",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourReferenceTime",
+    "symbol": "contourReferenceTime",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourTimeOffset",
+    "symbol": "contourTimeOffset",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourGroup",
+    "symbol": "contourGroup",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourHoles",
+    "symbol": "contourHoles",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourTargetHoles",
+    "symbol": "contourTargetHoles",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourSourceHoles",
+    "symbol": "contourSourceHoles",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourFillHoles",
+    "symbol": "contourFillHoles",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourThreshold",
+    "symbol": "contourThreshold",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourOutlineBlur",
+    "symbol": "contourOutlineBlur",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourPattern",
+    "symbol": "contourPattern",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourDeformsPattern",
+    "symbol": "contourDeformsPattern",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourX",
+    "symbol": "contourX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourY",
+    "symbol": "contourY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourScale",
+    "symbol": "contourScale",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourMethod",
+    "symbol": "contourMethod",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourCorrespondenceMethod",
+    "symbol": "contourCorrespondenceMethod",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourDistanceMethod",
+    "symbol": "contourDistanceMethod",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourMatchBasis",
+    "symbol": "contourMatchBasis",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourArea",
+    "symbol": "contourArea",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourSimilarity",
+    "symbol": "contourSimilarity",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourTopologyChanges",
+    "symbol": "contourTopologyChanges",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourStartOffset",
+    "symbol": "contourStartOffset",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourReverseDirection",
+    "symbol": "contourReverseDirection",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourUnmatched",
+    "symbol": "contourUnmatched",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourCollapse",
+    "symbol": "contourCollapse",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourMerge",
+    "symbol": "contourMerge",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourConvergence",
+    "symbol": "contourConvergence",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourMergeTarget",
+    "symbol": "contourMergeTarget",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourCornerRetention",
+    "symbol": "contourCornerRetention",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourSmoothness",
+    "symbol": "contourSmoothness",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourAreaPreservation",
+    "symbol": "contourAreaPreservation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourSuppressIntersection",
+    "symbol": "contourSuppressIntersection",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourPatternUniformity",
+    "symbol": "contourPatternUniformity",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourFixedStrength",
+    "symbol": "contourFixedStrength",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourMinimumRegion",
+    "symbol": "contourMinimumRegion",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourTolerance",
+    "symbol": "contourTolerance",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourPointSpacing",
+    "symbol": "contourPointSpacing",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourGridSpacing",
+    "symbol": "contourGridSpacing",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourExtractionResolution",
+    "symbol": "contourExtractionResolution",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourPrecision",
+    "symbol": "contourPrecision",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourPairs",
+    "symbol": "contourPairs",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourSourceOutline",
+    "symbol": "contourSourceOutline",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourTargetOutline",
+    "symbol": "contourTargetOutline",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourAutoMatch",
+    "symbol": "contourAutoMatch",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourPointPairs",
+    "symbol": "contourPointPairs",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourSourcePoint",
+    "symbol": "contourSourcePoint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourTargetPoint",
+    "symbol": "contourTargetPoint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourPointPairStrength",
+    "symbol": "contourPointPairStrength",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourFixedPoints",
+    "symbol": "contourFixedPoints",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourAmountMap",
+    "symbol": "contourAmountMap",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourTimeMap",
+    "symbol": "contourTimeMap",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourMapStrength",
+    "symbol": "contourMapStrength",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourDistribution",
+    "symbol": "contourDistribution",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourTimeShift",
+    "symbol": "contourTimeShift",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourAlignment",
+    "symbol": "contourAlignment",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourUsePlacement",
+    "symbol": "contourUsePlacement",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourAlignCenter",
+    "symbol": "contourAlignCenter",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourAlignBounds",
+    "symbol": "contourAlignBounds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourSizing",
+    "symbol": "contourSizing",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourOriginalSize",
+    "symbol": "contourOriginalSize",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourFitAspect",
+    "symbol": "contourFitAspect",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourStretch",
+    "symbol": "contourStretch",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourExpansion",
+    "symbol": "contourExpansion",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourExtendColor",
+    "symbol": "contourExtendColor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourUseTargetImage",
+    "symbol": "contourUseTargetImage",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourInterpolation",
+    "symbol": "contourInterpolation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourNearest",
+    "symbol": "contourNearest",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourLinear",
+    "symbol": "contourLinear",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourHighQuality",
+    "symbol": "contourHighQuality",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourBoundary",
+    "symbol": "contourBoundary",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourBoundaryUsesVisualSize",
+    "symbol": "contourBoundaryUsesVisualSize",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourBoundaryPrecision",
+    "symbol": "contourBoundaryPrecision",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourStandard",
+    "symbol": "contourStandard",
+    "arguments": 0
+  },
+  {
+    "key": "ui.contourHighPrecision",
+    "symbol": "contourHighPrecision",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lensBlur",
+    "symbol": "lensBlur",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blurOriginKind",
+    "symbol": "blurOriginKind",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blurOriginPoint",
+    "symbol": "blurOriginPoint",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blurOriginLine",
+    "symbol": "blurOriginLine",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blurOriginArea",
+    "symbol": "blurOriginArea",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blurAreaSource",
+    "symbol": "blurAreaSource",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blurOriginUnit",
+    "symbol": "blurOriginUnit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lensBlurFlow",
+    "symbol": "lensBlurFlow",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lensBlurDirectional",
+    "symbol": "lensBlurDirectional",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lensBlurRadial",
+    "symbol": "lensBlurRadial",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lensBlurFlowAmount",
+    "symbol": "lensBlurFlowAmount",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lensBlurFlowUnit",
+    "symbol": "lensBlurFlowUnit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lensBlurDistribution",
+    "symbol": "lensBlurDistribution",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lensBlurUniform",
+    "symbol": "lensBlurUniform",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lensBlurDistance",
+    "symbol": "lensBlurDistance",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lensBlurDistanceAmount",
+    "symbol": "lensBlurDistanceAmount",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lensBlurCurve",
+    "symbol": "lensBlurCurve",
+    "arguments": 0
+  },
+  {
+    "key": "ui.directionMap",
+    "symbol": "directionMap",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spatialCamera",
+    "symbol": "spatialCamera",
+    "arguments": 0
+  },
+  {
+    "key": "ui.parallelLight",
+    "symbol": "parallelLight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.groupControl",
+    "symbol": "groupControl",
+    "arguments": 0
+  },
+  {
+    "key": "ui.groupControlComposites",
+    "symbol": "groupControlComposites",
+    "arguments": 0
+  },
+  {
+    "key": "ui.groupControlLayerCount",
+    "symbol": "groupControlLayerCount",
+    "arguments": 0
+  },
+  {
+    "key": "ui.axisZ",
+    "symbol": "axisZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rotationX",
+    "symbol": "rotationX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rotationY",
+    "symbol": "rotationY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.rotationZ",
+    "symbol": "rotationZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.scaleZ",
+    "symbol": "scaleZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.centerZ",
+    "symbol": "centerZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spatialPosition",
+    "symbol": "spatialPosition",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureShape",
+    "symbol": "enclosureShape",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureShapePill",
+    "symbol": "enclosureShapePill",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureShapeRoundedRectangle",
+    "symbol": "enclosureShapeRoundedRectangle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureUniformPadding",
+    "symbol": "enclosureUniformPadding",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosurePadding",
+    "symbol": "enclosurePadding",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosurePaddingTopLeft",
+    "symbol": "enclosurePaddingTopLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosurePaddingTopRight",
+    "symbol": "enclosurePaddingTopRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosurePaddingBottomLeft",
+    "symbol": "enclosurePaddingBottomLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosurePaddingBottomRight",
+    "symbol": "enclosurePaddingBottomRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureCornerTopLeft",
+    "symbol": "enclosureCornerTopLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureCornerTopRight",
+    "symbol": "enclosureCornerTopRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureCornerBottomLeft",
+    "symbol": "enclosureCornerBottomLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureCornerBottomRight",
+    "symbol": "enclosureCornerBottomRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureCornerRadiusTopLeft",
+    "symbol": "enclosureCornerRadiusTopLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureCornerRadiusTopRight",
+    "symbol": "enclosureCornerRadiusTopRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureCornerRadiusBottomLeft",
+    "symbol": "enclosureCornerRadiusBottomLeft",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureCornerRadiusBottomRight",
+    "symbol": "enclosureCornerRadiusBottomRight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureManualWidth",
+    "symbol": "enclosureManualWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureWidth",
+    "symbol": "enclosureWidth",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureManualHeight",
+    "symbol": "enclosureManualHeight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureHeight",
+    "symbol": "enclosureHeight",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureManualAngle",
+    "symbol": "enclosureManualAngle",
+    "arguments": 0
+  },
+  {
+    "key": "ui.positionMovement",
+    "symbol": "positionMovement",
+    "arguments": 0
+  },
+  {
+    "key": "ui.positionScale",
+    "symbol": "positionScale",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cameraTarget",
+    "symbol": "cameraTarget",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cameraTargetKind",
+    "symbol": "cameraTargetKind",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spatialCoordinates",
+    "symbol": "spatialCoordinates",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cameraTargetX",
+    "symbol": "cameraTargetX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cameraTargetY",
+    "symbol": "cameraTargetY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cameraTargetZ",
+    "symbol": "cameraTargetZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cameraTargetLayer",
+    "symbol": "cameraTargetLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cameraRoll",
+    "symbol": "cameraRoll",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cameraFieldOfView",
+    "symbol": "cameraFieldOfView",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spatialRangeEnd",
+    "symbol": "spatialRangeEnd",
+    "arguments": 0
+  },
+  {
+    "key": "ui.spatialThroughLastLayer",
+    "symbol": "spatialThroughLastLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.depthBlur",
+    "symbol": "depthBlur",
+    "arguments": 0
+  },
+  {
+    "key": "ui.depthBlurStrength",
+    "symbol": "depthBlurStrength",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cameraFocusKind",
+    "symbol": "cameraFocusKind",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cameraFocusDistance",
+    "symbol": "cameraFocusDistance",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cameraFocusLayer",
+    "symbol": "cameraFocusLayer",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lightBrightness",
+    "symbol": "lightBrightness",
+    "arguments": 0
+  },
+  {
+    "key": "ui.lightCastsShadow",
+    "symbol": "lightCastsShadow",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMoveAmplitudeZ",
+    "symbol": "randomMoveAmplitudeZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.randomMoveAmplitudeToleranceZ",
+    "symbol": "randomMoveAmplitudeToleranceZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.displacementZ",
+    "symbol": "displacementZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.detectingAudioToSeparate",
+    "symbol": "detectingAudioToSeparate",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioSourceSeparation",
+    "symbol": "audioSourceSeparation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioSourceClassification",
+    "symbol": "audioSourceClassification",
+    "arguments": 0
+  },
+  {
+    "key": "ui.confirmAddAudioSourceClassification",
+    "symbol": "confirmAddAudioSourceClassification",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addAudioSourceClassification",
+    "symbol": "addAudioSourceClassification",
+    "arguments": 0
+  },
+  {
+    "key": "ui.suggestAudioSourceClassifications",
+    "symbol": "suggestAudioSourceClassifications",
+    "arguments": 0
+  },
+  {
+    "key": "ui.applyScale",
+    "symbol": "applyScale",
+    "arguments": 0
+  },
+  {
+    "key": "ui.placement",
+    "symbol": "placement",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosure",
+    "symbol": "enclosure",
+    "arguments": 0
+  },
+  {
+    "key": "ui.enclosureLayers",
+    "symbol": "enclosureLayers",
+    "arguments": 0
+  },
+  {
+    "key": "ui.anchorReference",
+    "symbol": "anchorReference",
+    "arguments": 0
+  },
+  {
+    "key": "ui.placementX",
+    "symbol": "placementX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.anchorX",
+    "symbol": "anchorX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.matchScaleX",
+    "symbol": "matchScaleX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.matchRotationX",
+    "symbol": "matchRotationX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.objectBoundaryX",
+    "symbol": "objectBoundaryX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.objectBoundaryCornerRadius",
+    "symbol": "objectBoundaryCornerRadius",
+    "arguments": 0
+  },
+  {
+    "key": "ui.objectBoundaryRotationX",
+    "symbol": "objectBoundaryRotationX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.placementY",
+    "symbol": "placementY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.anchorY",
+    "symbol": "anchorY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.matchScaleY",
+    "symbol": "matchScaleY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.matchRotationY",
+    "symbol": "matchRotationY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.objectBoundaryY",
+    "symbol": "objectBoundaryY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.objectBoundaryRotationY",
+    "symbol": "objectBoundaryRotationY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.placementZ",
+    "symbol": "placementZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.anchorZ",
+    "symbol": "anchorZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.matchScaleZ",
+    "symbol": "matchScaleZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.matchRotationZ",
+    "symbol": "matchRotationZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.objectBoundaryZ",
+    "symbol": "objectBoundaryZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.objectBoundaryRotationZ",
+    "symbol": "objectBoundaryRotationZ",
+    "arguments": 0
+  },
+  {
+    "key": "ui.aiReading",
+    "symbol": "aiReading",
+    "arguments": 0
+  },
+  {
+    "key": "ui.refuseAIReading",
+    "symbol": "refuseAIReading",
+    "arguments": 0
+  },
+  {
+    "key": "ui.aiReadingExplanation",
+    "symbol": "aiReadingExplanation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.edit",
+    "symbol": "edit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.graphResult",
+    "symbol": "graphResult",
+    "arguments": 0
+  },
+  {
+    "key": "ui.graphInput1",
+    "symbol": "graphInput1",
+    "arguments": 0
+  },
+  {
+    "key": "ui.graphInput2",
+    "symbol": "graphInput2",
+    "arguments": 0
+  },
+  {
+    "key": "ui.graphInputName",
+    "symbol": "graphInputName",
+    "arguments": 2
+  },
+  {
+    "key": "ui.graphOutputName",
+    "symbol": "graphOutputName",
+    "arguments": 2
+  },
+  {
+    "key": "ui.insightAddAttachment",
+    "symbol": "insightAddAttachment",
+    "arguments": 0
+  },
+  {
+    "key": "ui.sendPrompt",
+    "symbol": "sendPrompt",
+    "arguments": 0
+  },
+  {
+    "key": "ui.modelShortName",
+    "symbol": "modelShortName",
+    "arguments": 0
+  },
+  {
+    "key": "ui.insightShowTimes",
+    "symbol": "insightShowTimes",
+    "arguments": 0
+  },
+  {
+    "key": "ui.insightInput",
+    "symbol": "insightInput",
+    "arguments": 0
+  },
+  {
+    "key": "ui.insightReply",
+    "symbol": "insightReply",
+    "arguments": 0
+  },
+  {
+    "key": "ui.insightReaction",
+    "symbol": "insightReaction",
+    "arguments": 0
+  },
+  {
+    "key": "ui.insightPhoto",
+    "symbol": "insightPhoto",
+    "arguments": 0
+  },
+  {
+    "key": "ui.helpPage",
+    "symbol": "helpPage",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cropSizeX",
+    "symbol": "cropSizeX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cropPositionX",
+    "symbol": "cropPositionX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cropSizeY",
+    "symbol": "cropSizeY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.cropPositionY",
+    "symbol": "cropPositionY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.readingObjectKinds",
+    "symbol": "readingObjectKinds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.textPartCustomization",
+    "symbol": "textPartCustomization",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addTextPartCustomization",
+    "symbol": "addTextPartCustomization",
+    "arguments": 0
+  },
+  {
+    "key": "ui.textPartRangeStart",
+    "symbol": "textPartRangeStart",
+    "arguments": 0
+  },
+  {
+    "key": "ui.textPartRangeEnd",
+    "symbol": "textPartRangeEnd",
+    "arguments": 0
+  },
+  {
+    "key": "ui.textPartRangeMoveBackward",
+    "symbol": "textPartRangeMoveBackward",
+    "arguments": 0
+  },
+  {
+    "key": "ui.textPartRangeMoveForward",
+    "symbol": "textPartRangeMoveForward",
+    "arguments": 0
+  },
+  {
+    "key": "ui.confirmAddTextPartRange",
+    "symbol": "confirmAddTextPartRange",
+    "arguments": 0
+  },
+  {
+    "key": "ui.textPartRangeToAdd",
+    "symbol": "textPartRangeToAdd",
+    "arguments": 0
+  },
+  {
+    "key": "ui.textPartRangeSpace",
+    "symbol": "textPartRangeSpace",
+    "arguments": 0
+  },
+  {
+    "key": "ui.textPartRangeLineBreak",
+    "symbol": "textPartRangeLineBreak",
+    "arguments": 0
+  },
+  {
+    "key": "ui.textPartRangeBoundary",
+    "symbol": "textPartRangeBoundary",
+    "arguments": 5
+  },
+  {
+    "key": "ui.textPartRangeAtStart",
+    "symbol": "textPartRangeAtStart",
+    "arguments": 2
+  },
+  {
+    "key": "ui.textPartRangeAtEnd",
+    "symbol": "textPartRangeAtEnd",
+    "arguments": 2
+  },
+  {
+    "key": "ui.deleteTextPartCustomization",
+    "symbol": "deleteTextPartCustomization",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addTextPartCustomizationFromSelection",
+    "symbol": "addTextPartCustomizationFromSelection",
+    "arguments": 0
+  },
+  {
+    "key": "ui.addCharacterKindGroup",
+    "symbol": "addCharacterKindGroup",
+    "arguments": 0
+  },
+  {
+    "key": "ui.removeCharacterKindGroup",
+    "symbol": "removeCharacterKindGroup",
+    "arguments": 0
+  },
+  {
+    "key": "ui.otherCharacterKinds",
+    "symbol": "otherCharacterKinds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.characterKindGroupName",
+    "symbol": "characterKindGroupName",
+    "arguments": 1
+  },
+  {
+    "key": "ui.characterKindSeparator",
+    "symbol": "characterKindSeparator",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blendWithBackground",
+    "symbol": "blendWithBackground",
+    "arguments": 0
+  },
+  {
+    "key": "ui.blendWithBackgroundBlurRadius",
+    "symbol": "blendWithBackgroundBlurRadius",
+    "arguments": 0
+  },
+  {
+    "key": "ui.soundEffectTranslation",
+    "symbol": "soundEffectTranslation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.soundEffectTranslationExplanation",
+    "symbol": "soundEffectTranslationExplanation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.play",
+    "symbol": "play",
+    "arguments": 0
+  },
+  {
+    "key": "ui.subtitleTextRow",
+    "symbol": "subtitleTextRow",
+    "arguments": 0
+  },
+  {
+    "key": "ui.audioRow",
+    "symbol": "audioRow",
+    "arguments": 0
+  },
+  {
+    "key": "ui.moveAudioBoundaryEarlier",
+    "symbol": "moveAudioBoundaryEarlier",
+    "arguments": 1
+  },
+  {
+    "key": "ui.moveAudioBoundaryLater",
+    "symbol": "moveAudioBoundaryLater",
+    "arguments": 1
+  },
+  {
+    "key": "ui.moveSubtitleTextBoundaryBetween",
+    "symbol": "moveSubtitleTextBoundaryBetween",
+    "arguments": 2
+  },
+  {
+    "key": "ui.objectColor",
+    "symbol": "objectColor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.magicLayerColor",
+    "symbol": "magicLayerColor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.voiceLayerColor",
+    "symbol": "voiceLayerColor",
+    "arguments": 0
+  },
+  {
+    "key": "ui.stop",
+    "symbol": "stop",
+    "arguments": 0
+  },
+  {
+    "key": "ui.vectorFieldWarp",
+    "symbol": "vectorFieldWarp",
+    "arguments": 0
+  },
+  {
+    "key": "ui.meshWarp",
+    "symbol": "meshWarp",
+    "arguments": 0
+  },
+  {
+    "key": "ui.warpGeneral",
+    "symbol": "warpGeneral",
+    "arguments": 0
+  },
+  {
+    "key": "ui.warpAmount",
+    "symbol": "warpAmount",
+    "arguments": 0
+  },
+  {
+    "key": "ui.warpMaximumDisplacement",
+    "symbol": "warpMaximumDisplacement",
+    "arguments": 0
+  },
+  {
+    "key": "ui.warpIterations",
+    "symbol": "warpIterations",
+    "arguments": 0
+  },
+  {
+    "key": "ui.warpFitsObjectBounds",
+    "symbol": "warpFitsObjectBounds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.vectorWarpPoint",
+    "symbol": "vectorWarpPoint",
+    "arguments": 1
+  },
+  {
+    "key": "ui.warpCoordinateX",
+    "symbol": "warpCoordinateX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.warpCoordinateY",
+    "symbol": "warpCoordinateY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.warpInfluenceRadius",
+    "symbol": "warpInfluenceRadius",
+    "arguments": 0
+  },
+  {
+    "key": "ui.warpRotationStrength",
+    "symbol": "warpRotationStrength",
+    "arguments": 0
+  },
+  {
+    "key": "ui.warpRadialStrength",
+    "symbol": "warpRadialStrength",
+    "arguments": 0
+  },
+  {
+    "key": "ui.meshWarpPoint",
+    "symbol": "meshWarpPoint",
+    "arguments": 1
+  },
+  {
+    "key": "ui.meshWarpColumns",
+    "symbol": "meshWarpColumns",
+    "arguments": 0
+  },
+  {
+    "key": "ui.meshWarpRows",
+    "symbol": "meshWarpRows",
+    "arguments": 0
+  },
+  {
+    "key": "ui.meshWarpSmoothness",
+    "symbol": "meshWarpSmoothness",
+    "arguments": 0
+  },
+  {
+    "key": "ui.meshWarpOffsetX",
+    "symbol": "meshWarpOffsetX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.meshWarpOffsetY",
+    "symbol": "meshWarpOffsetY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.foldOpening",
+    "symbol": "foldOpening",
+    "arguments": 0
+  },
+  {
+    "key": "ui.foldPerspective",
+    "symbol": "foldPerspective",
+    "arguments": 0
+  },
+  {
+    "key": "ui.foldBackBrightness",
+    "symbol": "foldBackBrightness",
+    "arguments": 0
+  },
+  {
+    "key": "ui.adhesionAmount",
+    "symbol": "adhesionAmount",
+    "arguments": 0
+  },
+  {
+    "key": "ui.adhesionOriginX",
+    "symbol": "adhesionOriginX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.adhesionOriginY",
+    "symbol": "adhesionOriginY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.adhesionOriginRotation",
+    "symbol": "adhesionOriginRotation",
+    "arguments": 0
+  },
+  {
+    "key": "ui.depthFadeStrength",
+    "symbol": "depthFadeStrength",
+    "arguments": 0
+  },
+  {
+    "key": "ui.adhesionPeelDirection",
+    "symbol": "adhesionPeelDirection",
+    "arguments": 0
+  },
+  {
+    "key": "ui.surfaceNear",
+    "symbol": "surfaceNear",
+    "arguments": 0
+  },
+  {
+    "key": "ui.surfaceFar",
+    "symbol": "surfaceFar",
+    "arguments": 0
+  },
+  {
+    "key": "ui.foldDirection",
+    "symbol": "foldDirection",
+    "arguments": 0
+  },
+  {
+    "key": "ui.foldBothSides",
+    "symbol": "foldBothSides",
+    "arguments": 0
+  },
+  {
+    "key": "ui.foldBackKind",
+    "symbol": "foldBackKind",
+    "arguments": 0
+  },
+  {
+    "key": "ui.surfaceUnchanged",
+    "symbol": "surfaceUnchanged",
+    "arguments": 0
+  },
+  {
+    "key": "ui.adhesionOriginKind",
+    "symbol": "adhesionOriginKind",
+    "arguments": 0
+  },
+  {
+    "key": "ui.depthFadeStart",
+    "symbol": "depthFadeStart",
+    "arguments": 0
+  },
+  {
+    "key": "ui.depthFadeEnd",
+    "symbol": "depthFadeEnd",
+    "arguments": 0
+  },
+  {
+    "key": "ui.depthFadeCurve",
+    "symbol": "depthFadeCurve",
+    "arguments": 0
+  },
+  {
+    "key": "ui.surfaceLensStrength",
+    "symbol": "surfaceLensStrength",
+    "arguments": 0
+  },
+  {
+    "key": "ui.surfaceLensStart",
+    "symbol": "surfaceLensStart",
+    "arguments": 0
+  },
+  {
+    "key": "ui.surfaceLensMaximum",
+    "symbol": "surfaceLensMaximum",
+    "arguments": 0
+  },
+  {
+    "key": "ui.surfaceLensCurve",
+    "symbol": "surfaceLensCurve",
+    "arguments": 0
+  },
+  {
+    "key": "ui.foldCrease",
+    "symbol": "foldCrease",
+    "arguments": 0
+  },
+  {
+    "key": "ui.foldCreaseX",
+    "symbol": "foldCreaseX",
+    "arguments": 0
+  },
+  {
+    "key": "ui.foldCreaseY",
+    "symbol": "foldCreaseY",
+    "arguments": 0
+  },
+  {
+    "key": "ui.foldCurvature",
+    "symbol": "foldCurvature",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationKind",
+    "symbol": "animationKind",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationKindRepeat",
+    "symbol": "animationKindRepeat",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationKindEntrance",
+    "symbol": "animationKindEntrance",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationKindExit",
+    "symbol": "animationKindExit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationKindEntranceExit",
+    "symbol": "animationKindEntranceExit",
+    "arguments": 0
+  },
+  {
+    "key": "ui.changeAnimationKind",
+    "symbol": "changeAnimationKind",
+    "arguments": 1
+  },
+  {
+    "key": "ui.animationPeriodBasis",
+    "symbol": "animationPeriodBasis",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationValueA",
+    "symbol": "animationValueA",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationValueB",
+    "symbol": "animationValueB",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationFirstValue",
+    "symbol": "animationFirstValue",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationEntranceValue",
+    "symbol": "animationEntranceValue",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationHold",
+    "symbol": "animationHold",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationEntranceDuration",
+    "symbol": "animationEntranceDuration",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationInterpolationCurve",
+    "symbol": "animationInterpolationCurve",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationEntranceInterpolationCurve",
+    "symbol": "animationEntranceInterpolationCurve",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationEntranceDetails",
+    "symbol": "animationEntranceDetails",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationTimingBasis",
+    "symbol": "animationTimingBasis",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationTiming",
+    "symbol": "animationTiming",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationEntranceTime",
+    "symbol": "animationEntranceTime",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationExitValue",
+    "symbol": "animationExitValue",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationExitDuration",
+    "symbol": "animationExitDuration",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationExitInterpolationCurve",
+    "symbol": "animationExitInterpolationCurve",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationExitDetails",
+    "symbol": "animationExitDetails",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationExitTime",
+    "symbol": "animationExitTime",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationKindKeyframes",
+    "symbol": "animationKindKeyframes",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationTimeSeconds",
+    "symbol": "animationTimeSeconds",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationTimePercent",
+    "symbol": "animationTimePercent",
+    "arguments": 0
+  },
+  {
+    "key": "ui.animationPeriod",
+    "symbol": "animationPeriod",
+    "arguments": 0
+  }
+]

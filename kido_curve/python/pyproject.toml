@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kido-curve"
+version = "2.0.0"
+description = "軌道曲線 / Kido Curve — curvature-profile corner smoothing that never breaks. G2-continuous, water-like corner merging, works for any polygon or polyline."
+readme = "../README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["squircle", "superellipse", "corner-smoothing", "rounded-corners", "bezier", "clothoid", "svg"]
+
+[tool.setuptools]
+py-modules = ["kido_curve"]

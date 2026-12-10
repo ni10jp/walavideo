@@ -1,0 +1,20 @@
+{
+  "name": "walavideo-model-distribution",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-22",
+  "workers_dev": true,
+  "ratelimits": [
+    {
+      "name": "REQUEST_LIMIT",
+      "namespace_id": "20261022",
+      "simple": {
+        "limit": 100,
+        "period": 60
+      }
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "redact_query_string": true
+  }
+}

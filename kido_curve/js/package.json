@@ -1,0 +1,12 @@
+{
+  "name": "kido-curve",
+  "version": "2.0.0",
+  "description": "軌道曲線 / Kido Curve — curvature-profile corner smoothing that never breaks. G2-continuous, water-like corner merging, works for any polygon or polyline.",
+  "type": "module",
+  "main": "kido-curve.js",
+  "types": "kido-curve.d.ts",
+  "files": ["kido-curve.js", "kido-curve.d.ts"],
+  "keywords": ["squircle", "superellipse", "corner-smoothing", "rounded-corners", "bezier", "clothoid", "g2-continuity", "svg", "figma"],
+  "license": "MIT",
+  "sideEffects": false
+}

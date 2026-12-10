@@ -1,0 +1,7 @@
+name: kido_curve
+description: >-
+  軌道曲線 / Kido Curve — curvature-profile corner smoothing that never breaks.
+  G2-continuous, water-like corner merging, works for any polygon or polyline.
+version: 2.0.0
+environment:
+  sdk: ">=3.0.0 <4.0.0"

@@ -1,0 +1,167 @@
+# XcodeGen 定義 — これが Xcode プロジェクトの正典。
+# 生成: xcodegen generate  →  walavideo.xcodeproj
+# ビルド: xcodebuild -project walavideo.xcodeproj -scheme walavideo -destination 'platform=macOS' build
+# 表示名(Walavi)と内部名(walavideo)の区別 → docs/manifest/naming.md
+name: walavideo
+configFiles:
+  Debug: walavideoSigning.xcconfig
+  Release: walavideoSigning.xcconfig
+options:
+  bundleIdPrefix: dev.walavideo
+  fileTypes:
+    icon:
+      file: true
+  deploymentTarget:
+    macOS: "27.0"
+  createIntermediateGroups: true
+  developmentLanguage: ja
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+packages:
+  WalavideoCore:
+    path: Packages/WalavideoCore
+  WalavideoAudioSeparation:
+    path: Packages/WalavideoAudioSeparation
+  WalavideoSFX:
+    path: Packages/WalavideoSFX
+  WalavideoUI:
+    path: Packages/WalavideoUI
+targets:
+  walavideo:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+        excludes:
+          - Resources/ImpulseResponses
+          - Resources/walavideo-specification.wai
+      - path: App/Resources/ImpulseResponses
+        type: folder
+        buildPhase: resources
+      - path: App/Resources/walavideo-specification.wai
+        type: file
+        buildPhase: resources
+      - path: walavideo.icon
+        type: file
+    buildRules:
+      - filePattern: "*.ci.metal"
+        name: walavideo Core Image Metal
+        script: |
+          xcrun --sdk macosx metal -fcikernel -c "$INPUT_FILE_PATH" -o "$SCRIPT_OUTPUT_FILE_0"
+        outputFiles:
+          - $(DERIVED_FILE_DIR)/$(INPUT_FILE_BASE).air
+        runOncePerArchitecture: false
+      - filePattern: "*.ci.air"
+        name: walavideo Core Image library
+        script: |
+          xcrun --sdk macosx metallib -cikernel "$INPUT_FILE_PATH" -o "$SCRIPT_OUTPUT_FILE_0"
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/$(INPUT_FILE_BASE).metallib
+        runOncePerArchitecture: false
+    settings:
+      base:
+        PRODUCT_NAME: Walavi          # 表示名のみ。内部識別子は walavideo
+        WALAVIDEO_MODEL_DISTRIBUTION_URL: "https://walavideo-model-distribution.oh1210.workers.dev"
+        PRODUCT_MODULE_NAME: walavideo
+        SWIFT_OBJC_BRIDGING_HEADER: App/Support/walavideo-Bridging-Header.h
+        CLANG_CXX_LANGUAGE_STANDARD: c++20
+        PRODUCT_BUNDLE_IDENTIFIER: dev.walavideo.walavideo
+        INFOPLIST_FILE: App/Support/Info.plist
+        CODE_SIGN_ENTITLEMENTS: App/Support/walavideo.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: walavideo
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: YES
+        COMBINE_HIDPI_IMAGES: YES
+    dependencies:
+      - package: WalavideoCore
+        product: WalavideoCore
+      - package: WalavideoAudioSeparation
+        product: WalavideoAudioSeparation
+      - package: WalavideoSFX
+        product: WalavideoSFX
+      - package: WalavideoUI
+        product: WalavideoUI
+      - target: walavideoQuickLookPreview
+        embed: true
+      - target: walavideoQuickLookThumbnail
+        embed: true
+      # 立ち絵設定はWalavi.appの中の別アプリ。Appleの置き場所の表の「help app」に当たるContents/Helpers/に入れる。
+      - target: walavideoTachieSettings
+        embed: true
+        link: false
+        copy:
+          destination: wrapper
+          subpath: Contents/Helpers
+  walavideoQuickLookPreview:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: QuickLook/Preview
+      - path: QuickLook/Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.walavideo.walavideo.quicklook-preview
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: QuickLook/Preview/Info.plist
+        CODE_SIGN_ENTITLEMENTS: QuickLook/walavideoQuickLook.entitlements
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: YES
+    dependencies:
+      - package: WalavideoCore
+        product: WalavideoCore
+      - package: WalavideoUI
+        product: WalavideoUI
+  walavideoQuickLookThumbnail:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: QuickLook/Thumbnail
+      - path: QuickLook/Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.walavideo.walavideo.quicklook-thumbnail
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: QuickLook/Thumbnail/Info.plist
+        CODE_SIGN_ENTITLEMENTS: QuickLook/walavideoQuickLook.entitlements
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: YES
+    dependencies:
+      - package: WalavideoCore
+        product: WalavideoCore
+  walavideoTachieSettings:
+    type: application
+    platform: macOS
+    sources:
+      - path: TachieSettings
+    settings:
+      base:
+        PRODUCT_NAME: 立ち絵設定          # 表示名のみ（本人が2026-11-05に指定）。内部識別子は walavideoTachieSettings
+        PRODUCT_MODULE_NAME: walavideoTachieSettings
+        PRODUCT_BUNDLE_IDENTIFIER: dev.walavideo.walavideoTachieSettings
+        INFOPLIST_FILE: TachieSettings/Support/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: walavideoTachieSettings
+        CODE_SIGN_ENTITLEMENTS: TachieSettings/Support/walavideoTachieSettings.entitlements
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: YES
+        COMBINE_HIDPI_IMAGES: YES
+    dependencies:
+      - package: WalavideoCore
+        product: WalavideoCore
+      - package: WalavideoUI
+        product: WalavideoUI
+schemes:
+  walavideo:
+    build:
+      targets:
+        walavideo: all
+        walavideoTachieSettings: all
+    run:
+      config: Debug

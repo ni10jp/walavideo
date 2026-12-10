@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>軌道曲線 / Kido Curve — Playground</title>
+<style>
+  :root {
+    --bg: #0d1117; --panel: #161b22; --line: #30363d;
+    --text: #e6edf3; --dim: #8b949e; --accent: #58a6ff; --curve: #79c0ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; display: flex; height: 100vh; overflow: hidden;
+    background: var(--bg); color: var(--text);
+    font: 13px/1.5 "Segoe UI", system-ui, sans-serif;
+  }
+  #panel {
+    width: 270px; flex: none; padding: 14px 16px; overflow-y: auto;
+    background: var(--panel); border-right: 1px solid var(--line);
+  }
+  h1 { font-size: 17px; margin: 0 0 2px; }
+  h1 small { color: var(--dim); font-weight: normal; font-size: 11px; }
+  .sub { color: var(--dim); font-size: 11px; margin-bottom: 14px; }
+  fieldset { border: 1px solid var(--line); border-radius: 8px; margin: 0 0 12px; padding: 8px 10px 10px; }
+  legend { color: var(--dim); font-size: 11px; padding: 0 4px; }
+  .presets { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+  button {
+    background: #21262d; color: var(--text); border: 1px solid var(--line);
+    border-radius: 6px; padding: 5px 4px; cursor: pointer; font-size: 12px;
+  }
+  button:hover { border-color: var(--accent); }
+  button.active { background: var(--accent); color: #0d1117; border-color: var(--accent); }
+  label.row { display: flex; align-items: center; gap: 8px; margin: 7px 0; }
+  label.row span.name { width: 88px; flex: none; }
+  label.row span.val { width: 42px; flex: none; text-align: right; color: var(--accent); font-variant-numeric: tabular-nums; }
+  input[type=range] { flex: 1; accent-color: var(--accent); min-width: 0; }
+  label.chk { display: flex; gap: 6px; align-items: center; margin: 5px 0; cursor: pointer; }
+  #stage { flex: 1; position: relative; }
+  svg { width: 100%; height: 100%; display: block; touch-action: none; }
+  #stats { position: absolute; right: 12px; bottom: 10px; color: var(--dim); font-size: 11px; text-align: right; white-space: pre-line; }
+  .big { width: 100%; margin-top: 4px; padding: 7px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="panel">
+  <h1>軌道曲線 <small>Kido Curve</small></h1>
+  <div class="sub">曲率プロファイル積分による、絶対に破綻しないコーナースムージング</div>
+
+  <fieldset>
+    <legend>プリセット</legend>
+    <div class="presets" id="presets"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>パラメータ</legend>
+    <label class="row"><span class="name">半径 radius</span>
+      <input type="range" id="radius" min="0" max="260" step="1" value="70"><span class="val" id="radiusV"></span></label>
+    <label class="row"><span class="name">スムージング</span>
+      <input type="range" id="smoothing" min="0" max="1" step="0.01" value="0.6"><span class="val" id="smoothingV"></span></label>
+    <label class="row"><span class="name">張力 tension</span>
+      <input type="range" id="tension" min="0.01" max="1" step="0.01" value="0.25"><span class="val" id="tensionV"></span></label>
+    <label class="row"><span class="name">分割 resolution</span>
+      <input type="range" id="resolution" min="4" max="32" step="2" value="12"><span class="val" id="resolutionV"></span></label>
+  </fieldset>
+
+  <fieldset>
+    <legend>モード</legend>
+    <label class="chk"><input type="checkbox" id="flowMode">
+      流動モード(表面張力優勢: 円・単一曲線へ漸近)</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>表示</legend>
+    <label class="chk"><input type="checkbox" id="comb" checked> 曲率コーム(G2 の証明)</label>
+    <label class="chk"><input type="checkbox" id="handles" checked> 頂点(ドラッグ可・色 = 予算 f)</label>
+    <label class="chk"><input type="checkbox" id="fill" checked> 塗り</label>
+    <label class="chk"><input type="checkbox" id="ghost"> 従来比較(硬い min = 赤)</label>
+  </fieldset>
+
+  <button class="big" id="animBtn">▶ 圧縮アニメ(破綻テスト)</button>
+  <div class="sub" style="margin-top:10px">
+    高さを 0 近くまで潰しても、角丸は水のように合流して一度もカクつきません。
+    赤の従来方式(硬い min)と比べてみてください。
+  </div>
+</div>
+
+<div id="stage">
+  <svg id="svg" viewBox="0 0 1000 640">
+    <path id="ghostPath" fill="none" stroke="#f8514966" stroke-width="2.5"/>
+    <path id="curve" fill="#58a6ff22" stroke="var(--curve)" stroke-width="2.5"/>
+    <g id="combG" stroke="#3fb95088" stroke-width="1" fill="none"></g>
+    <g id="polyG" stroke="#8b949e44" stroke-width="1" fill="none"></g>
+    <g id="handleG"></g>
+  </svg>
+  <div id="stats"></div>
+</div>
+
+<script type="module">
+import { kidoCurve } from '../js/kido-curve.js';
+
+const $ = (id) => document.getElementById(id);
+const svg = $('svg');
+
+// ── プリセット ──────────────────────────────
+const C = [500, 320]; // 中心
+function rect(w, h) {
+  return [[C[0]-w/2, C[1]-h/2], [C[0]+w/2, C[1]-h/2], [C[0]+w/2, C[1]+h/2], [C[0]-w/2, C[1]+h/2]];
+}
+function ngon(n, R, rot = -Math.PI/2) {
+  return Array.from({length: n}, (_, i) => {
+    const a = rot + 2*Math.PI*i/n;
+    return [C[0] + R*Math.cos(a), C[1] + R*Math.sin(a)];
+  });
+}
+const PRESETS = {
+  '長方形':   () => ({ points: rect(560, 340), closed: true, radius: 70 }),
+  'ピル':     () => ({ points: rect(560, 190), closed: true, radius: 200 }),
+  '三角形':   () => ({ points: ngon(3, 230), closed: true, radius: 70 }),
+  '六角形':   () => ({ points: ngon(6, 230), closed: true, radius: 70 }),
+  '星形':     () => ({
+    points: Array.from({length: 10}, (_, i) => {
+      const R = i % 2 === 0 ? 260 : 110;
+      const a = -Math.PI/2 + Math.PI*i/5;
+      return [C[0] + R*Math.cos(a), C[1] + R*Math.sin(a)];
+    }), closed: true, radius: 30 }),
+  '十字':     () => {
+    const a = 90, b = 250;
+    return { points: [
+      [C[0]-a, C[1]-b], [C[0]+a, C[1]-b], [C[0]+a, C[1]-a], [C[0]+b, C[1]-a],
+      [C[0]+b, C[1]+a], [C[0]+a, C[1]+a], [C[0]+a, C[1]+b], [C[0]-a, C[1]+b],
+      [C[0]-a, C[1]+a], [C[0]-b, C[1]+a], [C[0]-b, C[1]-a], [C[0]-a, C[1]-a],
+    ], closed: true, radius: 45 };
+  },
+  'ジグザグ': () => ({
+    points: [[120,420],[290,220],[460,420],[630,220],[800,420],[880,300]],
+    closed: false, radius: 80 }),
+  '円(64角形)': () => ({ points: ngon(64, 240), closed: true, radius: 500 }),
+  'スパイク': () => ({
+    points: [[180,470],[500,430],[880,450],[520,390],[840,180],[460,350],[220,160]],
+    closed: true, radius: 60 }),
+};
+
+// ── 状態 ────────────────────────────────────
+let state = null;
+let animating = false, animT = 0, basePoints = null, lastTime = 0;
+
+function loadPreset(name) {
+  const p = PRESETS[name]();
+  state = { points: p.points.map(q => [...q]), closed: p.closed };
+  $('radius').value = p.radius;
+  basePoints = p.points.map(q => [...q]);
+  document.querySelectorAll('#presets button').forEach(b =>
+    b.classList.toggle('active', b.textContent === name));
+  render();
+}
+
+for (const name of Object.keys(PRESETS)) {
+  const b = document.createElement('button');
+  b.textContent = name;
+  b.onclick = () => { stopAnim(); loadPreset(name); };
+  $('presets').appendChild(b);
+}
+
+// ── 描画 ────────────────────────────────────
+function opts(extra = {}) {
+  return {
+    points: state.points,
+    closed: state.closed,
+    radius: +$('radius').value,
+    smoothing: +$('smoothing').value,
+    tension: +$('tension').value,
+    resolution: +$('resolution').value,
+    mode: $('flowMode').checked ? 'flow' : 'contain',
+    ...extra,
+  };
+}
+
+function render() {
+  if (!state) return;
+  for (const id of ['radius','smoothing','tension','resolution'])
+    $(id + 'V').textContent = $(id).value;
+
+  const res = kidoCurve(opts());
+  $('curve').setAttribute('d', res.svgPath);
+  $('curve').setAttribute('fill', $('fill').checked && state.closed ? '#58a6ff22' : 'none');
+
+  // 従来比較(硬い min・常に contain — 流動モードの影響を受けない)
+  if ($('ghost').checked) {
+    $('ghostPath').setAttribute('d',
+      kidoCurve(opts({ tension: 0.01, smoothing: 0, mode: 'contain' })).svgPath);
+  } else {
+    $('ghostPath').setAttribute('d', '');
+  }
+
+  // 曲率コーム(輪郭全体 — 曲率場の連続性がそのまま見える)
+  const combG = $('combG');
+  combG.innerHTML = '';
+  if ($('comb').checked && res.samples && res.samples.length) {
+    const K = 22 * Math.max(10, +$('radius').value); // 表示スケール
+    let tip = '';
+    let spikes = '';
+    for (const s of res.samples) {
+      const len = Math.min(Math.abs(s.kappa) * K, 90);
+      const dir = s.tangent - Math.sign(s.kappa) * Math.PI / 2; // 曲率中心の反対側へ
+      const tx = s.x + len * Math.cos(dir), ty = s.y + len * Math.sin(dir);
+      if (len > 0.5) spikes += `M${s.x} ${s.y}L${tx} ${ty}`;
+      tip += (tip ? 'L' : 'M') + `${tx} ${ty}`;
+    }
+    const p1 = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    p1.setAttribute('d', spikes + tip);
+    combG.appendChild(p1);
+  }
+
+  // 頂点ハンドル(色 = 予算係数 f: 青 → オレンジ)
+  const hg = $('handleG');
+  hg.innerHTML = '';
+  if ($('handles').checked) {
+    const fMap = new Map(res.corners.map(c => [c.index, c.f]));
+    state.points.forEach((p, i) => {
+      const f = fMap.has(i) ? fMap.get(i) : 1;
+      const hue = 210 * f; // f=1 青, f→0 赤
+      const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      c.setAttribute('cx', p[0]); c.setAttribute('cy', p[1]); c.setAttribute('r', 7);
+      c.setAttribute('fill', `hsl(${hue} 80% 60%)`);
+      c.setAttribute('stroke', '#0d1117'); c.setAttribute('stroke-width', 2);
+      c.style.cursor = 'grab';
+      c.dataset.i = i;
+      hg.appendChild(c);
+    });
+  }
+
+  const minF = res.corners.length ? Math.min(...res.corners.map(c => c.f)) : 1;
+  $('stats').textContent =
+    `コーナー: ${res.corners.length}  ベジェ: ${res.commands.filter(c => c.type === 'C').length}\n` +
+    `min f = ${minF.toFixed(3)}${minF < 1 ? ' (水的合流中)' : ''}`;
+}
+
+['radius','smoothing','tension','resolution','comb','handles','fill','ghost','flowMode']
+  .forEach(id => $(id).addEventListener('input', render));
+
+// ── 頂点ドラッグ ─────────────────────────────
+let dragI = -1;
+function svgPoint(ev) {
+  const pt = new DOMPoint(ev.clientX, ev.clientY);
+  return pt.matrixTransform(svg.getScreenCTM().inverse());
+}
+svg.addEventListener('pointerdown', (ev) => {
+  if (ev.target.dataset && ev.target.dataset.i !== undefined) {
+    dragI = +ev.target.dataset.i;
+    svg.setPointerCapture(ev.pointerId);
+    stopAnim();
+  }
+});
+svg.addEventListener('pointermove', (ev) => {
+  if (dragI < 0) return;
+  const p = svgPoint(ev);
+  state.points[dragI] = [p.x, p.y];
+  basePoints = state.points.map(q => [...q]);
+  render();
+});
+svg.addEventListener('pointerup', () => { dragI = -1; });
+
+// ── 圧縮アニメーション ────────────────────────
+function stopAnim() {
+  animating = false;
+  $('animBtn').textContent = '▶ 圧縮アニメ(破綻テスト)';
+}
+$('animBtn').onclick = () => {
+  animating = !animating;
+  $('animBtn').textContent = animating ? '⏸ 停止' : '▶ 圧縮アニメ(破綻テスト)';
+  if (animating) { lastTime = performance.now(); requestAnimationFrame(tick); }
+};
+function tick(now) {
+  if (!animating) return;
+  animT += (now - lastTime) / 1000;
+  lastTime = now;
+  // 重心まわりに Y をほぼ 0 まで圧縮 → 破綻テスト
+  const cy = basePoints.reduce((a, p) => a + p[1], 0) / basePoints.length;
+  const sc = 0.005 + 0.995 * (0.5 + 0.5 * Math.cos(animT * 1.2));
+  state.points = basePoints.map(p => [p[0], cy + (p[1] - cy) * sc]);
+  render();
+  requestAnimationFrame(tick);
+}
+
+loadPreset('ピル');
+</script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+{
+  "targetLocales": 40,
+  "translatableStrings": 1226,
+  "entriesPresent": 49040,
+  "entriesMissing": 0,
+  "locales": {
+    "ar": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "ca": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "cs": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "da": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "de": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "el": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "en": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "en-AU": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "en-GB": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "es": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "es-419": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "fi": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "fr": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "fr-CA": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "he": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "hi": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "hr": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "hu": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "id": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "it": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "ja": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "ko": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "ms": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "nb": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "nl": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "pl": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "pt-BR": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "pt-PT": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "ro": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "ru": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "sk": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "sl": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "sv": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "th": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "tr": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "uk": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "vi": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "zh-Hans": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "zh-Hant": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    },
+    "zh-Hant-HK": {
+      "present": 1226,
+      "missing": 0,
+      "missingKeys": []
+    }
+  }
+}

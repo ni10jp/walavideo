@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>軌道曲線 Kido Curve</title>
+<style>
+  :root {
+    --bg: #0d1117; --panel: #161b22; --line: #30363d;
+    --text: #e6edf3; --dim: #8b949e; --accent: #58a6ff; --curve: #79c0ff;
+    --danger: #f85149; --ok: #3fb950;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 12px/1.5 "Segoe UI", system-ui, sans-serif;
+    display: flex; flex-direction: column; height: 100vh; overflow: hidden;
+  }
+  h1 { font-size: 14px; margin: 12px 12px 0; }
+  h1 small { color: var(--dim); font-weight: normal; font-size: 10px; }
+  #stage { flex: none; height: 168px; margin: 8px 12px; background: var(--panel);
+    border: 1px solid var(--line); border-radius: 8px; position: relative; overflow: hidden; }
+  #stage svg { width: 100%; height: 100%; display: block; }
+  #stageLabel { position: absolute; left: 8px; top: 6px; color: var(--dim); font-size: 10px; }
+  #stageError { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: var(--danger); font-size: 11px; text-align: center; padding: 0 16px; display: none; }
+  #panel { flex: 1; overflow-y: auto; padding: 0 12px; }
+  fieldset { border: 1px solid var(--line); border-radius: 8px; margin: 0 0 10px; padding: 8px 10px 10px; }
+  legend { color: var(--dim); font-size: 10px; padding: 0 4px; }
+  label.row { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+  label.row span.name { width: 84px; flex: none; }
+  label.row span.val { width: 40px; flex: none; text-align: right; color: var(--accent); font-variant-numeric: tabular-nums; }
+  input[type=range] { flex: 1; accent-color: var(--accent); min-width: 0; }
+  input[type=number] { width: 64px; background: #0d1117; color: var(--text); border: 1px solid var(--line);
+    border-radius: 4px; padding: 3px 6px; }
+  select { background: #0d1117; color: var(--text); border: 1px solid var(--line); border-radius: 4px; padding: 3px 6px; }
+  label.chk { display: flex; gap: 6px; align-items: center; margin: 5px 0; cursor: pointer; }
+  #selInfo { color: var(--dim); font-size: 11px; white-space: pre-line; margin: 2px 0 8px; }
+  #selInfo .bad { color: var(--danger); }
+  #selInfo .good { color: var(--ok); }
+  #footer { flex: none; padding: 10px 12px 12px; border-top: 1px solid var(--line); display: flex; gap: 8px; }
+  button { flex: 1; background: var(--accent); color: #0d1117; border: none; border-radius: 6px;
+    padding: 8px; font-weight: 600; font-size: 12px; cursor: pointer; }
+  button.secondary { flex: none; width: 72px; background: #21262d; color: var(--text); border: 1px solid var(--line); }
+  button:disabled { opacity: 0.5; cursor: default; }
+  #result { font-size: 11px; color: var(--dim); margin-top: 6px; white-space: pre-line; }
+</style>
+</head>
+<body>
+
+<h1>軌道曲線 <small>Kido Curve</small></h1>
+
+<div id="stage">
+  <div id="stageLabel">プレビュー</div>
+  <div id="stageError">図形を1つ選択するとプレビューが表示されます</div>
+  <svg id="svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet">
+    <path id="ghostPath" fill="none" stroke="#8b949e55" stroke-width="1"/>
+    <path id="curvePath" fill="#58a6ff33" stroke="var(--curve)" stroke-width="1.5"/>
+  </svg>
+</div>
+
+<div id="panel">
+  <div id="selInfo">選択なし</div>
+
+  <fieldset>
+    <legend>パラメータ</legend>
+    <label class="row"><span class="name">半径 radius</span>
+      <input type="range" id="radius" min="0" max="400" step="1" value="24">
+      <span class="val" id="radiusV"></span></label>
+    <label class="row"><span class="name">スムージング</span>
+      <input type="range" id="smoothing" min="0" max="1" step="0.01" value="0.6">
+      <span class="val" id="smoothingV"></span></label>
+    <label class="row"><span class="name">張力 tension</span>
+      <input type="range" id="tension" min="0.01" max="1" step="0.01" value="0.25">
+      <span class="val" id="tensionV"></span></label>
+    <label class="row"><span class="name">分割 resolution</span>
+      <input type="range" id="resolution" min="4" max="32" step="2" value="12">
+      <span class="val" id="resolutionV"></span></label>
+  </fieldset>
+
+  <fieldset>
+    <legend>モード</legend>
+    <label class="chk"><input type="checkbox" id="flowMode">
+      流動モード(表面張力優勢: 円へ漸近)</label>
+    <label class="chk"><input type="checkbox" id="keepOriginal">
+      元の図形を残す(非表示にして保持)</label>
+  </fieldset>
+
+  <div style="color: var(--dim); font-size: 10.5px; margin: 4px 0 8px;">
+    対応形状: 長方形 / 直線 / ポリゴン / 星形 / 直線のみのベクター。
+    曲線を含むベクターや楕円は非対応です。
+  </div>
+
+  <div id="result"></div>
+</div>
+
+<div id="footer">
+  <button class="secondary" id="closeBtn">閉じる</button>
+  <button id="applyBtn">選択図形に適用</button>
+</div>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  const post = (msg) => parent.postMessage({ pluginMessage: msg }, '*');
+
+  function currentParams() {
+    return {
+      radius: +$('radius').value,
+      smoothing: +$('smoothing').value,
+      tension: +$('tension').value,
+      resolution: +$('resolution').value,
+      mode: $('flowMode').checked ? 'flow' : 'contain',
+      keepOriginal: $('keepOriginal').checked,
+    };
+  }
+
+  function syncLabels() {
+    for (const id of ['radius', 'smoothing', 'tension', 'resolution']) {
+      $(id + 'V').textContent = $(id).value;
+    }
+  }
+
+  function sendParams() {
+    syncLabels();
+    post({ type: 'params-change', params: currentParams() });
+  }
+
+  ['radius', 'smoothing', 'tension', 'resolution', 'flowMode']
+    .forEach((id) => $(id).addEventListener('input', sendParams));
+  $('keepOriginal').addEventListener('input', () => post({ type: 'params-change', params: currentParams() }));
+
+  $('applyBtn').addEventListener('click', () => {
+    $('applyBtn').disabled = true;
+    $('result').textContent = '適用中…';
+    post({ type: 'apply', params: currentParams() });
+  });
+  $('closeBtn').addEventListener('click', () => post({ type: 'close' }));
+
+  function renderSelection(items) {
+    if (!items || !items.length) {
+      $('selInfo').textContent = '選択なし — 図形を選択してください';
+      $('applyBtn').disabled = true;
+      return;
+    }
+    $('applyBtn').disabled = false;
+    const lines = items.map((it) => {
+      const mark = it.supported ? '<span class="good">✓</span>' : '<span class="bad">✗</span>';
+      return `${mark} ${it.name} (${it.type})`;
+    });
+    $('selInfo').innerHTML = `選択: ${items.length} 個\n` + lines.join('\n');
+  }
+
+  function renderPreview(preview) {
+    const err = $('stageError');
+    const svg = $('svg');
+    if (!preview) {
+      err.style.display = 'flex';
+      err.textContent = '図形を選択するとプレビューが表示されます';
+      svg.style.display = 'none';
+      return;
+    }
+    if (preview.error) {
+      err.style.display = 'flex';
+      err.textContent = preview.error;
+      svg.style.display = 'none';
+      return;
+    }
+    err.style.display = 'none';
+    svg.style.display = 'block';
+    const { x, y, width, height } = preview.bbox;
+    const pad = Math.max(width, height) * 0.08 + 1;
+    svg.setAttribute('viewBox', `${x - pad} ${y - pad} ${width + pad * 2} ${height + pad * 2}`);
+    $('ghostPath').setAttribute('d', preview.outlinePath || '');
+    $('curvePath').setAttribute('d', preview.svgPath || '');
+  }
+
+  window.onmessage = (event) => {
+    const msg = event.data.pluginMessage;
+    if (!msg) return;
+    if (msg.type === 'selection') renderSelection(msg.items);
+    if (msg.type === 'preview') renderPreview(msg.preview);
+    if (msg.type === 'result') {
+      $('applyBtn').disabled = false;
+      const r = msg.result;
+      if (!r.ok) {
+        $('result').textContent = r.message || '適用に失敗しました';
+      } else {
+        let txt = `${r.successCount} / ${r.total} 個に適用しました`;
+        if (r.errors && r.errors.length) txt += '\n' + r.errors.join('\n');
+        $('result').textContent = txt;
+      }
+    }
+  };
+
+  syncLabels();
+  post({ type: 'ui-ready' });
+</script>
+</body>
+</html>
